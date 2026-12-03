@@ -1,0 +1,1380 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:uk="https://caselaw.nationalarchives.gov.uk/akn">
+  <judgment name="judgment">
+    <meta>
+      <identification source="#tna">
+	<FRBRWork>
+	  <FRBRthis value="https://caselaw.nationalarchives.gov.uk/id/ewhc/tcc/2022/1595"/>
+	  <FRBRuri value="https://caselaw.nationalarchives.gov.uk/id/ewhc/tcc/2022/1595"/>
+	  <FRBRdate date="2022-06-22" name="judgment"/>
+	  <FRBRauthor href="#ewhc-qbd-tcc"/>
+	  <FRBRcountry value="GB-UKM"/>
+	  <FRBRnumber value="1595"/>
+	  <FRBRname value="Children's Ark Partnerships Limited v Kajima Construction Europe (UK) Limited &amp; Anor."/>
+	</FRBRWork>
+	<FRBRExpression>
+	  <FRBRthis value="https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2022/1595"/>
+	  <FRBRuri value="https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2022/1595"/>
+	  <FRBRdate date="2022-06-22" name="judgment"/>
+	  <FRBRauthor href="#ewhc-qbd-tcc"/>
+	  <FRBRlanguage language="eng"/>
+	</FRBRExpression>
+	<FRBRManifestation>
+	  <FRBRthis value="https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2022/1595/data.xml"/>
+	  <FRBRuri value="https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2022/1595/data.xml"/>
+	  <FRBRdate date="2024-11-09T01:13:48" name="transform"/>
+	  <FRBRdate date="2024-11-28T16:14:11" name="tna-enriched"/>
+	  <FRBRauthor href="#tna"/>
+	  <FRBRformat value="application/xml"/>
+	</FRBRManifestation>
+      </identification>
+      <lifecycle source="#">
+	<eventRef date="2022-06-22" refersTo="#judgment" source="#"/>
+      </lifecycle>
+      <references source="#tna">
+	<TLCOrganization eId="ewhc-qbd-tcc" href="https://www.gov.uk/courts-tribunals/technology-and-construction-court" shortForm="The Technology and Construction Court" showAs="The Business and Property Courts (Technology and Construction Court)"/>
+	<TLCOrganization eId="tna" href="https://www.nationalarchives.gov.uk/" showAs="The National Archives"/>
+	<TLCEvent eId="judgment" href="#" showAs="judgment"/>
+	<TLCPerson eId="childrens-ark-partnerships-limited" href="" showAs="CHILDREN&#8217;S ARK PARTNERSHIPS LIMITED"/>
+	<TLCPerson eId="kajima-construction-europe-uk-limited" href="" showAs="KAJIMA CONSTRUCTION EUROPE (UK) LIMITED"/>
+	<TLCPerson eId="kajima-europe-limited" href="" showAs="KAJIMA EUROPE LIMITED"/>
+	<TLCRole eId="claimant" href="" showAs="Claimant"/>
+	<TLCRole eId="defendant" href="" showAs="Defendant"/>
+	<TLCPerson eId="judge-mrs-justice-joanna-smith-dbe" href="/judge-mrs-justice-joanna-smith-dbe" showAs="MRS JUSTICE JOANNA SMITH DBE"/>
+      </references>
+      <proprietary source="#">
+	<uk:court>EWHC-QBD-TCC</uk:court>
+	<uk:year>2022</uk:year>
+	<uk:number>1595</uk:number>
+	<uk:cite>[2022] EWHC 1595 (TCC)</uk:cite>
+	<uk:parser>0.26.10</uk:parser>
+	<uk:hash>624dbdd45fceff67570d9f7c850fc273f627f83ce5d0375c83ccf6cb32e7ebfc</uk:hash>
+	<uk:tna-enrichment-engine>6.0.2</uk:tna-enrichment-engine>
+      </proprietary>
+      <presentation source="#">
+	<html:style>
+#judgment { font-size: 12pt; font-family: 'Times New Roman'; }
+#judgment .Normal { font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .Heading1 { font-weight: bold; text-transform: uppercase; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .Heading2 { font-weight: bold; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .Heading3 { text-decoration-line: underline; text-decoration-style: solid; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .Heading4 { text-align: justify; font-style: italic; font-size: 12pt; }
+#judgment .BalloonText { font-family: Tahoma; font-size: 8pt; }
+#judgment .BodyText { text-align: justify; margin-left: 0.39in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .BodyTextnonum { text-align: justify; margin-left: 0.39in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .Citations { text-align: justify; margin-left: 0.79in; margin-right: 0.39in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .CommentText { font-family: 'Times New Roman'; font-size: 10pt; }
+#judgment .CommentSubject { font-weight: bold; font-family: 'Times New Roman'; font-size: 10pt; }
+#judgment .DocumentMap { font-family: Tahoma; font-size: 8pt; }
+#judgment .Footer { font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .FootnoteText { text-align: justify; margin-left: 0.39in; font-family: 'Times New Roman'; font-size: 10pt; }
+#judgment .Header { font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .ListParagraph { margin-left: 0.5in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .TOC1 { text-align: center; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .TOC2 { margin-left: 0.5in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .TOC3 { margin-left: 0.5in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .TOC4 { margin-left: 0.5in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .CoverDesc { text-align: center; font-weight: bold; font-family: 'Times New Roman'; font-size: 18pt; }
+#judgment .CoverMain { font-weight: bold; text-decoration-line: underline; text-decoration-style: solid; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .CoverText { text-align: right; text-decoration-line: underline; text-decoration-style: solid; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .ParaHeading { font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .ParaLevel1 { text-align: justify; margin-left: 0.5in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .ParaLevel2 { text-align: justify; margin-left: 0.98in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .ParaLevel3 { text-align: justify; margin-left: 1.48in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .ParaLevel4 { text-align: justify; margin-left: 1.97in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .ParaLevel5 { text-align: justify; margin-left: 2.46in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .ParaLevel6 { text-align: justify; margin-left: 2.95in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .ParaLevel7 { text-align: justify; margin-left: 3.45in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .ParaLevel8 { text-align: justify; margin-left: 3.94in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .ParaLevel9 { text-align: justify; margin-left: 4.43in; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .eMailBlock { text-align: center; font-weight: bold; font-family: 'Times New Roman'; font-size: 13pt; }
+#judgment .Title { font-size: 28pt; }
+#judgment .Quote { text-align: center; margin-left: 0.6in; margin-right: 0.6in; font-style: italic; font-family: 'Times New Roman'; font-size: 12pt; color: #404040; }
+#judgment .8 { vertical-align: super; font-size: 11pt; }
+#judgment .Default { font-family: 'Times New Roman'; font-size: 12pt; color: #000000; }
+#judgment .BalloonTextChar { font-family: Tahoma; font-size: 8pt; }
+#judgment .BodyTextChar { font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .CommentReference { font-size: 8pt; }
+#judgment .CommentTextChar { font-family: Arial; font-size: 10pt; }
+#judgment .CommentSubjectChar { font-weight: bold; font-family: Arial; font-size: 10pt; }
+#judgment .DocumentMapChar { font-family: Tahoma; font-size: 8pt; }
+#judgment .FooterChar { font-family: Arial; }
+#judgment .FootnoteReference { vertical-align: super; }
+#judgment .FootnoteTextChar { font-family: Arial; font-size: 10pt; }
+#judgment .HeaderChar { font-family: Arial; }
+#judgment .Heading1Char { font-weight: bold; text-transform: uppercase; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .Heading2Char { font-weight: bold; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .Heading3Char { text-decoration-line: underline; text-decoration-style: solid; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .Heading4Char { font-style: italic; font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .Hyperlink { text-decoration-line: underline; text-decoration-style: solid; color: #0000FF; }
+#judgment .mandelbrotrefrag { }
+#judgment .outputecliaff { }
+#judgment .PageNumber { }
+#judgment .searchword { }
+#judgment .TitleChar { font-size: 28pt; }
+#judgment .QuoteChar { font-style: italic; font-family: 'Times New Roman'; font-size: 12pt; color: #404040; }
+#judgment .UnresolvedMention { color: #605E5C; background-color: initial; }
+</html:style>
+      </presentation>
+    </meta>
+    <header>
+      <p class="CoverText" style="text-align:center"><img src="image1.png" style="width:76.5pt;height:75.75pt"/></p>
+      <p class="CoverText" style="text-align:left">Neutral Citation Number: [<neutralCitation style="color:#000000">2022] EWHC 1595 (TCC)</neutralCitation></p>
+      <p class="CoverText">Case No: <docketNumber>HT-2021-000499</docketNumber></p>
+      <p class="CoverMain"><courtType refersTo="#ewhc-qbd-tcc">IN THE HIGH COURT OF JUSTICE</courtType></p>
+      <p><courtType refersTo="#ewhc-qbd-tcc" style="font-weight:bold;text-decoration-line:underline;text-decoration-style:solid">BUSINESS AND PROPERTY COURTS OF ENGLAND AND WALES</courtType></p>
+      <p><courtType refersTo="#ewhc-qbd-tcc" style="font-weight:bold;text-decoration-line:underline;text-decoration-style:solid">TECHNOLOGY AND CONSTRUCTION COURT (QBD)</courtType></p>
+      <p class="CoverText"><span style="text-decoration-line:none">Rolls Building</span></p>
+      <p class="CoverText"><span style="text-decoration-line:none">Fetter Lane </span></p>
+      <p class="CoverText"><span style="text-decoration-line:none">London, EC4A 1NL</span></p>
+      <p class="CoverText">Date: <docDate date="2022-06-22" refersTo="#judgment">22/6/2022</docDate></p>
+      <p style="text-align:center"><span style="font-weight:bold">Before</span> :</p>
+      <p class="CoverMain" style="text-align:center"><judge refersTo="#judge-mrs-justice-joanna-smith-dbe" style="text-decoration-line:none">MRS JUSTICE JOANNA SMITH DBE</judge></p>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p style="text-align:center"><span style="font-weight:bold">Between :</span></p>
+      <table uk:widths="1.23in 3.87in 1.24in">
+	<tr>
+	  <td>
+	    <p/>
+	  </td>
+	  <td>
+	    <p style="text-align:center"><party as="#claimant" refersTo="#childrens-ark-partnerships-limited" style="font-weight:bold">CHILDREN&#8217;S ARK PARTNERSHIPS LIMITED</party></p>
+	    <p class="ListParagraph" style="margin-left:0.5in"/>
+	    <p style="text-align:center"/>
+	  </td>
+	  <td>
+	    <p class="CoverMain" style="text-align:right"/>
+	    <p class="CoverMain" style="text-align:right"><role refersTo="#claimant">Claimant</role></p>
+	  </td>
+	</tr>
+	<tr>
+	  <td>
+	    <p/>
+	  </td>
+	  <td>
+	    <p style="text-align:center"><span style="font-weight:bold">- and -  </span></p>
+	    <p style="text-align:center"/>
+	  </td>
+	  <td>
+	    <p class="CoverMain" style="text-align:right"/>
+	  </td>
+	</tr>
+	<tr>
+	  <td>
+	    <p/>
+	  </td>
+	  <td>
+	    <blockContainer>
+	      <num style="font-weight:bold;margin-left:0.5in;text-indent:-0.25in">(1)</num>
+	      <p class="ListParagraph" style="text-align:center;margin-left:0.5in;text-indent:0.12in"><party as="#defendant" refersTo="#kajima-construction-europe-uk-limited" style="font-weight:bold">KAJIMA CONSTRUCTION EUROPE (UK) LIMITED</party></p>
+	    </blockContainer>
+	    <blockContainer>
+	      <num style="font-weight:bold;margin-left:0.5in;text-indent:-0.25in">(2)</num>
+	      <p class="ListParagraph" style="text-align:center;margin-left:0.5in;text-indent:0.12in"><party as="#defendant" refersTo="#kajima-europe-limited" style="font-weight:bold">KAJIMA EUROPE LIMITED</party></p>
+	    </blockContainer>
+	    <p class="ListParagraph" style="margin-left:0.5in"/>
+	  </td>
+	  <td>
+	    <p class="CoverMain" style="text-align:right"/>
+	    <p class="CoverMain" style="text-align:right"/>
+	    <p class="CoverMain"/>
+	    <p class="CoverMain" style="text-align:right"><role refersTo="#defendant">Defendants</role></p>
+	  </td>
+	</tr>
+      </table>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p style="text-align:center"><span style="font-weight:bold">William Webb </span>(instructed by<span style="font-weight:bold"> Bevan Brittan LLP</span>) for the <span style="font-weight:bold">Claimant</span></p>
+      <p style="text-align:center"><span style="font-weight:bold">Simon Hargreaves QC and Samar Abbas Kazmi</span> (instructed by <span style="font-weight:bold">Addleshaw Goddard LLP</span>) for the <span style="font-weight:bold">Defendants</span></p>
+      <p style="text-align:center">Hearing date: 28 April 2022</p>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p class="CoverDesc">FINAL JUDGMENT</p>
+      <p style="text-align:justify">I direct that pursuant to CPR PD 39A para 6.1 no official shorthand note shall be taken of this Judgment and that copies of this version as handed down may be treated as authentic.</p>
+      <p style="text-align:justify"><span style="font-weight:bold">Covid-19 Protocol:&#160;This judgment has been handed down by the judge remotely by circulation to the parties&#8217; representatives by email and released to The National Archive. &#160;The date for hand-down is deemed to be&#160;22 June 2022.</span></p>
+    </header>
+    <judgmentBody>
+      <decision>
+	<level class="author">
+	  <content>
+	    <p><span style="font-weight:bold">Mrs Justice Joanna Smith:</span></p>
+	  </content>
+	</level>
+	<level eId="lvl_1">
+	  <paragraph eId="para_1">
+	    <num>1.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">This is a novel application by the Defendants (together &#8220;<span style="font-weight:bold">Kajima</span>&#8221;) to strike out or set aside a Claim Form on grounds of failure to comply with a contractual ADR provision, said by Kajima to be a condition precedent to the commencement of proceedings (the &#8220;<span style="font-weight:bold">Kajima Application</span>&#8221;).  The real significance of the Kajima Application lies in the fact that the limitation period for the claim by the Claimant (&#8220;<span style="font-weight:bold">CAP</span>&#8221;), as extended pursuant to a series of standstill agreements, expired on 29 December 2021, just over a week after issue of the Claim Form.  Kajima contend that by initiating these proceedings on 21 December 2021, CAP has deprived it of the limitation defence that would have been available had CAP complied with its contractual obligations.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_2">
+	    <num>2.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The Kajima Application is brought under CPR 11(1) on the grounds that the Court has no jurisdiction over Kajima or should not exercise any jurisdiction that it may have and alternatively under CPR 3.4(2)(a) and/or CPR 3.4(2)(b) on the basis that there are no reasonable grounds for bringing the claim and that it is an abuse of the Court&#8217;s process.  </p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_2">
+	  <heading class="Heading1">The Contractual Background</heading>
+	  <paragraph eId="para_3">
+	    <num>3.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">On 10 June 2004, CAP entered into an agreement (the &#8220;<span style="font-weight:bold">Project Agreement</span>&#8221;) with the Brighton and Sussex University Hospital NHS Trust (the &#8220;<span style="font-weight:bold">Trust</span>&#8221;) pursuant to which CAP undertook to design, build and finance the redevelopment of the Royal Alexandra Hospital for Sick Children in Brighton (the &#8220;<span style="font-weight:bold">Hospital</span>&#8221;).</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_4">
+	    <num>4.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">On the same date, CAP and the First Defendant (&#8220;<span style="font-weight:bold">Kajima Construction</span>&#8221;) entered into a contract (the &#8220;<span style="font-weight:bold">Construction Contract</span>&#8221;) pursuant to which Kajima Construction was appointed to design, construct and commission the Hospital (the &#8220;<span style="font-weight:bold">Works</span>&#8221;). Clause 9.7 of the Construction Contract provides that no claim, action or proceedings shall be commenced against Kajima Construction after the expiry of twelve years from the Actual Completion Date of the Works.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_5">
+	    <num>5.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">On 17 October 2013, CAP and the Second Defendant (&#8220;<span style="font-weight:bold">Kajima Europe</span>&#8221;), parent company to Kajima Construction, entered into a deed of guarantee (the &#8220;<span style="font-weight:bold">Guarantee</span>&#8221;) pursuant to which Kajima Europe agreed to guarantee the due and punctual performance by Kajima Construction of each and all of its duties or obligations to CAP under or in connection with the Construction Contract. Pursuant to clause 12.2 of the Guarantee, Kajima Europe&#8217;s liability under the Guarantee also expired 12 years after the Actual Completion Date of the Works &#8211; i.e., at the same time as the expiry of Kajima Construction&#8217;s liability under the Construction Contract.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_6">
+	    <num>6.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Kajima Construction carried out the Works between 2004 and 2007.  The Actual Completion Date of the Hospital was 2 April 2007.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_7">
+	    <num>7.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The Trust is entitled to make deductions from CAP under the Project Agreement (&#8220;<span style="font-weight:bold">Deductions</span>&#8221;) in respect of service failures arising from defects and Kajima Construction is liable to reimburse those Deductions under the terms of the Construction Contract.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_3">
+	  <heading class="Heading2">The Dispute Resolution Procedure</heading>
+	  <paragraph eId="para_8">
+	    <num>8.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The Construction Contract contains agreed contractual machinery for the resolution of disputes (the &#8220;<span style="font-weight:bold">Dispute Resolution Procedure</span>&#8221; or &#8220;<span style="font-weight:bold">DRP</span>&#8221;).  It is Kajima&#8217;s case that, properly interpreted, this machinery gives rise to a condition precedent to the right to bring an action; in other words, there can be no right to commence proceedings (and thus no jurisdiction to hear the proceedings) unless the parties to the Construction Contract have operated and concluded the DRP.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_9">
+	    <num>9.</num>
+	    <intro>
+	      <p class="BodyText" style="margin-left:0.39in">The key provisions on which Kajima relies are as follows:</p>
+	    </intro>
+	    <subparagraph>
+	      <content>
+		<p class="BodyText" style="margin-left:0.39in">Clause 56 provides that:</p>
+		<block name="embeddedStructure"><embeddedStructure>
+		    <level>
+		      <content>
+			<p class="Quote" style="text-align:justify;margin-left:0.6in"><span style="font-style:normal">&#8220;Except where expressly provided otherwise in this Contract, any dispute arising out of or in connection with this Contract shall be resolved in accordance with the procedure set out in Schedule 26 (Dispute Resolution Procedure)&#8221;.</span></p>
+		      </content>
+		    </level>
+		  </embeddedStructure></block>
+	      </content>
+	    </subparagraph>
+	  </paragraph>
+	  <paragraph eId="para_10">
+	    <num>10.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">There is no suggestion that the saving in the first few words of this clause is engaged or relevant to this hearing.  It is therefore common ground that the effect of clause 56 is that Schedule 26 is the only contractually agreed route for dispute resolution.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_11">
+	    <num>11.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Clause 68 is entitled &#8220;<span style="font-style:italic">Governing Law and Jurisdiction</span>&#8221;.  Clause 68.2 provides that:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in"><span style="font-style:normal">&#8220;</span><span style="font-style:normal;font-weight:bold">Subject to the provisions of the Dispute Resolution Procedure</span><span style="font-style:normal">, both parties agree that the courts of England and Wales shall have exclusive jurisdiction to hear and settle any action, suit, proceeding or dispute in connection with this contract and irrevocably submit to the jurisdiction of those courts&#8221; (</span><span style="font-style:normal;font-weight:bold">emphasis added</span><span style="font-style:normal">).</span></p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_12">
+	    <num>12.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Schedule 26 is entitled &#8220;<span style="font-style:italic">Dispute Resolution Procedure&#8221;. </span>Having set out some defined terms, it provides as follows:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <paragraph>
+		    <num style="color:#404040">&#8220;1.</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">The procedure set out in this Schedule (the Dispute Resolution Procedure) shall apply to any dispute, claim or difference arising out of or relating to this Contract (Dispute) except where it has been excluded from this procedure by an express term of this Contract.</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">2.</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">This Dispute Resolution Procedure shall not impose any pre-condition on any party or otherwise prevent or delay any party from commencing proceedings in any court of competent jurisdiction to obtain either:</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">2.1</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">an order (whether interlocutory, interim or final) restraining the other party from doing any act or compelling the other party to do any act; or </span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">2.2</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">summary judgment pursuant to the Civil Procedure Rules 1998, Part 24 for a liquidated sum.&#8221;</span></p>
+		    </content>
+		  </paragraph>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_13">
+	    <num>13.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The narrow exceptions created by paragraph 2 do not include reference to the need to commence proceedings in order to protect against the expiry of a limitation period.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_14">
+	    <num>14.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Schedule 26 goes on to make provision for the referral of disputes to a Liaison Committee, as follows:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in">&#8220;Liaison Committee</p>
+		    </content>
+		  </level>
+		  <paragraph>
+		    <num style="color:#404040">3.1</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">Subject to paragraph 2 and 6 of this Schedule, all Disputes shall first be referred to the Liaison Committee for resolution. Any decision of the Liaison Committee shall be final and binding unless the parties otherwise agree.</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">3.2</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">Where a Dispute is a Construction Dispute the Liaison Committee will convene and seek to resolve the Dispute within ten (10) Business Days of the referral of the Dispute&#8221;.</span></p>
+		    </content>
+		  </paragraph>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_15">
+	    <num>15.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Paragraphs 2 (to which I have already referred) and 6 (a fast track dispute resolution procedure) are not relevant here.  It is common ground that this claim is a &#8220;Construction Dispute&#8221; for the purposes of paragraph 3.2.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_16">
+	    <num>16.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Schedule 26 then provides that the parties &#8220;may&#8221; refer a Dispute to Mediation (paragraph 4) and Adjudication (paragraphs 5 and 6) before dealing with &#8220;<span style="font-style:italic">Court Proceedings</span>&#8221;:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <paragraph>
+		    <num style="color:#404040">&#8220;7.1</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">All Disputes, to the extent not finally resolved pursuant to the procedures set out in the foregoing provisions of this Schedule, shall be referred to the High Court of Justice in England by either party for resolution.  The parties agree that where the nature of the Dispute so allows, the Dispute shall be tried by a Judge of the Technology and Construction Court. To avoid doubt, this paragraph shall not preclude either party from commencing court proceedings to enforce any decisions of the Liaison Committee or the Adjudicator or to enforce any agreement reached under the mediation procedure.&#8221;</span></p>
+		    </content>
+		  </paragraph>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_17">
+	    <num>17.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Schedule 26 does not define &#8220;Liaison Committee&#8221;, which is instead defined in Schedule 1 of the Construction Contract as &#8220;&#8230;the committee referred to in clause 12 (Liaison Committee) of the Project Agreement&#8221;.  Key provisions of clause 12 of the Project Agreement (which itself cross refers to the Dispute Resolution Procedure in Schedule 26 of the Project Agreement) are as follows (with references to &#8220;Project Co&#8221; being references to CAP):</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in"><span style="font-style:normal">&#8220;</span>Liaison Committee</p>
+		    </content>
+		  </level>
+		  <paragraph>
+		    <num style="color:#404040">12.1</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">The Trust and Project Co shall establish and maintain throughout the Project Term a joint liaison committee (the "Liaison Committee"), consisting of three (3) representatives of the Trust (one of whom shall be appointed Chairman) and three (3) representatives of Project Co which shall have the functions described below.</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">12.2</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">The functions of the Liaison Committee shall be:</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">(a)</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">to provide a means for the joint review of issues relating to all day to day aspects of the performance of this Agreement;</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">(b)</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">to provide a forum for joint strategic discussion, considering actual and anticipated changes in the market and business of the Trust, and possible variations of this Agreement to reflect those changes or for the more efficient performance of this Agreement; and</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="font-weight:bold;color:#404040">(c)</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal;font-weight:bold">in certain circumstances, pursuant to Schedule 26 (Dispute Resolution Procedure), to provide a means of resolving disputes or disagreements between the parties amicably.</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">12.3</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">The role of the Liaison Committee is to make recommendations to the parties, which they may accept or reject at their complete discretion. Neither the Liaison Committee itself, nor its members acting in that capacity, shall have any authority to vary any of the provisions of this Agreement or to make any decision which is binding on the parties (save as expressly provided in Schedule 26 (Dispute Resolution Procedure)). Neither party shall rely on any act or omission of the Liaison Committee, or any member of the Liaison Committee acting in that capacity, so as to give rise to any waiver or personal bar in respect of any right, benefit or obligation of either party.</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">12.4</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">The parties shall appoint and remove their representatives on the Liaison Committee by written notice delivered to the other at any time&#8230;</span></p>
+		    </content>
+		  </paragraph>
+		  <level>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in">Procedures and practices</p>
+		    </content>
+		  </level>
+		  <paragraph>
+		    <num style="color:#404040">12.5</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">Subject to the provisions of this Agreement, the members of the Liaison Committee may adopt such procedures and practices for the conduct of the activities of the Liaison Committee as they consider appropriate from time to time and:</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="font-weight:bold;color:#404040">(a)</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal;font-weight:bold">may invite to any meeting of the Liaison Committee such other persons as its members may agree (in accordance with Clause 12.6)</span><span style="font-style:normal">; and</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">(b)</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">receive and review a report from any person agreed by its members.</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">12.6</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">Recommendations and other decisions of the Liaison Committee must have the affirmative vote of all those voting on the matter, which must include not less than one (1) representative of the Trust and not less than one (1) representative of Project Co.</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">12.7</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">Each member of the Liaison Committee shall have one (1) vote. The Chairman shall not have a right to a casting vote.</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">12.8</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">The Liaison Committee shall meet at least once each quarter (unless otherwise agreed by its members) and from time to time as necessary&#8230;</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">12.12</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">Minutes of all recommendations (including those made by telephone or other form of telecommunication) and meetings of the Liaison Committee shall be kept by Project Co and copies circulated promptly to the parties, normally within five (5) Business Days of the making of the recommendation or the holding of the meeting. A full set of minutes shall be open to inspection by either party at any time, upon request&#8221;</span></p>
+		    </content>
+		  </paragraph>
+		</embeddedStructure></block>
+	      <p><marker name="tab"/>(<span style="font-weight:bold">emphasis added</span>)<span style="font-weight:bold">.</span></p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_18">
+	    <num>18.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">A curiosity of these contractual provisions, insofar as they relate to the DRP under the Construction Contract (and not under the Project Agreement) is that they provide for the Liaison Committee to comprise <span style="text-decoration-line:underline;text-decoration-style:solid">only </span>representatives from the Trust and from CAP, albeit that there is provision for others to be invited to attend.  Kajima has no representation on the committee.  Only members of the Liaison Committee are entitled to vote and the minutes are open to inspection only by the parties to the Project Agreement.  In so far as paragraph 3.1 to the Construction Contract provides that &#8220;[a]ny decision of the Liaison Committee shall be final and binding unless the parties otherwise agree&#8221;, that decision would be made by the Trust and CAP; it would not involve Kajima.  Mr Hargreaves QC, on behalf of Kajima, accepted during the hearing that, in the circumstances, any such decision could not possibly be binding on Kajima.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_19">
+	    <num>19.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">I shall return to this point in due course, but for present purposes I agree with the submissions made by Mr Webb, on behalf of CAP, that it must (at best) be extremely doubtful whether obtaining a decision on a dispute between CAP and Kajima from such a committee is a particularly useful form of ADR.  </p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_4">
+	  <heading class="Heading1">The Background to these proceedings</heading>
+	  <paragraph eId="para_20">
+	    <num>20.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In about September 2018, concerns around cladding and fire-stopping issues were notified to Kajima Construction, which agreed to carry out remedial works at its own cost on a without prejudice basis.  Those works commenced in December 2018 but had to be sequenced over a long period of time in order to minimise disruption at the Hospital.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_21">
+	    <num>21.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Pursuant to the Construction Contract, the limitation period would have expired on 2 April 2019.  However, due to the ongoing remedial works, the parties agreed to a standstill agreement dated 29 March 2019, which was subsequently varied on four occasions (on 7 April 2020, 29 March 2021, 28 June 2021 and 27 September 2021) (the &#8220;<span style="font-weight:bold">Standstill Agreement</span>&#8221;) to protect their mutual positions.  The last variation lapsed on 29 December 2021, thereby bringing the extended limitation period to an end on that date.  The provisions of the Standstill Agreement made clear that it did not preclude (i) steps being taken under the Dispute Resolution Procedure in the Construction Contract, or (ii) the issue and service of proceedings in relation to the dispute between the parties, during the standstill period.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_22">
+	    <num>22.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">It is common ground that on four occasions in 2019 and once in 2020, the Liaison Committee convened to discuss the ongoing remedial works.  Kajima was invited to these meetings and generally attended.  However, it is Kajima&#8217;s case that none of these meetings amounted to a referral of a dispute for resolution, as required by paragraph 3.1 of Schedule 26 to the Construction Contract.  CAP maintains that the majority of issues arising in the claim against Kajima Construction were considered in detail by the Liaison Committee during the course of these meetings but it accepts that there was never an express referral of Kajima Construction&#8217;s liability for Deductions.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_23">
+	    <num>23.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">On 30 November 2021, Kajima Construction informed CAP that since its remedial works had now been largely completed with &#8220;<span style="font-style:italic">a very limited number</span>&#8221; of outstanding matters, it considered that it had reasonably met all possible liabilities that could arise from the design and construction of the Hospital and that therefore, it no longer wished to extend the standstill period beyond 29 December 2021. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_24">
+	    <num>24.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Kajima says that CAP was thereby put on notice that the limitation period would be coming to an end within 29 days and that, if it desired to issue proceedings before or by that date, the onus was on it to take appropriate steps under the DRP in the Construction Contract.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_25">
+	    <num>25.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In the first couple of weeks of December 2021, there ensued further correspondence between the parties, before CAP issued its Claim Form on 21 December 2021.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_26">
+	    <num>26.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The Claim Form alleges that the Trust has informed CAP that the Works contain &#8220;certain design and/or construction defects&#8221;.  These are identified as:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in"><span style="font-style:normal">&#8220;the presence of Polysiocyanurate (PIR) behind the cedar wood cladding and in voids behind the cheeks of the south back lines and along the external walls at level 10; the absence of cavity barriers behind Kingspan KS1000 metal composite panels; the absence of fire protection to steelwork; cedar cladding failing the surface spread of flame test (does not attain class 0); non-compliant softwood cladding to the hospital exterior (does not attain class 0), non-compliant composite cladding to the hospital exterior, the presence of unprotected openings (including non-fire rated windows); the absence of 1,000m lateral protection at junctions between internal compartment walls and external walls of the hospital; windows installed within the zone of the 1m wide vertical strips where compartmentation meets the external wall; the absence of 1,000mm lateral protection at junctions between the internal compartment walls and the wall enclosing the atrium ("the Defects").&#8221;</span></p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_27">
+	    <num>27.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">It is alleged that the Trust has required CAP to remedy the Defects and that it intends to pursue CAP for further sums arising out of the Defects, such as &#8220;contractual Deductions for the Works not being available for use&#8221;.  CAP asserts that the Defects arose from the failure on the part of Kajima Construction to comply with its obligations under the Construction Contract and/or breach of its tortious duty and it seeks &#8220;damages&#8221; and/or &#8220;sums due&#8221; pursuant to the terms of the Construction Contract or in tort.  The Claim Form also alleges that Kajima Europe is liable under the terms of the Guarantee.   The amount claimed is &#8220;to be ascertained, but in excess of &#163;300,000&#8221;.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_28">
+	    <num>28.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Pausing there, Kajima contends that it is clear that, as at the date of the Claim Form, CAP did not know the nature of the claim it wanted to bring against Kajima, the type of relief sought or even a rough ballpark figure of the value of any such claim.  It says that Kajima could not sensibly respond to such a claim, which has been brought solely to protect the limitation position. This forms the basis for an allegation of abuse of process to which I shall return but which is unrelated to any issue arising in respect of the DRP and did not form part of the original Kajima Application.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_29">
+	    <num>29.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Upon learning that the Claim Form had been issued, on 12 January 2022, Kajima requested that it be served.  In response, CAP sought Kajima&#8217;s consent to a stay of the proceedings in order to pursue the DRP, pointing out in a letter dated 26 January 2022 that &#8220;the Liaison Committee is a mandatory part of the dispute resolution process agreed&#8221;.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_30">
+	    <num>30.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">On 3 February 2022, CAP issued an application (the &#8220;<span style="font-weight:bold">Stay Application</span>&#8221;) seeking a two month stay.  On the same day, Kajima issued the Kajima Application.  The Stay Application was supported by a first witness statement from Mr William Cursham, CAP&#8217;s solicitor, expressly confirming that the stay was required (i) to &#8220;try and resolve the dispute via without prejudice discussions and/or contractually agreed ADR mechanism&#8221;; (ii) to &#8220;obtain details of the claim being made against [CAP] by its &#8216;upstream claimant&#8217;; and (iii) to &#8220;go through the Pre-Action process&#8221;.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_31">
+	    <num>31.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Mr Cursham explained in his first statement that the bulk of the claim involved effectively passing on to Kajima any liability that CAP is found to have to the Trust, together with a claim for CAP&#8217;s own losses, including professional and expert fees incurred in investigating the Defects.  He noted that Kajima had issued its own claim against one of its sub-contractors, English Architectural Glazing Limited (&#8220;<span style="font-weight:bold">EAGL</span>&#8221;), a claim which included a claim for its losses together with an indemnity in respect of any claim by CAP against Kajima.  He went on to confirm that the Claim Form was issued to protect CAP&#8217;s position.  In so far as the DRP is concerned, Mr Cursham stated that the parties had a contractual obligation to pursue that procedure.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_32">
+	    <num>32.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The Kajima Application was supported by the first witness statement of Mr Jonathan Tattersall, Kajima&#8217;s solicitor.  Mr Tattersall confirmed that, for the purposes of the Kajima Application, the position of Kajima Construction and Kajima Europe is identical and he set out Kajima&#8217;s grounds for submitting that the court does not have jurisdiction to try the claim, alternatively that it should not exercise any jurisdiction.  In addition, Mr Tattersall said that the Claim Form discloses no reasonable grounds for bringing the claim and/or is an abuse of the court&#8217;s process, although he did not identify the grounds for this alternative assertion.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_33">
+	    <num>33.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The applications were considered on paper by O&#8217;Farrell J on 7 February 2022.  She ordered that the time for service of CAP&#8217;s Particulars of Claim be extended to 8 April 2022, made provision for the service of further evidence in the Kajima Application and listed that application for hearing.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_34">
+	    <num>34.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">On 18 March 2022 CAP wrote to Kajima Construction stating that it was &#8220;hereby [referring] this matter to the Liaison Committee for resolution&#8221; and proposing dates for a meeting of the Liaison Committee.  In its response of 23 March 2022, Kajima contended that it had no clarity over the nature of any dispute and pointed out that, in any event, the limitation period had now expired such that there was now no point in referring the dispute to the Liaison Committee.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_35">
+	    <num>35.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Nevertheless the Liaison Committee met on 11 April 2022.  No representative from Kajima was in attendance.  It is CAP&#8217;s case that, at this meeting, Kajima Construction&#8217;s liability for Deductions was &#8220;discussed and recorded&#8221;.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_36">
+	    <num>36.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">CAP served evidence in response to the Kajima Application in the form of a second statement from Mr Cursham on 6 April 2022.  Amongst other things Mr Cursham points out that the proceedings against EAGL have been compromised by CAP.  He also  confirms CAP&#8217;s understanding that &#8220;the usual resolution where a party commences proceedings before the contractual or pre-action dispute resolution process has run its course is to stay the proceedings&#8221;.  He points out that not only is this acceptable to CAP but that it has applied for, and obtained, such a stay of its own volition.  In response, Kajima served a second statement from Mr Tattersall dated 19 April 2022, pointing out, amongst other things, that CAP has not in fact obtained a stay of the proceedings (merely an extension of time) and that it has no extant application for a stay before the Court at this hearing.  Mr Tattersall also made the point that Kajima&#8217;s supply chain litigation involved two other parties in addition to EAGL.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_37">
+	    <num>37.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">CAP served its Particulars of Claim on 6 April 2022.  These set out the Defects identified in the Claim Form in more detail, alleging breach of contract against Kajima Construction.  Paragraph 51 of the Particulars of Claim acknowledges that Kajima Construction has carried out remedial works, which were completed in or around March 2022.  Losses suffered by CAP are alleged to fall into two categories: first, liability for Deductions levied or to be levied by the Trust under the Project Agreement (said by the Trust to be &#8220;a little under &#163;14 million if the remedial works had completed by 30 September 2020&#8221;, a sum which is disputed by CAP), and second, CAP&#8217;s own costs of investigating and dealing with the defects (said to total &#163;352,305 to the end of December 2021).  Kajima Europe is said to be liable under the Guarantee insofar as Kajima Construction is found liable to CAP.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_38">
+	    <num>38.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In acknowledging service on 14 April 2022, Kajima identified that it intended to contest jurisdiction.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_5">
+	  <heading class="Heading1">the applicable law</heading>
+	  <paragraph eId="para_39">
+	    <num>39.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The parties referred me to a number of authorities in which the courts have considered the effect of a contractual agreement to refer a dispute to ADR.  In the most recent, <span style="font-style:italic">Ohpen Operations UK Ltd v Invesco Fund Managers Ltd </span>[2019] BLR 576, O&#8217;Farrell J derived the following principles from the authorities dealing with the circumstances in which the court may stay proceedings where a party seeks to enforce an alternative dispute resolution provision:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <paragraph>
+		    <num style="color:#404040">&#8220;(i)</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">The Agreement must create an enforceable obligation requiring the Parties to engage in alternative dispute resolution. </span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">(ii)</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal;font-weight:bold">The obligation must be expressed clearly as a condition precedent to court proceedings or arbitration.</span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">(iii)</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">The dispute resolution process to be followed does not have to be formal but must be suf&#64257;ciently clear and certain by reference to objective criteria, including machinery to appoint a mediator or determine any other necessary step in the procedure without the requirement for any further agreement by the Parties. </span></p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">(iv)</num>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;text-indent:0.4in"><span style="font-style:normal">The court has a discretion to stay proceedings commenced in breach of an enforceable dispute resolution agreement. In exercising its discretion, the court will have regard to the public policy interest in upholding the Parties&#8217; commercial agreement and furthering the overriding objective in assisting the Parties to resolve their disputes&#8221;.</span></p>
+		    </content>
+		  </paragraph>
+		  <level>
+		    <content>
+		      <p class="Quote" style="text-align:left;margin-left:0.6in"><span style="font-style:normal;font-weight:bold">(emphasis added)</span></p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_40">
+	    <num>40.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">O&#8217;Farrell J accepted (at [52]-[54]) that the ADR provision at issue in that case did in fact operate as a condition precedent to the commencement of legal proceedings and she stayed the proceedings to permit mediation to take place.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_41">
+	    <num>41.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Principles (i), (iii) and (iv) identified by O&#8217;Farrell J were not in issue before me and I shall need to return to them in due course.  However, Mr Webb argued that in referring at (ii) to the need for the obligation to be expressed clearly as a condition precedent to court proceedings or arbitration, O&#8217;Farrell J went beyond the guidance in the authorities to which she had referred.  In his submission, those authorities (and other authorities to which the judge had not referred) evidence a well-established approach to dealing with the existence of a mandatory dispute resolution clause which does not involve seeking to determine whether it is also a condition precedent.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_42">
+	    <num>42.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In <span style="font-style:italic">Channel Tunnel v Balfour Beatty Ltd </span><ref href="#" uk:canonical="[1993] AC 334" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="1993">[1993] AC 334</ref>, the relevant clause of the contract provided for initial reference of disputes to a panel of experts and thereafter provided for final settlement by arbitration.  The House of Lords held that a court has inherent power to stay proceedings brought before it in breach of such an agreement.  The clause in question was plainly a mandatory provision, negotiated at arms&#8217; length by commercial parties such that there was a presumption that &#8220;those who make agreements for the resolution of disputes must show good reasons for departing from them&#8221; (per Lord Mustill at 353A-D).  However, there was no suggestion that the clause created a contractual condition precedent (or that such was necessary prior to the grant of a stay).  On the subject of the court&#8217;s jurisdiction, Lord Mustill said this at p.362D-E:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in"><span style="font-style:normal">&#8220;</span><span style="font-style:normal;color:#000000">Here, it is quite clear that the presence of the clause does not deprive the court of jurisdiction over a dispute arising under the contract. If an action is brought to enforce the contract, and either the defendant does not apply for a stay, or the court decides in its discretion not to grant one, the action proceeds in exactly the same way as if the arbitration clause did not exist. Moreover even if the court does choose to grant a stay, the court retains its jurisdiction over the dispute. If all goes well this jurisdiction will never be exercised, but if the arbitration breaks down the court is entitled to resume seizing of the dispute and carry it forward to judgment.&#8221;</span></p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_43">
+	    <num>43.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in"><span style="font-style:italic">Channel Tunnel </span>was applied in <span style="font-style:italic">DGT Steel and Cladding Ltd v Cubitt Building and Interiors Ltd </span><ref href="#" uk:canonical="[2008] Bus LR 1" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="2008">[2008] Bus LR 1</ref>32, a case in which the relevant clause provided that &#8220;Any dispute, question or difference arising under or in connection with the subcontract shall, in the first instance, be submitted to adjudication&#8230;and thereafter to the exclusive jurisdiction of the English courts&#8221;.  Judge Coulson QC, as he then was, identified the relevant principles of law in [5]-[9] of his judgment and reiterated the court&#8217;s inherent jurisdiction to stay proceedings brought in breach of a contractually agreed dispute resolution procedure.  It does not appear to have been argued that the clause in this case was a condition precedent and nor does the Judge suggest that such was required if the court was to exercise its discretion to stay the proceedings.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_44">
+	    <num>44.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">As for the authorities on which O&#8217;Farrell J relied at paragraphs [28]-[31] of her judgment in <span style="font-style:italic">Ohpen</span>, only one, <span style="font-style:italic">Cable &amp; Wireless Plc v IBM UK Ltd</span> [2003] BLR 89, is concerned with the power to stay court proceedings pending compliance with contractual machinery for ADR.  In the judgment of Colman J, the focus was very firmly on the mandatory nature of the relevant clause; there is no mention of any requirement that such clause should be a condition precedent and indeed the issue of whether the ADR provision was a condition precedent did not directly arise.  Colman J emphasised the importance of giving effect to the parties&#8217; chosen dispute resolution method (which he described at page 96 as &#8220;a free-standing agreement ancillary to the main contract and capable of being enforced by a stay of the proceedings or by injunction absent any pending proceedings&#8221;) and he observed that &#8220;strong cause would have to be shown before a court could be justified in declining to enforce such agreement&#8221;.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_45">
+	    <num>45.</num>
+	    <intro>
+	      <p class="BodyText" style="margin-left:0.39in">All of the other judgments on which O&#8217;Farrell J relies are judgments in which there appears to have been little or no dispute over whether the relevant provisions for dispute resolution were conditions precedent to referral <span style="text-decoration-line:underline;text-decoration-style:solid">to arbitration</span>:</p>
+	    </intro>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">i)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in"><span style="font-style:italic">Holloway v Chancery Mead Ltd </span>[2007] 117 ConLR 30, concerned a provision that expressly required a particular form of dispute resolution to be a condition precedent to arbitration.  Much of Ramsay J&#8217;s judgment focusses on the enforceability of dispute resolution procedures, an issue to which I shall return. At [79]-[80] he looked in particular at the issue of certainty, referring to the test of certainty identified by Einstein J sitting in the Supreme Court of <span style="font-style:italic">New South Wales in Aiton Australia Pty Ltd v Transfield Pty Ltd</span> [1999] NSWSC 996, including that the requirement for sufficient certainty would be met if the obligation was in <span style="font-style:italic">Scott v Avery</span> form &#8220;so that completion of mediation is a condition precedent to court proceedings&#8221;.  However that test was not adopted by Ramsey J in his formulation of the principles at [81] and at [85] he expressly said that, on the facts, the clause with which he was concerned &#8220;imposed a requirement or condition precedent&#8221; requiring the parties to go through the dispute resolution procedure before arbitrating.</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">ii)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in"><span style="font-style:italic">Tang v Grant Thornton International Ltd</span> [2013] 1 ALL ER (Comm) 1226, included the question of whether pre-arbitration conciliation steps were conditions precedent to an arbitral reference. There seems to have been no dispute over whether the relevant provision was capable of being a condition precedent &#8211; the dispute turned on whether the provision was sufficiently precise or certain to be contractually binding.</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">iii)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in;text-indent:0.11in"><span style="font-style:italic">Emirates Trading Agency LLC v Prime Mineral Exports Pte Ltd </span><ref href="#" uk:canonical="[2015] 1 WLR 1145" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="2015">[2015] 1 WLR 1145</ref> concerned the question of whether what appears to have been an accepted condition precedent was unenforceable as a mere agreement to negotiate. Teare J appears to have had no difficulty in accepting that the mandatory requirement for &#8220;friendly discussions&#8221; to resolve the claim was a condition precedent to the right to refer the claim to arbitration. He emphasised the public interest in giving effect to such clauses (at [50]) and he upheld the clause in that case as sufficiently certain.  On the facts, he found that the requirements of the clause had been satisfied and so &#8220;The arbitrators have jurisdiction to decide the dispute between [the parties] because the condition precedent to arbitration, although enforceable, was satisfied&#8221;.</p>
+	      </content>
+	    </subparagraph>
+	  </paragraph>
+	  <paragraph eId="para_46">
+	    <num>46.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In short notes provided after the hearing, both counsel cautioned against placing significance upon cases concerning ADR provisions prior to arbitration.  Arbitration is a consensual process having a contractual basis, whereas the right to litigate arises as a matter of general law.  Mr Hargreaves expressly recognised in a footnote to his skeleton argument that, in the arbitration context, &#8220;there now exists a considerable amount of debate as to whether such questions are questions of jurisdiction or admissibility&#8221;.  Accordingly he accepted that &#8220;those authorities which turn on principles of arbitration law are not of direct application here&#8221;.  This point is amply borne out by a reading of <span style="font-style:italic">NWA v NVF </span><ref href="https://caselaw.nationalarchives.gov.uk/ewhc/comm/2021/2666" uk:canonical="[2021] EWHC 2666 (Comm)" uk:isNeutral="true" uk:origin="TNA" uk:type="case" uk:year="2021">[2021] EWHC 2666 (Comm)</ref> per Calver J at [31]-[60], including (at [59]) criticism of <span style="font-style:italic">Emirates Trading</span> for dealing with the issue at stake as a matter of jurisdiction.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_47">
+	    <num>47.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Stripping out the cases dealing with ADR provisions prior to arbitration, I am inclined to agree with Mr Webb that (at least in this jurisdiction) the courts do not appear to have distinguished between mandatory obligations and conditions precedent for the purposes of deciding whether to enforce dispute resolution clauses prior to the commencement of litigation in court.  In both <span style="font-style:italic">Channel Tunnel</span> and <span style="font-style:italic">Cable &amp; Wireless</span> the focus was purely on the mandatory nature of the clauses and there was no suggestion that the relevant ADR provision either fell within the category of a condition precedent, or needed to fall within that category for the purposes of enforcement.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_48">
+	    <num>48.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Thus, in so far as O&#8217;Farrell J observes in <span style="font-style:italic">Ohpen</span> that the obligation must be expressed clearly as a condition precedent to court proceedings before the court will order that the proceedings be stayed, I respectfully disagree.  O&#8217;Farrell J does not appear to have received submissions as to the significance or otherwise of the &#8220;arbitration&#8221; cases and it is plain that authorities decided since <span style="font-style:italic">Ohpen</span> have raised question marks about aspects of the approach taken in (at least) <span style="font-style:italic">Emirates Trading </span>and <span style="font-style:italic">Tang. </span>In my judgment the relevant authorities dealing with <span style="text-decoration-line:underline;text-decoration-style:solid">court proceedings</span> support the proposition that the court has an inherent jurisdiction to stay such proceedings for the enforcement of an alternative dispute resolution provision where the clause creates a mandatory obligation and where it is enforceable (i.e. where it satisfies the other requirements identified by O&#8217;Farrell J).</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_6">
+	  <heading class="Heading1">The Jurisdictional Challenge</heading>
+	  <paragraph eId="para_49">
+	    <num>49.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Insofar as material, CPR 11 provides as follows:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <paragraph>
+		    <intro>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;margin-right:0.6in"><span style="font-style:normal">&#8220;11-(1) A defendant who wishes to-</span></p>
+		    </intro>
+		    <subparagraph>
+		      <num style="color:#404040;margin-left:1.25in;text-indent:-0.25in">(a)</num>
+		      <content>
+			<p class="Quote" style="text-align:justify;margin-left:1.25in;margin-right:0.6in;text-indent:0.12in"><span style="font-style:normal">dispute the court&#8217;s jurisdiction to try the claim; or</span></p>
+		      </content>
+		    </subparagraph>
+		    <subparagraph>
+		      <num style="color:#404040;margin-left:1.25in;text-indent:-0.25in">(b)</num>
+		      <content>
+			<p class="Quote" style="text-align:justify;margin-left:1.25in;margin-right:0.6in;text-indent:0.12in"><span style="font-style:normal">argue that the court should not exercise its jurisdiction,</span></p>
+		      </content>
+		    </subparagraph>
+		  </paragraph>
+		  <paragraph>
+		    <intro>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;margin-right:0.6in"><span style="font-style:normal">may apply to the court for an order declaring that it has no such jurisdiction or should not exercise any jurisdiction which it may have.</span></p>
+		    </intro>
+		    <subparagraph>
+		      <content>
+			<p class="Quote" style="text-align:justify;margin-left:0.6in;margin-right:0.6in"><marker name="tab"/><span style="font-style:normal">&#8230;</span></p>
+		      </content>
+		    </subparagraph>
+		  </paragraph>
+		  <paragraph>
+		    <num style="color:#404040">(6)</num>
+		    <intro>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in;margin-right:0.6in;text-indent:0.4in"><span style="font-style:normal">An order containing a declaration that the court has no jurisdiction or will not exercise its jurisdiction may also make further provision including-</span></p>
+		    </intro>
+		    <subparagraph>
+		      <num style="color:#404040">(a)</num>
+		      <content>
+			<p class="Quote" style="text-align:justify;margin-left:0.6in;margin-right:0.6in;text-indent:0.4in"><span style="font-style:normal">setting aside the claim form;</span></p>
+		      </content>
+		    </subparagraph>
+		    <subparagraph>
+		      <num style="color:#404040">(b)</num>
+		      <content>
+			<p class="Quote" style="text-align:justify;margin-left:0.6in;margin-right:0.6in;text-indent:0.4in"><span style="font-style:normal">setting aside service of the claim form;</span></p>
+		      </content>
+		    </subparagraph>
+		    <subparagraph>
+		      <content>
+			<p class="Quote" style="text-align:justify;margin-left:0.6in;margin-right:0.6in"><marker name="tab"/><span style="font-style:normal">&#8230;</span></p>
+		      </content>
+		    </subparagraph>
+		    <subparagraph>
+		      <num style="color:#404040">(d)</num>
+		      <content>
+			<p class="Quote" style="text-align:justify;margin-left:0.6in;margin-right:0.6in;text-indent:0.4in"><span style="font-style:normal">staying the proceedings.&#8221;</span></p>
+		      </content>
+		    </subparagraph>
+		  </paragraph>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_50">
+	    <num>50.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The concept of jurisdiction in CPR 11 is concerned not with the court&#8217;s territorial jurisdiction, but with the court&#8217;s power or authority to try a claim (see <span style="font-style:italic">Hoddinott v Persimmon Homes (Wessex) Ltd </span><ref href="https://caselaw.nationalarchives.gov.uk/ewca/civ/2007/1203" uk:canonical="[2007] EWCA Civ 1203" uk:isNeutral="true" uk:origin="TNA" uk:type="case" uk:year="2007">[2007] EWCA Civ 1203</ref> per Dyson LJ at [23]).</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_51">
+	    <num>51.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">It appears to be common ground, that CPR 11 consolidates two logically and juridically separate types of challenge (see <span style="font-style:italic">IMS SA v Capital Oil and Gas Industries Ltd </span><ref href="https://caselaw.nationalarchives.gov.uk/ewhc/comm/2016/1956" uk:canonical="[2016] EWHC 1956 (Comm)" uk:isNeutral="true" uk:origin="TNA" uk:type="case" uk:year="2016">[2016] EWHC 1956 (Comm)</ref> per Popplewell J at [27] and [34]).  First, a complaint that the court&#8217;s jurisdiction has not been successfully invoked (for example by reason of defective service); second an assertion that the court should decline to exercise its discretion (for example on grounds of <span style="font-style:italic">forum non conveniens</span>).  At [28] Popplewell J said this:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in"><span style="font-style:normal">&#8220;The two types of challenge are logically and juridically separate and distinct. Moreover they typically involve di&#64256;erent forms of relief. Where there has been no valid service necessary to found in personam jurisdiction, the court will set aside service and set aside the claim form. On the other hand where the challenge is to the exercise of jurisdiction on grounds of forum non conveniens, the appropriate relief is usually a stay of proceedings, which is capable of being lifted, if appropriate, in the light of subsequent events.&#8221;</span></p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_52">
+	    <num>52.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Thus in cases where the parties have contracted out of the English courts, there is a discretion to stay proceedings (see <span style="font-style:italic">The Pioneer Container</span> <ref href="#" uk:canonical="[1994] 2 AC 324" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="1994">[1994] 2 AC 324</ref> at 347F).</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_7">
+	  <heading class="Heading2">The Issues:</heading>
+	  <paragraph eId="para_53">
+	    <num>53.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The Kajima Application raises two main issues under CPR 11: the first is the effect of the alleged failure to comply with the DRP and, in particular, whether such failure has the effect of ousting the jurisdiction of the court; the second is whether, even if the court has jurisdiction, it should nevertheless decline to exercise it in the circumstances of this case.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_54">
+	    <num>54.</num>
+	    <intro>
+	      <p class="BodyText" style="margin-left:0.39in">The parties identified the questions falling within these two main issues in slightly different ways, but in my judgment, the two main issues referred to above require consideration of the following questions:</p>
+	    </intro>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">i)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">whether the DRP gives rise to a condition precedent, as Kajima contends, or whether it is a mandatory jurisdiction provision as CAP contends;</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">ii)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">whether the provisions of the DRP are enforceable;</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">iii)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in;text-indent:0.11in">whether, if enforceable, the provisions of the DRP were complied with by CAP in advance of the issue of the Claim Form;</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">iv)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">whether either CPR 11(1)(a) or (b) is engaged;</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">v)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">if CPR 11(1)(b) is engaged, how the court should exercise its discretion in the circumstances of this case.</p>
+	      </content>
+	    </subparagraph>
+	  </paragraph>
+	</level>
+	<level eId="lvl_8">
+	  <heading class="Heading2">Condition Precedent or Mandatory provision? </heading>
+	  <paragraph eId="para_55">
+	    <num>55.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">It is an important part of Kajima&#8217;s case in its written submissions that the DRP is a condition precedent, essentially because it contends that the court&#8217;s jurisdiction is expressly subject to compliance with that condition precedent.  Kajima relies for this contention on <span style="font-style:italic">Scott v Avery </span>(1856) 5 HL Cas 811.  It says that, in the circumstances, the right to bring a claim had not arisen as at the date the Claim Form was issued.  As I understood its case, this is Kajima&#8217;s route in to engaging CPR 11.1(a), although as became clear during the hearing, that route was not open to Kajima in light of the authorities. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_56">
+	    <num>56.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Perhaps of more significance, is Kajima&#8217;s argument that the existence of a condition precedent to litigation gives rise to a jurisdictional issue which will engage the provisions of CPR 11(1)(b), such that there is scope for the court to consider (in the exercise of its discretion) the expanded menu of options for relief provided pursuant to CPR 11(6).  This menu features remedies which go far beyond merely staying the proceedings.  This could be of particular significance in the context of a situation in which legal proceedings have been commenced shortly before expiry of the limitation period and in circumstances where an ADR provision which is a condition precedent to the commencement of such proceedings has not been complied with.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_57">
+	    <num>57.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Mr Webb acknowledges that the DRP creates a mandatory requirement but says that it does not create a condition precedent.  However, he says that even if the DRP is properly to be viewed as a condition precedent, that should make no difference because ADR clauses do not have the effect of ousting the jurisdiction of the court.  Mr Webb points out that he is unaware of any authority in which a claim has been struck out or set aside for failure to comply with a contractual ADR provision.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_58">
+	    <num>58.</num>
+	    <intro>
+	      <p class="BodyText" style="margin-left:0.39in">On analysis it seems to me that the DRP, in so far as it concerns the requirement to refer disputes to the Liaison Committee under paragraph 3 of Schedule 26 to the Construction Contract, is properly to be interpreted as a condition precedent to the commencement of litigation. My reasons are as follows:</p>
+	    </intro>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">i)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">The court&#8217;s task in interpreting the Construction Contract is to apply the ordinary and well known principles of contractual interpretation, i.e. to ascertain the objective meaning of the language used by the parties to express their agreement (see the succinct summary of these principles in <span style="font-style:italic">Lukoil Asia Pacific Pte Limited v Ocean Tankers (Pte) Limited </span><ref href="https://caselaw.nationalarchives.gov.uk/ewhc/comm/2018/163" uk:canonical="[2018] EWHC 163 (Comm)" uk:isNeutral="true" uk:origin="TNA" uk:type="case" uk:year="2018">[2018] EWHC 163 (Comm)</ref> per Popplewell J at [8]).  </p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">ii)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">It is not necessary for the words &#8220;condition precedent&#8221; to be used, as long as &#8220;the words used are clear that the right to commence proceedings is subject to the failure of the dispute resolution procedure&#8221; (see <span style="font-style:italic">Ohpen Operations UK Ltd v Invesco Fund Managers Ltd </span>[2019] BLR 576, per O&#8217;Farrell J at [53]).  It is necessary to have more than a mere statement that compliance with the dispute resolution procedure is mandatory;</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">iii)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in;text-indent:0.11in">The wording of clause 56 of the Construction Contract does no more than require a dispute to be resolved in accordance with the DRP in Schedule 26 &#8211; as Mr Webb submitted, this is not enough in itself to give rise to a condition precedent.</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">iv)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">However, on the interpretation for which Mr Hargreaves contends, clause 68.2 of the Construction Contract (&#8220;Subject to the provisions of the Dispute Resolution Procedure&#8230;&#8221;) anticipates that the right to commence court proceedings is subject to compliance with the DRP.  When viewed together with the other provisions to which Mr Hargreaves drew my attention, I agree with him that the obvious purpose of the relevant provisions in the DRP (objectively construed) is to require the mandatory referral to the Liaison Committee for resolution before the parties become entitled to institute proceedings.  </p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">v)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">The key provisions which support this interpretation and which evidence a clear chronological sequence in the operation of the contractual machinery are: (a) paragraph 2 of Schedule 26, which appears to anticipate the existence of pre-conditions to the commencement of proceedings by reason of the creation of express exceptions; (b) paragraph 3.1 of Schedule 26 which expressly provides that &#8220;all Disputes <span style="font-weight:bold">shall first</span> be referred to the Liaison Committee for resolution&#8221; (<span style="font-weight:bold">emphasis added</span>); (c) paragraph 3.2 of Schedule 26 which envisages that in the case of a Construction Dispute the Liaison Committee will convene and seek to resolve the Dispute within 10 days of referral; and (d) paragraph 7.1 of Schedule 26 which expressly provides that all disputes shall be referred to the High Court &#8220;<span style="font-weight:bold">to the extent not finally resolved</span> pursuant to the [DRP in Schedule 26]&#8221; (<span style="font-weight:bold">emphasis added</span>).  </p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">vi)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">I agree with Mr Hargreaves that the wording of the relevant clause in <span style="font-style:italic">Ohpen</span> (&#8220;[i]f a Dispute is not resolved in accordance with the Dispute Procedure, then such Dispute can be submitted&#8230;to the exclusive jurisdiction of the English courts&#8221;) is similar to the wording of the various clauses in this case which provide for Disputes &#8220;first&#8221; to be referred to the Liaison Committee and then &#8220;to the extent not finally resolved&#8221; to the High Court.  Both clauses provide for a sequence which must be followed before legal proceedings can be commenced.</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">vii)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in;text-indent:0.11in">Mr Webb suggested that an alternative interpretation of clause 68.2 is that the court has exclusive jurisdiction to resolve disputes but that such exclusivity is subject to the provisions of the DRP which provide for jurisdiction to be exercised elsewhere &#8211; i.e. by an adjudicator.  In other words that the true purpose of the opening words of clause 68.2 is to save the adjudication provisions in the DRP from being overridden by the exclusive jurisdiction clause.  However, when 68.2 is read together with the other provisions to which I have referred above, I do not consider that Mr Webb&#8217;s alternative interpretation accurately reflects the parties&#8217; intentions, objectively construed.</p>
+	      </content>
+	    </subparagraph>
+	  </paragraph>
+	</level>
+	<level eId="lvl_9">
+	  <heading class="Heading2">Is the Dispute Resolution Procedure enforceable?</heading>
+	  <paragraph eId="para_59">
+	    <num>59.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">It was common ground at the hearing that, if it is to be enforceable, the DRP must be &#8220;sufficiently clear and certain by reference to objective criteria&#8230;&#8221; (<span style="font-style:italic">Ohpen</span> at [32(iii)]).</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_60">
+	    <num>60.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">This overarching requirement is derived from the requirements identified in <span style="font-style:italic">Holloway</span> at [81]:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in"><span style="font-style:normal">&#8220;It seems to me that considering the above authorities the principles to be derived are that the ADR clause must meet at least the following three requirements: first, that the process must be sufficiently certain in that there should not be the need for an agreement at any stage before matters can proceed. Secondly, the administrative processes for selecting a party to resolve the dispute and to pay that person should also be defined. Thirdly, the process or at least a model of the process should be set out so that the detail of the process is sufficiently certain.&#8221;</span></p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	      <p><marker name="tab"/>and also (albeit put slightly differently) in <span style="font-style:italic">Tang</span> at [60]:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in"><span style="font-style:normal">&#8220;In the context of a positive obligation to attempt to resolve a dispute or difference amicably before referring a matter to arbitration or bringing proceedings the test is whether the provision prescribes, without the need for further agreement, (a) a sufficiently certain and unequivocal commitment to commence a process (b) from which may be discerned what steps each party is required to take to put the process in place and which is (c) sufficiently clearly defined to enable the court to determine objectively (i) what under that process is the minimum required of the parties to the dispute in terms of their participation in it and (ii) when or how the process will be exhausted or properly terminable without breach.&#8221;</span></p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_61">
+	    <num>61.</num>
+	    <intro>
+	      <p class="BodyText" style="margin-left:0.39in">In my judgment, paragraph 3 of Schedule 26 of the Construction Contract, when read together with clause 12 of the Project Agreement, does not comply with these requirements for the following reasons:</p>
+	    </intro>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">i)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">There is no meaningful description of the process to be followed.  Clause 12.5 of the Project Agreement provides that the Liaison Committee can make its own rules and procedures.  These are not anywhere identified in the Project Agreement (and there is no evidence that the Liaison Committee has identified any rules and procedures to apply to dispute resolution in the context of the Construction Contract).  Accordingly it is unclear how the Liaison Committee will &#8220;seek to resolve the Dispute&#8221;.  One might ask how it will identify the dispute in the absence of one of the parties to the Construction Contract?  Will it invite the attendance of representatives from Kajima at a meeting? What if Kajima refuses to attend?  Kajima&#8217;s attendance would require agreement and any failure to attend could not be in breach of contract given that there is no contractual obligation on the part of Kajima to attend the Liaison Committee.  Furthermore, there is no obligation on the Trust (which is represented on the Liaison Committee) to play its part in any particular way.  Indeed, it is unclear what its role may be in the context of a dispute between CAP and Kajima (and the evidence of Mr Tattersall indicates that throughout the remedial works the Trust has in fact been concerned only with its contractual dealings with CAP and that Kajima has attended meetings only to report on remedial works, albeit this is obviously not relevant to the issue of interpretation).</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">ii)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">There is therefore no unequivocal commitment to engage in any particular ADR procedure (see for example <span style="font-style:italic">Sul Am&#233;rica Cia Nacional de Seguros SA v Enesa Engenharia SA</span> <ref href="#" uk:canonical="[2012] 1 Lloyd's Rep 275" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="2012">[2012] 1 Lloyds LR 275</ref> at [27] &#8211; the decision of Cooke J in this case was upheld by the Court of Appeal).  In circumstances where Kajima is not obliged to take part in the process (and has no right to do so), it is impossible to see how the process can be said to &#8220;provide a means of <span style="font-weight:bold">resolving </span>disputes or disagreements between the parties <span style="font-weight:bold">amicably</span>&#8221; (<span style="font-weight:bold">emphasis added</span>).  Whilst the word &#8220;resolution&#8221; in the context of court proceedings means a final determination, it seems to me that it has a rather different meaning in the context of a dispute resolution process which is intended to achieve an amicable outcome.  I cannot see how it is possible to &#8220;resolve&#8221; a dispute between two parties amicably when one is not involved in the process.   &#8220;The parties&#8221; referred to in clause 12 of the Project Agreement are the Trust and CAP.  There is no procedure that would enable disputes as between CAP and Kajima to be resolved &#8220;amicably&#8221;.  This appears to me to give rise to an obvious lack of certainty, not least because a court would have &#8220;insufficient objective criteria to decide whether one or both parties were in compliance or breach&#8221; (see Colman J in <span style="font-style:italic">Cable &amp; Wireless </span>at [23]).  </p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">iii)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in;text-indent:0.11in">Further, it is unclear how a dispute between CAP and Kajima should be referred to the Liaison Committee.  This element of uncertainty has led to disagreement between the parties at this hearing over whether the dispute in issue has in fact been referred to the Liaison Committee or not.  Clause 12.2 of the Project Agreement identifies various functions of the Liaison Committee without providing any clarity or certainty as to the circumstances in which the Liaison Committee will be deemed to be &#8220;providing a means of resolving disputes or disagreements&#8221;.</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">iv)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">It is unclear what impact any decision of the Liaison Committee has on Kajima.  Pursuant to paragraph 3.1 of Schedule 26 to the Construction Contract, &#8220;Any decision of the Liaison Committee shall be final and binding unless the parties otherwise agree&#8221;.  Mr Hargreaves contends that the reference to &#8220;the parties&#8221; here must be a reference to the Trust and CAP.  If he is right about that, then this process has no final or binding effect on Kajima and so is rendered pointless; the Liaison Committee involving the Trust and CAP can make a decision that will have no impact on Kajima.  If, in fact, the parties to the Construction Contract intended the reference in paragraph 3.1 to be a reference to themselves, then the result is no less puzzling; it would subject Kajima to a final and binding decision from a committee of which it is not a member, save where Kajima has agreed otherwise with CAP.  Once again, it is difficult to see how this could possibly be an amicable resolution of the dispute.</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">v)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">It is not clear when the process of referral to the Liaison Committee comes to an end such that the dispute is &#8220;not finally resolved&#8221; for the purposes of paragraph 7.1 of Schedule 26 to the Construction Contract, i.e. it is unclear when the condition precedent is satisfied.  It seems unlikely that referral on its own can satisfy the condition precedent, but it is otherwise unclear from paragraph 3.1 whether a resolution or decision is required before litigation may ensue.  Paragraph 3.2 requires the Liaison Committee to &#8220;seek to resolve&#8221; the dispute within 10 days of referral, but if there is no committee meeting in that time or if the initial committee meeting decides that further information is required or that for some other reason a second meeting must be convened, it is unclear whether litigation may nevertheless be commenced.  Mr Hargreaves argued that litigation was possible once the 10 day period identified in paragraph 3.2 had expired, but I do not consider that is clear from the wording.  The words &#8220;to the extent not finally resolved&#8221; in paragraph 7.1 might be said to import an understanding that a proper opportunity will have been given to the Liaison Committee to arrive at a final resolution. Deciding when the dispute has not been &#8220;finally resolved&#8221; and thus when legal proceedings might be commenced does not seem to me to be straightforward or certain.</p>
+	      </content>
+	    </subparagraph>
+	  </paragraph>
+	  <paragraph eId="para_62">
+	    <num>62.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Of course, the court should be slow to deny enforceability and it is clear from <span style="font-style:italic">Tang</span> at [59] (applying amongst others, the Court of Appeal&#8217;s decision in <span style="font-style:italic">Sul Am&#233;rica Cia Nacional de Seguros SA v Enesa Engenharia SA</span> <ref href="https://caselaw.nationalarchives.gov.uk/ewca/civ/2012/638" uk:canonical="[2012] EWCA Civ 638" uk:isNeutral="true" uk:origin="TNA" uk:type="case" uk:year="2012">[2012] EWCA Civ 638</ref> and <span style="font-style:italic">Cable &amp; Wireless</span>) that the court must be &#8220;astute to consider each case on its own terms. The test is not whether a clause is a valid provision for a recognised process of ADR: it is whether the obligations and/or negative instructions it imposes are sufficiently clear and certain to be given legal effect&#8221;. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_63">
+	    <num>63.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">However, in all the circumstances identified above, I consider that the relevant provisions in this case are not apt to create an enforceable obligation to commence or participate in a dispute resolution process designed amicably to resolve the dispute between the parties to the Construction Contract.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_64">
+	    <num>64.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Mr Hargreaves accepted during his oral submissions that the DRP in the Construction Contract is &#8220;slightly unusual and surprising&#8221; but he maintained that it was sufficiently certain to be enforceable and he pointed to correspondence from CAP&#8217;s solicitors insisting on the need to undertake the mandatory DRP, a stance that was echoed in Mr Cursham&#8217;s evidence.  Mr Hargreaves cautioned the court against substituting its own views as to the utility or otherwise of the process.  At one point he observed that the court should be slow to find clauses in a relational contract to be unenforceable although he accepted that the fact that the Construction Contract may be a relational contract does not in any way impact upon the exercise that I must undertake for these purposes.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_65">
+	    <num>65.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">I agree with Mr Hargreaves that the DRP <span style="text-decoration-line:underline;text-decoration-style:solid">is</span> both unusual and surprising.  The fact that CAP&#8217;s solicitors have previously taken the view that it is a mandatory requirement does not appear to me to take matters further.  In my judgment, for the reasons I have identified, the DRP is neither clear nor certain.  It does not include a sufficiently defined mutual obligation upon the parties in respect of the referral to the Liaison Committee and the process that will then ensue and it therefore creates an obvious difficulty in determining whether either CAP or Kajima has acted in breach.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_66">
+	    <num>66.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In the circumstances, I find that, although expressed as a condition precedent, the obligation to refer disputes to the Liaison Committee is not defined with sufficient clarity and certainty and therefore cannot constitute a legally effective precondition to the commencement of proceedings. Accordingly, the commencement by CAP of legal proceedings on 21 December 2021 neither merits a stay of the proceedings on conventional principles nor a refusal on the part of the court to exercise jurisdiction under CPR 11(1)(b).  For this reason alone, I dismiss the jurisdictional challenge.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_10">
+	  <heading class="Heading2">Have the provisions of the Dispute Resolution Procedure been complied with in advance of the issue of proceedings?</heading>
+	  <paragraph eId="para_67">
+	    <num>67.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In light of my decision as to enforceability, this issue is not determinative.  However, I shall deal with it briefly on the basis of the evidence available.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_68">
+	    <num>68.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Mr Webb submitted by reference to the minutes of Liaison Committee meetings that cladding defects at the Hospital, together with Kajima Construction&#8217;s responsibility for these defects, were discussed as early as 24 April 2019.  He also submitted that at subsequent meetings the nature and extent of the remedial works to be carried out by Kajima was discussed.  He was not able to show me an express &#8220;referral&#8221; of the dispute between CAP and Kajima to the Liaison Committee and he frankly acknowledged that there had been no express referral of Kajima&#8217;s liability for Deductions.  Nevertheless he submitted that paragraph 3 of Schedule 26 was materially complied with by CAP before commencing the proceedings.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_69">
+	    <num>69.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">I disagree.  There is no suggestion in the minutes of the meetings held in 2019 and 2020 that they were anything other than meetings held under clause 12.2(a) of the Project Agreement and there is no record of any discussion around the need to resolve a dispute between CAP and Kajima under Schedule 26 to the Construction Contract.  There is no evidence indicating that the dispute between CAP and Kajima was formally referred to the Liaison Committee pursuant to paragraph 3.2 of Schedule 26 to the Construction Contract.  Indeed Mr Tattersall&#8217;s evidence is to the effect that he has been told by Mr Taylor (of Kajima) that the meetings did not go into the details of matters such as commercial discussions around settlement or Deductions and that there was no referral of this dispute to the Liaison Committee.  CAP has not sought to gainsay this evidence.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_70">
+	    <num>70.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In my judgment there is a distinction between the forum in which parties discuss events as they unfold (which provides a means, in the wording of clause 12.2 of the Project Agreement, &#8220;for the joint review of issues relating to all day to day aspects&#8221; of performance of the contract) and an ADR process involving a referral for the purposes of resolving disputes or disagreements.  I agree with Mr Hargreaves that the mere fact that a Liaison Committee meeting was held to discuss day to day issues does not mean that it was discussing (much less seeking to resolve) a particular dispute or disagreement.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_71">
+	    <num>71.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In this context it also appears to me to be of some significance that CAP itself appears to have taken the firm view (reflected in <span style="font-style:italic">inter partes</span> correspondence and in its evidence) that it remained necessary to refer the dispute to the Liaison Committee and that such referral had not happened prior to the commencement of the proceedings.  Thus in his first statement of 3 February 2022, Mr Cursham expressed the view that &#8220;the dispute needs to be referred to the Liaison Committee procedure&#8221; on the grounds that such referral was a &#8220;mandatory part of the dispute resolution procedure in both the Project Agreement and the Construction Contract&#8221;.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_72">
+	    <num>72.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The first evidence of any attempt to refer the matter to the Liaison Committee comes in the form of the letter of 18 March 2022, but even then, it is not at all clear from a reading of the minutes of the Liaison Committee meeting (which then took place on 11 April 2022) that the dispute between CAP and Kajima was in fact referred to the committee with a view to seeking to resolve the matter. During the course of his oral submissions, even Mr Webb conceded that the most recent meeting was &#8220;not a very good attempt to get to [the] substance of it&#8221;.  One reason for this may well be the lack of clarity around what is required by the DRP.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_73">
+	    <num>73.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In all the circumstances, I consider that the dispute between the parties to the litigation was not referred to the Liaison Committee prior to the issue of the proceedings.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_11">
+	  <heading class="Heading2"> Is CPR 11(1)(a), alternatively CPR 11(1)(b) engaged?</heading>
+	  <paragraph eId="para_74">
+	    <num>74.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Given my finding as to the lack of enforceability of the DRP, it is not strictly necessary to consider these issues.  However, assuming for present purposes that the relevant provisions of the DRP are enforceable, and in circumstances where the matter has been argued before me, I address each of these issues in turn.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_75">
+	    <num>75.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">During his oral submissions, Mr Hargreaves very fairly acknowledged that the authorities to which I have already referred placed him in significant difficulties in contending that (assuming non-compliance with a condition precedent) the court has no jurisdiction, and he ultimately accepted that the &#8220;main thrust&#8221; of his submissions was not directed at CPR 11(1)(a).  Indeed it seems to me that <span style="font-style:italic">IMS</span> renders it impossible for him to contend that the circumstances of this case engage the provisions of CPR 11.1(a), which appears to be confined to cases where there is a technical issue around the commencement of the claim.  Mr Hargreaves relied upon <span style="font-style:italic">Hoddinott</span>, but the facts of that case concerned extensions of time in relation to the service of a claim form.  It is clearly a case falling within CPR 11.1(a), but it does not assist Kajima to establish that the facts of this case also fall within that provision.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_76">
+	    <num>76.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">As the House of Lords made clear in <span style="font-style:italic">Channel Tunnel</span>, the presence of a mandatory ADR provision does not deprive the court of jurisdiction.  As to whether a clause expressed as a condition precedent (or, as Mr Hargreaves put it, a <span style="font-style:italic">Scott v Avery</span> clause) could shift the dial, both parties also drew my attention to the following passage from Mustill &amp; Boyd, The Law and Practice of Commercial Arbitration in England, 2<span style="vertical-align:super;font-size:smaller">nd</span> Edition at page 161-162:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in"><span style="font-style:normal">&#8220;The practical effect of [</span>Scott v Avery<span style="font-style:normal"> clauses] is that unless both parties consent to have the claim tried in the High Court, it must be referred to arbitration.  It might well be thought that this amounts to an ouster of the jurisdiction, since in the absence of consent or waiver an action brought in defiance of the clause must inevitably fail.  This is not, however, the position in law.  A </span>Scott v Avery <span style="font-style:normal">clause does not prevent the parties from bringing an action in the High Court.  A writ issued in respect of a matter falling within the clause is not irregular, or a nullity; and if, for example, a defendant waives the right to insist on an award, the action proceeds in the normal way.  The effect of the clause is not to invalidate the action, but to provide a defence.&#8221;</span></p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_77">
+	    <num>77.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">It is abundantly clear from this passage that Mustill &amp; Boyd do not consider a <span style="font-style:italic">Scott v Avery</span> clause to have the effect of ousting the court&#8217;s jurisdiction.  Mr Hargreaves did not show me any authority which suggested otherwise.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_78">
+	    <num>78.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In all the circumstances I find that CPR 11(1)(a) is not engaged on the facts of this case.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_79">
+	    <num>79.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">As for CPR 11.1(b), the key question for the court is whether my finding that the DRP is a condition precedent to litigation (always assuming enforceability) gives rise to a jurisdictional issue.  In my judgment, it does.  As the cases demonstrate, aside from the public interest in giving effect to dispute resolution clauses, it is important that the courts should seek to give effect to bargains struck by commercial parties (see <span style="font-style:italic">Emirates Trading </span>at [50] and <span style="font-style:italic">Ohpen </span>at [58]).  Here the parties agreed that the referral to the Liaison Committee to enable it to seek to resolve the dispute was a condition precedent to the commencement of litigation.  Whilst it is clear on the authorities that a mandatory ADR provision has no jurisdictional effect (see <span style="font-style:italic">Channel Tunnel</span>), I presently see no reason why an enforceable ADR provision expressed as a condition precedent should not engage CPR 11(1)(b).  I have been shown no authority to contradict such a finding.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_80">
+	    <num>80.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">I note that in <span style="font-style:italic">Ohpen</span>, O&#8217;Farrell J chose to exercise her discretion under section 49(3) of the Senior Court&#8217;s Act and/or her inherent jurisdiction to grant a stay, but she did not suggest that she could not also have exercised her discretion under CPR 11(1)(b), which had been put in issue before her, or that that provision was not engaged in the circumstances of that case.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_12">
+	  <heading class="Heading2">The Exercise of the Court&#8217;s Discretion</heading>
+	  <paragraph eId="para_81">
+	    <num>81.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The novel point to which the case gives rise concerning the expiry of the limitation period arises only in the context of the exercise of the court&#8217;s discretion.  However, in light of my decision as to lack of enforceability, CPR 11(1) is not engaged.  This is not an appropriate case for the intervention of the court.  Nevertheless, in the event that I am wrong on the issue of enforceability, I must set out my views on the exercise of the court&#8217;s discretion. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_82">
+	    <num>82.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Assuming for these purposes that CPR 11(1)(b) is engaged, it is clear from the authorities to which I was referred that even in cases where claims are commenced in breach of a mandatory jurisdiction provision, the default remedy under CPR 11(6) is a stay, with the remedy of setting aside a claim form being reserved for cases where proceedings have not been validly served (see <span style="font-style:italic">IMS</span>).   Accordingly, in cases involving an ADR clause which is an enforceable condition precedent to litigation, there may often be no difference between the approach that the court will take in refusing to exercise its jurisdiction under CPR 11(1)(b) and granting a stay and the approach it will take in exercising its discretion to determine whether to stay proceedings under <ref href="http://www.legislation.gov.uk/id/ukpga/1981/54/section/49/3" uk:canonical="" uk:origin="TNA" uk:type="legislation">section 49(3)</ref> of the <ref href="http://www.legislation.gov.uk/id/ukpga/1981/54" uk:canonical="1981 c. 54" uk:origin="TNA" uk:type="legislation">Senior Courts Act 1981</ref> or pursuant to its inherent jurisdiction (see <span style="font-style:italic">Ohpen</span> at [57]).  I understood Mr Hargreaves to accept this in his reply submissions, pointing out, however, that the additional relief available under CPR 11(6) might come into sharper relief in a case involving limitation.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_83">
+	    <num>83.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Of course, the court will need to consider, in any given case, whether the circumstances of the case merit more stringent relief.  Mr Webb very properly drew my attention to the case of <span style="font-style:italic">Snookes v Jani-King (GB) Ltd </span>[2006] ILPr 19, the only case he had been able to find in which a validly issued claim form was set aside as a result of a contractual jurisdiction clause, namely a clause requiring court proceedings to be commenced in London (and not Swansea, as occurred).  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_84">
+	    <num>84.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The facts of <span style="font-style:italic">Snookes</span> are very different from the facts with which I am concerned, although they do involve a limitation issue.  Silber J considered that assistance could be gained from the principles applied by the courts in cases where &#8220;a claimant sues in this country in breach of an agreement to refer the relevant disputes to a foreign court&#8221;, pointing out that in such situations, a stay of proceedings should be granted &#8220;unless a strong case for not doing so is shown&#8221; (at [67]-[68]).  With reference to cases involving contractual jurisdiction clauses, Silber J decided that the question to be determined was whether the claimant acted reasonably in not issuing proceedings in London to protect his position prior to the expiry of the primary limitation period.  Having decided that the claimant could not show that he had acted reasonably, the Judge set aside the claim form.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_85">
+	    <num>85.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">I agree with Mr Webb that it would be difficult to extend <span style="font-style:italic">Snookes</span> into cases involving a failure to comply with a mandatory ADR provision without cutting across the guidance given in the cases to which I have referred which demonstrate that a stay is the appropriate or default remedy.  However, I see no reason why, in a case which engages CPR 11(1)(b), the court could not determine that a different form of relief was appropriate having regard to the particular facts.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_86">
+	    <num>86.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In the circumstances of this case, where I have found that the DRP creates a condition precedent to litigation, and where the issue of limitation arises, Mr Hargreaves invites me to exercise my discretion to set aside the claim form.  He says that in circumstances where the dispute has not been referred to the Liaison Committee, there is, and was at the date of issue of the proceedings, no right to bring proceedings.  A stay would run contrary to the interests of justice and the overriding objective because Kajima will always have a defence to these proceedings, namely that they are proceedings commenced at a time when there was no entitlement to do so.    </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_87">
+	    <num>87.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Mr Hargreaves points out that it is of course open to CAP to comply with the provisions of the Construction Contract, operate and conclude the ADR process and then, when CAP&#8217;s right to issue proceedings in respect of the cause of action underlying the Dispute has arisen, to issue proceedings.  However, Kajima would then say that any such claim is time barred and that CAP has only itself to blame.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_88">
+	    <num>88.</num>
+	    <intro>
+	      <p class="BodyText" style="margin-left:0.39in">Mr Webb says that a decision to set aside the claim form (as opposed to merely staying the proceedings) would be a draconian remedy, wholly unsuitable for the circumstances of this case.  On balance, and notwithstanding Mr Hargreaves&#8217; persuasive arguments, I consider that on the facts of this case Mr Webb is right, essentially for the following reasons:</p>
+	    </intro>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">i)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">Although the provisions of the Standstill Agreement expressly provided that CAP and Kajima Construction were not prevented from taking any step pursuant to Schedule 26 of the Construction Contract during the standstill period, CAP was not in a position to refer (at least) the specific issue of Deductions to the Liaison Committee prior to expiry of the limitation period.  As Mr Cursham explains in his first statement, the Trust had intimated a claim against CAP in meetings but &#8220;has not formalised the claim or quantum, despite repeated requests from [CAP]&#8221;.  He also confirms that &#8220;[t]he bulk of [CAP&#8217;s] claim against [Kajima] will effectively be passing on to [Kajima] any liability [CAP] is found to have to the Trust&#8221;.</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">ii)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">Mr Cursham&#8217;s evidence is to the effect that CAP had initial discussions with the Trust during the first standstill period but that thereafter Kajima asked CAP not to progress negotiations because &#8220;although [Kajima] had commenced the remedial works it still had a great deal to do and was not certain as to the total extent of the remedial works&#8221;.  Mr Cursham says that this pause in negotiations was acceptable to the Trust and that it was agreed that negotiations between the Trust and CAP should recommence when the remedial works had been completed.  Mr Cursham confirms in his first statement that, as at 3 February 2022 (i.e. after the expiry of the limitation period), remedial works were not yet complete but that a constructive meeting had taken place with the Trust in January 2022 to discuss its claim against CAP.  As Mr Webb submitted, it appears to have been Kajima&#8217;s choice to carry out the remedial works before engaging in any discussions.  This evidence was not disputed by Mr Tattersall.</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">iii)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in;text-indent:0.11in">In his second statement of 6 April 2022, Mr Cursham states that &#8220;the Trust has only to date provided high level statements of the sum being claimed by way of Deductions, with little by way of explanation or calculation.  The Trust&#8217;s position has been that those Deductions continue to accrue until the remedial works are complete.  The Deductions calculation is a very complex one and the Trust needs to establish, for example, exactly which rooms and/or areas were made unavailable during the remedial works and for how long.  It is understood that the Trust will shortly be able to provide more complete information now that remedial works have finished&#8221;. Again he emphasises that &#8220;The quantum of the Claimant&#8217;s claim against the Defendants was not discussed at the Liaison Committee prior to the commencement of the claim because the Claimants did not have a figure from the Trust for the level of deductions which it would seek to make.  A key reason for this was that the Defendants had not yet completed their remedial works&#8230;The reason that the Liaison Committee has not to date been able to resolve the dispute is because the value of the Trust&#8217;s claim against the Claimant has not been determined.&#8221;</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">iv)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">Whilst Kajima gave notice in its letter of 30 November 2021 that it would refuse any further extension to the Standstill Agreement and thereafter, in a letter of 10 December 2021, reserved its position as to any failure on the part of CAP to take &#8220;the necessary pre-action steps&#8221; in advance of the issue of proceedings, thereby arguably alerting CAP to the need to comply with the DRP, Mr Cursham&#8217;s evidence is that achieving a settlement with the Trust in that period of time was unrealistic, particularly as the Trust was in the midst of dealing with the latest developments in the COVID pandemic.  In a letter dated 16 December 2021, CAP informed Kajima that any settlement discussion must involve the Trust and that the Trust would not begin such discussions until remedial works at the Hospital had been completed (which did not occur until after expiry of the limitation period).  The Liaison Committee could not have been convened without the attendance of the Trust.  I note that the 16 December 2021 letter also observes that CAP has encouraged Kajima to engage with it in proposing a reasonable settlement figure to be put to the Trust but that Kajima &#8220;has provided nothing to date&#8221;.</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">v)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">Although Mr Tattersall takes issue with the date of completion of the remedial works saying that &#8220;the bulk&#8221; of those works has been substantially complete for some time (hence Kajima&#8217;s letter of 30 November 2021), paragraph 5 of the Particulars of Claim confirms that the remedial works were finished &#8220;around March 2022&#8221;.  Furthermore, the contemporaneous correspondence between the parties appears to confirm that remedial works were not finally completed as at December 2021 and that the Trust was not therefore prepared to meet (i.e. there could be no Liaison Committee meeting) before January 2022.    CAP&#8217;s letter of 16 December 2021 says &#8220;&#8230;as you know, the Trust cannot meet until after the expiry of the Standstill Agreement so it needs to be extended to allow for a settlement discussion to take place&#8221;.  CAP&#8217;s letter of 18 January 2022 says this:</p>
+		<block name="embeddedStructure"><embeddedStructure>
+		    <level>
+		      <content>
+			<p class="Quote" style="text-align:justify;margin-left:1.5in"><span style="font-style:normal">&#8220;Our client has made repeated attempts to engage with the Trust in respect of its claim against our client.  The Trust were reluctant to meet with our client until the works had been completed.  Now that the works are substantially completed, the Trust has finally agreed to meet with our client on 26 January 2022 on a without prejudice basis.&#8221;</span></p>
+		      </content>
+		    </level>
+		  </embeddedStructure></block>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">vi)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in">Furthermore, it is also clear from the correspondence (see for example letters of 6 December 2021 and 16 December 2021), that CAP consistently requested a further extension of the Standstill Agreement to permit more time for meetings to take place with the Trust &#8211; which CAP also pointed out would be unlikely to affect Kajima&#8217;s position in its supply chain litigation.</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">vii)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in;text-indent:0.11in">Whilst Mr Tattersall also questions the complexity of the Deductions calculation, it does not seem to me that I am in a position to determine this particular issue.  Even assuming he is right that the Deductions calculation is relatively straightforward, the fact remains that the Trust was not prepared to take part in any meeting prior to completion of the remedial works, and that did not take place until after the expiry of the limitation period.</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.79in;text-indent:-0.39in">viii)</num>
+	      <content>
+		<p class="BodyText" style="margin-left:0.79in;text-indent:0.23in">Finally, this is not a claim in which the lack of ADR means that Kajima does not understand the claim it must meet or was not expecting it.  Kajima has been aware of the potential for a claim for some considerable time.  It carried out remedial works in response to complaints about defects and it took steps to protect its position by commencing separate TCC proceedings against its sub-contractors in respect of the defects.  It chose to enter into a commercial settlement in relation to those proceedings.</p>
+	      </content>
+	    </subparagraph>
+	  </paragraph>
+	  <paragraph eId="para_89">
+	    <num>89.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In all the circumstances, I consider that CAP&#8217;s decision to issue proceedings so as to avoid expiry of the limitation period and thereafter to seek an extension of time to facilitate compliance with the pre-action protocol and with the contractual DRP represents an entirely sensible approach. Although not directly on point, paragraph 12 of the Pre-Action Protocol for Construction and Engineering Disputes expressly envisages that if compliance with the protocol may result in a claim being time barred then &#8220;the Claimant may commence proceedings without complying with this Protocol&#8221;.  Upon the issue of proceedings it is standard procedure for the court to consider staying the whole or part of those proceedings pending compliance with the protocol.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_90">
+	    <num>90.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Furthermore, I consider that cases such as this, where quantum information is not finalised (for whatever reason) when the limitation period expires are common in the TCC.  Whilst the court will always be concerned to understand why this has occurred, in my judgment it is better that the parties issue proceedings on time and engage in ADR in a meaningful way at a later date when ready to do so than that they are rushed into pointless compliance with an ADR provision which will never bear fruit.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_91">
+	    <num>91.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In this case, if and insofar as the correct test is whether CAP acted reasonably in not referring the dispute to the Liaison Committee in advance of the commencement of proceedings (<span style="font-style:italic">Snookes</span>), I consider that in the circumstances  set out above, it did.  Kajima requested that negotiations with the Trust be put on hold pending completion of the remedial works and the Trust was not prepared to meet prior to expiry of the limitation period; further and in any event CAP did not have information as to the Deductions which it could have referred to the Liaison Committee in any event.  I accept that at all times CAP was acting in good faith in commencing proceedings with a view, thereafter, to completing what it understood to be the mandatory requirements of the Dispute Resolution Procedure.  That this is so is borne out by its correspondence after the issue of proceedings and its Stay Application on 3 February 2022.  In my judgment it would neither be consistent with the interests of justice nor the overriding objective to set aside the claim form on the facts of this case.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_92">
+	    <num>92.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Even if the DRP had been enforceable, I would not have been prepared to exercise my discretion under CPR 11(1)(b) and 11(6) to do anything more than stay the proceedings.  In the event, and given that the relevant provisions of the DRP are not enforceable, I am not prepared to make any order in favour of Kajima on its application.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_13">
+	  <heading class="Heading1">The Strike out application</heading>
+	  <paragraph eId="para_93">
+	    <num>93.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The strike out application is made pursuant to CPR 3.4(2)(a) and (b), on the grounds that CAP&#8217;s statement of case discloses no reasonable grounds of success and/or that it is an abuse of the court&#8217;s process.   </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_94">
+	    <num>94.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In light of my decision as to the enforceability of the DRP, it is not necessary to deal with the arguments under CPR 3.4(2)(a) in any detail.  It follows from my decision that the DRP is unclear, uncertain and unenforceable, that CAP has a real prospect of advancing its claim at trial and the strike out application under CPR 3.4(2)(a) accordingly fails.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_95">
+	    <num>95.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">As for the application under CPR 3.4(2)(b), I need deal with the arguments on this application only briefly.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_96">
+	    <num>96.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In its application notice, Kajima provided no clue as to the grounds for its contention that CAP&#8217;s claim is abusive.  The supporting witness statement of Mr Tattersall focused on the failure to comply with the DRP (i.e the arguments it makes in support of the jurisdictional challenge).  However, for all the reasons I have given, CAP&#8217;s claim is plainly not abusive on these grounds.  Mr Hargreaves recognised in his oral submissions that if he could not persuade me of the existence of an enforceable condition precedent, then he could not succeed on this aspect of the application.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_97">
+	    <num>97.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">However, for the first time in his skeleton argument for the hearing, Mr Hargreaves made submissions by reference to <span style="font-style:italic">Nomura v Granada </span><ref href="#" uk:canonical="[2008] Bus LR 1" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="2008">[2008] Bus LR 1</ref> on the grounds that, as at the date of issue of the proceedings, CAP had no idea as to whether any claim from the Trust would ever be issued against it, did not know what any such claim would consist of and also did not know what its loss would be, but nevertheless commenced the claim solely for the purposes of protecting itself against the expiry of the limitation period.  Mr Hargreaves said that these propositions were made out on the existing evidence from CAP in the form of Mr Cursham&#8217;s witness statements and so there could be no proper objection to the point not having been raised previously.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_98">
+	    <num>98.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In <span style="font-style:italic">Nomura</span>, Cooke J observed at [37] that:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in"><span style="font-style:normal">&#8220;&#8230;the key question must always be whether or not, at the time of issuing a writ, the claimant was in a position properly to identify the essence of the tort or breach of contract complained of and if given appropriate time to marshall what it knew, to formulate particulars of claim. If the claimant was not in a position to do so, then the claimant could have no present intention of prosecuting proceedings, since it had no known basis for doing so. Whilst therefore the absence of present intention to prosecute proceedings is not enough to constitute an abuse of process, without the additional absence of known valid grounds for a claim, the latter carries with it, as a matter of necessity, the former. If a claimant cannot do that which is necessary to prosecute the claim by setting out the basis of it, even in a rudimentary way, a claimant has no business to issue a claim form at all &#8216;in the hope that something may turn up&#8217;. The effect of issuing a writ or claim form in such circumstances is, so the plaintiff/claimant hopes, to stop the limitation period running and thus deprive the defendant of a potential limitation defence. The plaintiff/claimant thus, unilaterally, by its own action, seeks to achieve for itself an extension of the time allowed by statute for the commencement of an action, even though it is in no position properly to formulate a claim against the relevant defendant. That must, in my judgment, be an abuse of process and one for which there can be no remedy save that of striking out the proceedings so as to deprive the claimant of its putative advantage. The illegitimate benefit hopefully achieved can only be nullified by this means. Whatever powers may be available to the court for other abuses, if this is an abuse, there is only one suitable sanction.&#8221;</span></p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_99">
+	    <num>99.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">I reject the submission that at the time of issuing the proceedings in this case CAP was not in a position to formulate the cause of action complained of and, given time, to formulate particulars of that claim.  In my judgment, the facts of this case are not analogous with the facts of <span style="font-style:italic">Nomura</span>. In this case, CAP knew the nature of the defects about which the Trust was complaining and the cause of action to which those defects gave rise.  CAP&#8217;s letter of 16 December 2021 clearly sets out its understanding of the Trust&#8217;s complaint. The claim form sets out the nature of the defects in some detail.  The fact that the claim form refers to a failure by Kajima to comply with its obligations under the Construction Contract and/or breach of its duty of care in tort does not, to my mind, undermine this position.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_100">
+	    <num>100.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">Whilst it is true that CAP was not in a position to identify the full extent of its loss at the time of issue of the proceedings (and Mr Cursham&#8217;s evidence frankly acknowledges that), I do not regard that as in any way unusual in proceedings in this court and I note that <span style="font-style:italic">Nomura</span> does not suggest that a failure clearly to identify the heads of loss being claimed, and/or the sums claimed in respect of those heads of loss is, in itself, sufficient to amount to an abuse.  If every case in which the claimant is unable clearly to identify its heads of loss at the time of issue of proceedings were an abuse, then many, if not most, of the cases that come before this court would be liable to be struck out.  Equally, if cases were liable to be struck out merely because a claimant is not in a position to say whether a claim will certainly be made &#8220;up the line&#8221;, again that would no doubt affect a substantial number of cases in this division.  Kajima itself brought a claim against its supply chain in circumstances where it (presumably) was not in a position to identify the full extent of its claim, or even whether proceedings would ultimately be commenced against it by CAP. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_101">
+	    <num>101.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">A claim must be clearly shown to be an abuse before it can be struck out (see <span style="font-style:italic">Cable v Liverpool Victoria Insurance Co Ltd</span> <ref href="#" uk:canonical="[2020] 4 WLR 110" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="2020">[2020] 4 WLR 110</ref> at [45] per Coulson LJ).  Abuse of process was defined in <span style="font-style:italic">Attorney General v Barker </span><ref href="#" uk:canonical="[2000] 1 FLR 759" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="2000">[2000] 1 FLR 759</ref> at [19] as &#8220;a use of the court process for a purpose or in a way which is significantly different from the ordinary and proper use of the court process&#8221;. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_102">
+	    <num>102.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">At [62] in <span style="font-style:italic">Cable</span>, Coulson LJ went on to say this:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p class="Quote" style="text-align:justify;margin-left:0.6in"><span/><span style="font-style:normal">&#8220;If the defendant is seeking to prevent a valid claim from going further, then no matter the mechanism by which that debate comes before the court, the judge must grapple with the central dispute: should the claim be allowed to proceed, or should it be struck out? That issue will be informed (but not decided) by the answer to the prior question: has there been an abuse of process?&#8221;</span></p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_103">
+	    <num>103.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The answer to that question in this case, in my judgment, is that there has been no abuse of process; CAP has not sought to use the court process in a way which is significantly different from the ordinary and proper use of the court process.  In the exercise of my discretion I am not prepared to strike out the claim.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_104">
+	    <num>104.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">By way of postscript I observe that it is not satisfactory for a <span style="font-style:italic">Nomura</span> type application (which will usually be premised on the knowledge of the claimant as at the date of commencement of the claim) to be made at the eleventh hour in court.  The consequences of such an application could well be extremely serious for a claimant and it should be given every opportunity to file evidence in opposition to the application.  It is not consistent with the overriding objective or the interests of justice for a claimant to be &#8220;bounced&#8221; into dealing with such an application at court, even if the defendant considers the application to be justified by reference to existing evidence.  The claimant is entitled to know and understand the precise nature of the application that is being made and have an opportunity to file responsive evidence designed to address that application.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_14">
+	  <heading class="Heading2">The Position of Kajima Europe</heading>
+	  <paragraph eId="para_105">
+	    <num>105.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">For completeness I note that it is Kajima&#8217;s case that the position of Kajima Construction and Kajima Europe is, for the purposes of this application, identical.  Mr Webb disputed this, contending, in summary, that the provisions in the Construction Contract are not found in the Guarantee and that a successful application to strike out the claim as against Kajima Construction would not provide a basis for an application to strike out the claim as against Kajima Europe.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_106">
+	    <num>106.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">In circumstances where I have determined that Kajima&#8217;s application should be dismissed, I need not determine this point.  </p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_15">
+	  <heading class="Heading1">Conclusion on the kajima Application</heading>
+	  <paragraph eId="para_107">
+	    <num>107.</num>
+	    <content>
+	      <p class="BodyText" style="margin-left:0.39in">The Kajima Application is dismissed.</p>
+	    </content>
+	  </paragraph>
+	</level>
+      </decision>
+    </judgmentBody>
+  </judgment>
+</akomaNtoso>

@@ -1,0 +1,359 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:uk="https://caselaw.nationalarchives.gov.uk/akn">
+  <judgment name="judgment">
+    <meta>
+      <identification source="#tna">
+	<FRBRWork>
+	  <FRBRthis value="https://caselaw.nationalarchives.gov.uk/id/ewca/civ/2026/1375"/>
+	  <FRBRuri value="https://caselaw.nationalarchives.gov.uk/id/ewca/civ/2026/1375"/>
+	  <FRBRdate date="2026-10-29" name="judgment"/>
+	  <FRBRauthor href="#ewca-civil"/>
+	  <FRBRcountry value="GB-UKM"/>
+	  <FRBRnumber value="1375"/>
+	  <FRBRname value="Transworld Payment Solutions UK Limited &amp; Anor v First Cura&#231;ao International Bank NV &amp; Anor"/>
+	</FRBRWork>
+	<FRBRExpression>
+	  <FRBRthis value="https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1375"/>
+	  <FRBRuri value="https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1375"/>
+	  <FRBRdate date="2026-10-29" name="judgment"/>
+	  <FRBRauthor href="#ewca-civil"/>
+	  <FRBRlanguage language="eng"/>
+	</FRBRExpression>
+	<FRBRManifestation>
+	  <FRBRthis value="https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1375/data.xml"/>
+	  <FRBRuri value="https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1375/data.xml"/>
+	  <FRBRdate date="2026-10-29T14:31:08" name="transform"/>
+	  <FRBRdate date="2026-10-29T15:04:28" name="tna-enriched"/>
+	  <FRBRauthor href="#tna"/>
+	  <FRBRformat value="application/xml"/>
+	</FRBRManifestation>
+      </identification>
+      <lifecycle source="#">
+	<eventRef date="2026-10-29" refersTo="#judgment" source="#"/>
+      </lifecycle>
+      <references source="#tna">
+	<TLCOrganization eId="ewca-civil" href="https://www.gov.uk/courts-tribunals/court-of-appeal-civil-division" showAs="The Court of Appeal of England and Wales (Civil Division)"/>
+	<TLCOrganization eId="tna" href="https://www.nationalarchives.gov.uk/" showAs="The National Archives"/>
+	<TLCEvent eId="judgment" href="#" showAs="judgment"/>
+	<TLCPerson eId="transworld-payment-solutions-uk-limited-in-liquidation" href="" showAs="TRANSWORLD PAYMENT SOLUTIONS U.K. LIMITED (in liquidation)"/>
+	<TLCPerson eId="stephen-john-hunt-in-his-capacity-as-liquidator-of-transworld-payment-solutions-uk-limited" href="" showAs="STEPHEN JOHN HUNT (in his capacity as liquidator of Transworld Payment Solutions U.K. Limited)"/>
+	<TLCPerson eId="first-cura&#1195;ao-international-bank-nv" href="" showAs="FIRST CURA&#1194;AO INTERNATIONAL BANK N.V."/>
+	<TLCPerson eId="johannes-john-christiaan-martinus-augustinus-maria-deuss" href="" showAs="JOHANNES (JOHN) CHRISTIAAN MARTINUS AUGUSTINUS MARIA DEUSS"/>
+	<TLCRole eId="appellant" href="" showAs="Appellant"/>
+	<TLCRole eId="respondent" href="" showAs="Respondent"/>
+	<TLCPerson eId="judge-lord-justice-zacaroli" href="/judge-lord-justice-zacaroli" showAs="LORD JUSTICE ZACAROLI"/>
+	<TLCPerson eId="judge-lord-justice-butcher" href="/judge-lord-justice-butcher" showAs="LORD JUSTICE BUTCHER"/>
+      </references>
+      <proprietary source="#">
+	<uk:court>EWCA-Civil</uk:court>
+	<uk:year>2026</uk:year>
+	<uk:number>1375</uk:number>
+	<uk:cite>[2026] EWCA Civ 1375</uk:cite>
+	<uk:caseNumber>CA-2025-002821</uk:caseNumber>
+	<uk:parser>1.19.1</uk:parser>
+	<uk:hash>ba807615f1a2986521655d6e09108ce27d9479a1280cced3258227b7160b7bc5</uk:hash>
+	<uk:tna-enrichment-engine>7.4.0</uk:tna-enrichment-engine>
+      </proprietary>
+      <presentation source="#">
+	<style xmlns="http://www.w3.org/1999/xhtml">
+#judgment { font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .Normal { font-size: 12pt; }
+#judgment .Heading1 { font-weight: bold; font-family: Arial; font-size: 16pt; }
+#judgment .CoverText { text-align: right; text-decoration-line: underline; text-decoration-style: solid; font-size: 12pt; }
+#judgment .CoverMain { font-weight: bold; text-decoration-line: underline; text-decoration-style: solid; font-size: 12pt; }
+#judgment .Header { font-family: Univers; font-size: 12pt; }
+#judgment .Footer { font-family: Univers; font-size: 12pt; }
+#judgment .CoverDesc { text-align: center; font-weight: bold; font-size: 18pt; }
+#judgment .ParaHeading { font-size: 12pt; }
+#judgment .ParaLevel1 { text-align: justify; margin-left: 0.5in; font-size: 12pt; }
+#judgment .ParaLevel2 { text-align: justify; margin-left: 0.98in; font-size: 12pt; }
+#judgment .ParaLevel3 { text-align: justify; margin-left: 1.48in; font-size: 12pt; }
+#judgment .ParaLevel4 { text-align: justify; margin-left: 1.97in; font-size: 12pt; }
+#judgment .ParaLevel5 { text-align: justify; margin-left: 2.46in; font-size: 12pt; }
+#judgment .ParaLevel6 { text-align: justify; margin-left: 2.95in; font-size: 12pt; }
+#judgment .ParaLevel7 { text-align: justify; margin-left: 3.45in; font-size: 12pt; }
+#judgment .ParaLevel8 { text-align: justify; margin-left: 3.94in; font-size: 12pt; }
+#judgment .ParaLevel9 { text-align: justify; margin-left: 4.43in; font-size: 12pt; }
+#judgment .ParaNoNumber { text-align: justify; font-size: 12pt; }
+#judgment .Quote { text-align: justify; margin-left: 1in; margin-right: 1in; font-size: 12pt; }
+#judgment .Title { text-align: center; font-weight: bold; font-size: 10pt; }
+#judgment .eMailBlock { text-align: center; font-weight: bold; font-size: 13pt; }
+#judgment .Revision { font-size: 12pt; }
+#judgment .PageNumber { font-size: 10pt; }
+</style>
+      </presentation>
+    </meta>
+    <header>
+      <p style="text-align:center"><img src="image1.png" style="width:76.5pt;height:75.5pt"/></p>
+      <p class="CoverText" style="text-align:left">Neutral Citation Number: <neutralCitation>[2026] EWCA Civ 1375</neutralCitation><span/></p>
+      <p class="CoverText">Case No: <docketNumber>CA-2025-002821</docketNumber></p>
+      <p class="CoverMain"><courtType refersTo="#ewca-civil">IN THE COURT OF APPEAL (CIVIL DIVISION)</courtType></p>
+      <p class="CoverMain">ON APPEAL FROM THE HIGH COURT OF JUSTICE</p>
+      <p class="CoverMain">BUSINESS AND PROPERTY COURTS OF ENGLAND AND WALES</p>
+      <p class="CoverMain">BUSINESS LIST (ChD)</p>
+      <p class="CoverMain">Mr Justice Leech</p>
+      <p class="CoverMain"><neutralCitation>[2025] EWHC 2480 (Ch)</neutralCitation></p>
+      <p class="CoverText">Royal Courts of Justice</p>
+      <p class="CoverText">Strand, London, WC2A 2LL</p>
+      <p class="CoverText">Date: <docDate date="2026-10-29" refersTo="#judgment">29/10/2026</docDate></p>
+      <p style="text-align:center"><span style="font-weight:bold">Before :</span></p>
+      <p class="CoverMain" style="text-align:center"><judge refersTo="#judge-lord-justice-zacaroli">LORD JUSTICE ZACAROLI</judge></p>
+      <p class="CoverMain" style="text-align:center"><span style="font-weight:normal;text-decoration-line:none">and</span></p>
+      <p class="CoverMain" style="text-align:center"><judge refersTo="#judge-lord-justice-butcher">LORD JUSTICE BUTCHER</judge></p>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p style="text-align:center"><span style="font-weight:bold">Between :</span></p>
+      <table uk:widths="0.91in 4.18in 1.13in">
+	<tr>
+	  <td>
+	    <p/>
+	  </td>
+	  <td>
+	    <blockContainer>
+	      <num style="font-weight:bold;margin-left:0.5in;text-indent:-0.25in">(1)</num>
+	      <p style="text-align:center;margin-left:0.5in;text-indent:0.12in"><party as="#appellant" refersTo="#transworld-payment-solutions-uk-limited-in-liquidation" style="font-weight:bold">TRANSWORLD PAYMENT SOLUTIONS U.K. LIMITED (in liquidation)</party></p>
+	    </blockContainer>
+	    <blockContainer>
+	      <num style="font-weight:bold;margin-left:0.5in;text-indent:-0.25in">(2)</num>
+	      <p style="text-align:center;margin-left:0.5in;text-indent:0.12in"><party as="#appellant" refersTo="#stephen-john-hunt-in-his-capacity-as-liquidator-of-transworld-payment-solutions-uk-limited" style="font-weight:bold">STEPHEN JOHN HUNT (in his capacity as liquidator of Transworld Payment Solutions U.K. Limited)</party></p>
+	    </blockContainer>
+	  </td>
+	  <td>
+	    <p class="CoverMain" style="text-align:center"/>
+	    <p class="CoverMain" style="text-align:center"/>
+	    <p class="CoverMain" style="text-align:center"/>
+	    <p class="CoverMain" style="text-align:center"/>
+	    <p class="CoverMain" style="text-align:right"><role refersTo="#appellant">Appellants</role></p>
+	  </td>
+	</tr>
+	<tr>
+	  <td>
+	    <p/>
+	  </td>
+	  <td>
+	    <p style="text-align:center"><span style="font-weight:bold">- and -</span></p>
+	  </td>
+	  <td>
+	    <p style="text-align:right"/>
+	  </td>
+	</tr>
+	<tr>
+	  <td>
+	    <p/>
+	  </td>
+	  <td>
+	    <p style="text-align:center"><party as="#respondent" refersTo="#first-cura&#1195;ao-international-bank-nv" style="font-weight:bold">(1) FIRST CURA&#1194;AO INTERNATIONAL BANK N.V.</party></p>
+	    <p style="text-align:center"><party as="#respondent" refersTo="#johannes-john-christiaan-martinus-augustinus-maria-deuss" style="font-weight:bold">(2) JOHANNES (JOHN) CHRISTIAAN MARTINUS AUGUSTINUS MARIA DEUSS</party></p>
+	  </td>
+	  <td>
+	    <p class="CoverMain" style="text-align:right"/>
+	    <p class="CoverMain" style="text-align:right"/>
+	    <p class="CoverMain" style="text-align:right"><role refersTo="#respondent">Respondents</role></p>
+	  </td>
+	</tr>
+      </table>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p style="text-align:center"><span style="font-weight:bold">Simon Salzedo KC and Caley Wright</span> (instructed by <span style="font-weight:bold">Stewarts Law LLP</span>) for the <span style="font-weight:bold">Appellants</span></p>
+      <p style="text-align:center"><span style="font-weight:bold">Andrew Scott KC and Barnaby Lowe </span>(instructed by<span style="font-weight:bold"> Jones Day</span>) for the <span style="font-weight:bold">First Respondent</span></p>
+      <p style="text-align:center"><span style="font-weight:bold">Bankim Thanki KC, Saul Lemer and Paul Fradley </span>(instructed by<span style="font-weight:bold"> Quinn Emanuel Urquhart &amp; Sullivan UK LLP</span>) for the <span style="font-weight:bold">Second Respondent</span></p>
+      <p style="text-align:center">Hearing date: 15 October 2026</p>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p class="CoverDesc">Approved Judgment</p>
+      <p style="text-align:center">This judgment was handed down remotely at 10.00am on 29.10.2026 by circulation to the parties or their representatives by e-mail and by release to the National Archives.</p>
+      <p style="text-align:center">.............................</p>
+    </header>
+    <judgmentBody>
+      <decision>
+	<level class="author">
+	  <content>
+	    <p><span style="font-weight:bold">Lord Justice Zacaroli:</span></p>
+	  </content>
+	</level>
+	<level eId="lvl_1">
+	  <paragraph eId="para_1">
+	    <num>1.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">On 15 October 2026 we heard an application for permission to appeal by the claimants in this action, Transworld Payment Solutions UK Limited (in liquidation) (&#8220;TWPS&#8221;) and Stephen John Hunt, the liquidator of TWPS and various other companies, against the order of Leech J dated 23 October 2025. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_2">
+	    <num>2.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The claimants seek permission on ten grounds, against numerous of the decisions reached by the judge in a judgment that spans 429 pages. It is common ground, however, that unless the appellants succeed on the first ground of appeal &#8211; against the judge&#8217;s rejection of the allegation of dishonesty against the second defendant (&#8220;Mr Deuss&#8221;) &#8211; they cannot succeed on any of the other grounds.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_3">
+	    <num>3.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">At the end of the hearing, we announced our decision to refuse permission. These are our short reasons for doing so.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_4">
+	    <num>4.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Mr Deuss was the sole shareholder, a director and, at the relevant time, CEO and President of the first defendant (&#8220;FCIB&#8221;). FCIB was a bank incorporated in the Netherlands Antilles. It ceased trading in 2006 when it was placed into emergency measures by the Court of First Instance in Cura&#1195;ao. It had provided electronic banking facilities to a number of companies (the &#8220;MTIC Companies&#8221;) operating in the telecommunications and computers sector (the &#8220;T&amp;C Sector&#8221;) that were involved in &#8220;carousel&#8221; or &#8220;missing trader intra-community&#8221; fraud (&#8220;MTIC fraud&#8221;).</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_5">
+	    <num>5.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Mr Deuss was also the ultimate beneficial owner of TWPS. TWPS marketed FCIB&#8217;s services.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_6">
+	    <num>6.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The claimants&#8217; claim in this action was principally based on the allegation that FCIB participated or assisted in the fraud committed by the directors of the MTIC Companies. The pleading alleged, among other things, dishonest assistance in breach of fiduciary duty and fraudulent trading. The only individual against whom the claimants alleged dishonesty was Mr Deuss.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_7">
+	    <num>7.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Mr Deuss did not give oral evidence, but the judge heard evidence from certain others involved with FCIB and TWPS.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_8">
+	    <num>8.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">It was not alleged that Mr Deuss was actually aware that any company to whom FCIB provided banking services or any transaction in relation to which FCIB provided such services was fraudulent. The claimants&#8217; case was instead based on the contention that Mr Deuss knew or shut his eyes to the facts that MTIC fraud was believed to be prevalent in the T&amp;C Sector, and that he nevertheless caused FCIB to provide banking facilities to the MTIC Companies despite the fact that he knew FCIB&#8217;s compliance procedures did not provide adequate protections.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_9">
+	    <num>9.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">That involved the judge, following a 19-day trial, making detailed findings of fact about the nature and extent of Mr Deuss&#8217; knowledge of MTIC fraud in the T&amp;C Sector, the compliance measures in place at FCIB from time to time and Mr Deuss&#8217; knowledge and understanding of them. It then involved the judge making an evaluative judgment balancing all those factors.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_10">
+	    <num>10.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">That is what the judge did, in a lengthy section of his judgment spanning nearly three hundred paragraphs, carefully reviewing the evidence, including the contemporaneous documents. Having done so he rejected the claim that Mr Deuss had been dishonest.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_11">
+	    <num>11.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">It is well known that an appeal against findings of this nature, where the judge has heard evidence and been immersed for a long period in a wealth of contemporaneous documentary evidence, faces a high hurdle: see for example <span style="font-style:italic">LZLabs Gmbh &amp; Ors v IBM UK Limited</span> <ref href="https://caselaw.nationalarchives.gov.uk/ewca/civ/2025/842" uk:canonical="[2025] EWCA Civ 842" uk:isNeutral="true" uk:origin="TNA" uk:type="case" uk:year="2025">[2025] EWCA Civ 842</ref> at &#167;20 to &#167;21.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_12">
+	    <num>12.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The filed grounds of appeal and the original skeleton argument in support were overlong and failed to identify with any precision where the judge is said to have made an error of law in dismissing the allegations of dishonesty. On reviewing the application on the papers, I directed that it be adjourned to an oral hearing, and that the claimants file a further skeleton of no more than 12 pages identifying the errors of law said to have been made by the judge under each ground.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_13">
+	    <num>13.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The further skeleton argument identified as an alleged error of law that the judge set a test for dishonesty &#8211; that Mr Deuss had to have the suspicion that the vast majority of prospective customers in the T&amp;C Sector were engaged in MTIC fraud &#8211; that did not reflect the parties&#8217; statements of case and vastly overstated the requirement for dishonesty. This was said to have led the judge to ignore a plethora of evidence of Mr Deuss&#8217; dishonesty and to make further fundamental errors in the application of his test. Specifically, the judge is said to have (1) made a mathematical error in one paragraph, as a result of which he massively underestimated the extent to which MTIC fraud was in fact prevalent in the T&amp;C Sector; (2) considered too short a portion of the relevant period; (3) treated Mr Deuss&#8217; acknowledgments that FCIB&#8217;s compliance measures were inadequate as evidence of honesty even though he continued to target the T&amp;C Sector; and (4) wrongly imposed a requirement that the claimants show that others within FCIB/TWPS were party to the fraud.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_14">
+	    <num>14.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">At the hearing of the application for permission to appeal, Mr Salzedo KC (newly instructed on behalf of the claimants) put at the forefront of his argument that the judge had misapplied the test for dishonesty. The judge, at &#167;69 of the judgment, noted that the test for dishonesty was common ground among the parties, being the test identified in <span style="font-style:italic">Ivey v Genting Casinos (UK) Ltd</span> <ref href="https://caselaw.nationalarchives.gov.uk/uksc/2017/67" uk:canonical="[2017] UKSC 67" uk:isNeutral="true" uk:origin="TNA" uk:type="case" uk:year="2017">[2017] UKSC 67</ref>; <ref href="#" uk:canonical="[2018] AC 391" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="2018">[2018] AC 391</ref>. It involves a two-stage test: the tribunal must first identify the actual state of mind of the individual&#8217;s knowledge or belief as to the facts; second, the question whether the behaviour was dishonest is to be determined by applying the objective standards of ordinary decent people. At &#167;70, he referred to the concept of &#8220;blind-eye&#8221; knowledge &#8211; as it relates to a claim for accessory liability in dishonest assistance in a breach of fiduciary duty, observing that it must be shown that the accessory suspected that the fiduciary was engaged in wrongdoing and also that they made a conscious decision to look the other way and not to investigate.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_15">
+	    <num>15.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">No issue is taken with the test as set out by the judge. Mr Salzedo submitted, however, that the judge failed to follow the two-stage approach that is required, and that he wrongly collapsed the two stages of the test into one. He relied on a passage in the decision of this Court in <span style="font-style:italic">Grosvenor Property Developers Limited v Portner Law Limited</span> <ref href="https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1238" uk:canonical="[2026] EWCA Civ 1238" uk:isNeutral="true" uk:origin="TNA" uk:type="case" uk:year="2026">[2026] EWCA Civ 1238</ref>, in which Falk LJ (with whom Phillips LJ and Nugee LJ agreed) warned (at &#167;52) against compressing the two stages into one.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_16">
+	    <num>16.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Mr Salzedo accepted that this was not an error of law that was expressly identified in the grounds of appeal, and that it would be necessary to apply for permission to amend the grounds of appeal if it was to be advanced. Had there been sufficient merit in the point, that would not have been a fatal objection. I am satisfied, however, that there is no real prospect of this Court overturning the judge&#8217;s conclusion on this issue.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_17">
+	    <num>17.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The warning in <span style="font-style:italic">Grosvenor Property Developers</span> was against compressing the two stages of the test into one. The judge in that case had wrongly identified the test she had to apply as being whether an honest person would have acted as the defendant had in that case. As Falk LJ pointed out (at &#167;55), articulating the test in that way runs the very real risk of determining conduct by reference to standards of behaviour which includes carelessness or some other failing that falls short of dishonesty.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_18">
+	    <num>18.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">That is not an error the judge fell into in this case. He articulated the test correctly, and he made clear findings as to the subjective belief of Mr Deuss. The claimants&#8217; complaint is that in expressing his conclusions the judge did not then separately set out his answers on the first and second stages of the test. That is a complaint of form over substance. In a case where (as I have noted above) it was not pleaded that Mr Deuss was aware of specific fraudulent transactions or companies, the task for the judge was to determine whether Mr Deuss&#8217; knowledge of the prevalence of MTIC fraud in the T&amp;C Sector and his knowledge of inadequacies in FCIB/TWPS&#8217;s compliance functions was such that his behaviour in continuing to target and provide services to customers in the T&amp;C Sector could satisfy the <span style="font-style:italic">Genting</span> test of dishonesty. That is inevitably an objective question, and there is nothing to indicate that the judge failed to appreciate that.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_19">
+	    <num>19.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">In various places in stating his conclusions the judge &#8211; having determined what Mr Deuss knew or believed &#8211; referred to his behaviour as not dishonest: see for example &#167;388 to &#167;390 and &#167;420 to &#167;421, &#167;464, &#167;474, &#167;475 and &#167;480. Reading these passages in the context of the judgment as a whole, it is clear that the judge was here reaching an objective conclusion, i.e. the second part of the test.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_20">
+	    <num>20.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">I do not accept the contention (expressed in the summary skeleton argument) that it is arguable that the judge applied a test that did not reflect the parties&#8217; statements of case. At &#167;221 of the judgment, the judge quoted the claimants&#8217; case, including that Mr Deuss knew or shut his eyes to the fact that MTIC fraud was believed to be prevalent (which the judge understood to mean widespread or very common: see &#167;225) in the T&amp;C Sector, that many reputable banks (which the claimants said were &#8220;any UK high street bank&#8221;: see &#167;225) had ceased to provide financial services to the T&amp;C Sector and that Mr Deuss, despite such knowledge, dishonestly determined to capture such business without imposing any effective AML procedures. Having set out a detailed review of the documents (from &#167;235 onwards), the judge went on to address each of those allegations between &#167;361 and &#167;441, before then addressing a number of other specific allegations at &#167;442 to &#167;505.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_21">
+	    <num>21.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The claimants contend that the judge wrongly &#8216;compartmentalised&#8217; the specific allegations relating to dishonesty and so failed to address Mr Deuss&#8217; conduct against what he knew at relevant times. That was based on a comment in the judgment of this Court in <span style="font-style:italic">Group Seven Ltd v Nasir</span> <ref href="https://caselaw.nationalarchives.gov.uk/ewca/civ/2019/614" uk:canonical="[2019] EWCA Civ 614" uk:isNeutral="true" uk:origin="TNA" uk:type="case" uk:year="2019">[2019] EWCA Civ 614</ref>; [2019] 3 ALR 1011, at &#167;96 to &#167;97. In those paragraphs, what the Court meant by a &#8220;compartmentalised&#8221; approach was analysing separately the impugned payments into a deposit account and the various payments made out of it. That, the Court held, may have made sense in relation to some defendants, who were kept in the dark about the dishonesty of a particular payment. It was, however, not appropriate in relation to one defendant (Mr Landman) whose negotiation of that payment and its concealment from his colleagues and others was &#8220;self-evidently&#8221; dishonest. Moreover, because the receipt of the impugned payment by Mr Landman was itself dependent on the prior receipt of a much larger sum into the relevant account, it was impossible to insulate Mr Landman&#8217;s dishonesty in assisting making of payments out of the account with his equally dishonest conduct in facilitating the initial receipt of the larger sum into the account. That is far removed from the circumstances of this case, where no particular transaction was identified as being fraudulent and where no part of Mr Deuss&#8217; conduct in relation to the provision of services by FCIB/TWPS can be said to be self-evidently dishonest.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_22">
+	    <num>22.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The judge, at &#167;219, observed that the only way to keep the fact-finding process within manageable bounds was to stick closely to the claimants&#8217; pleaded case, which is what he did between &#167;361 and &#167;505. I do not accept that it is arguable with a real prospect of success that in so doing the judge failed to have regard to the overall question whether he could infer dishonesty on Mr Deuss&#8217; part from his findings as to Mr Deuss&#8217; knowledge.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_23">
+	    <num>23.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Mr Salzedo submitted that the judge set up an unrealistic hurdle, before he was prepared to find dishonesty, that Mr Deuss knew that the vast majority of companies in the T&amp;C Sector were engaged in MTIC fraud. The judge expressed the point in slightly different ways in different parts of his judgment, but the critical passage is at &#167;388, where he expressed his finding as follows: &#8220;he did not know or turn a blind eye to the fact that MTIC fraud was believed to be prevalent or widespread in the T&amp;C sector&#8221;. That was the formulation (as noted above) pleaded by the claimants. It was not arguably an error that in answering that case the judge created an unrealistic hurdle.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_24">
+	    <num>24.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">In the summary skeleton argument, the claimants also relied on the fact (which the defendants accept) that the judge made an arithmetic error in &#167;368 in estimating the percentage of the T&amp;C sector that was involved in MTIC fraud. Mr Salzedo made less of this point but maintained that it was material to the judge&#8217;s conclusion. The first point to note is that the actual percentage of those in the T&amp;C Sector engaged in MTIC fraud is not directly relevant: what mattered was Mr Deuss&#8217; understanding and belief at the time. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_25">
+	    <num>25.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Secondly, the judge&#8217;s principal point on this issue was that it was very difficult to reach any view on it, because the evidence available was very thin &#8211; consisting of just one set of figures and one person&#8217;s (Mr Vallerey&#8217;s) own analysis in November 2005, and because the claimants should have, but had not, adduced any expert evidence on the question at all (see &#167;367 to &#167;370). </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_26">
+	    <num>26.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Third, it is not realistically arguable that the error infected the judge&#8217;s key conclusion at &#167;388. He provided a number of reasons for accepting Mr Deuss&#8217; evidence that he did not know or turn a blind eye to the prevalence of MTIC fraud, the first and most important of which was that it was consistent with the contemporaneous documents (which he had reviewed and set out in detail earlier in his judgment).</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_27">
+	    <num>27.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">It is true that in one of the sub-paragraphs in &#167;388 (sub-paragraph (11)), setting out his reasons, the judge makes a reference back to the figures which were the product of his arithmetic error. The sub-paragraph begins, however, with the sentence: &#8220;I can also illustrate this point in the following way&#8221; (the point being his conclusion in the previous sub-paragraph that he had not made primary findings of fact which would justify the inference that Mr Deuss was dishonest when he composed his email of 16 December 2006, quoted at &#167;311 of the judgment). That sentence indicates that this sub-paragraph is additional to, and not part of, his principal reasoning. I do not accept that the arithmetic error arguably &#8211; with a real prospect of success &#8211; infected the judge&#8217;s findings as to Mr Deuss&#8217; knowledge and belief.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_28">
+	    <num>28.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Mr Salzedo also submitted that, on the judge&#8217;s own findings, Mr Deuss was obviously dishonest. This was premised on the contention that the judge had found Mr Deuss knew 50% of the T&amp;C Sector was involved in MTIC fraud. Even if this proposition identified an error of law as opposed to a disagreement with the judge&#8217;s evaluative conclusion, it fails because the premise is wrong. The only support for it is &#167;388(11) where the judge was &#8220;prepared to accept&#8221; that Mr Deuss made the same assumptions the judge had made as to the prevalence of MTIC fraud among FCIB&#8217;s customers, which itself is a reference back to &#167;379 where, despite the lack of evidence, the judge was prepared to draw the inference that by June 2006 as many as one in two of FCIB&#8217;s T&amp;C customers were fraudulent. Read in context, the judge was saying that for the purposes of the illustration in that paragraph he was prepared to accept that Mr Deuss would have been so aware. That is not a finding that Mr Deuss was aware, and the claimants could point to nothing else in the judgment where the judge made such a finding. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_29">
+	    <num>29.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Standing back, as Mr Thanki KC, for Mr Deuss explained, there was ample evidence on which the judge could reach the conclusions: (1) that Mr Deuss did not know or turn a blind eye to the fact that MTIC fraud was believed to be prevalent or widespread, (2) that the compliance function at FCIB had not been known to be so inadequate that it was incapable of sifting out fraudulent customers (see for example, the evidence referred to at &#167;244-246, &#167;291, &#167;394(4) and &#167;406 of the judgment) or (3) that Mr Deuss did not cause FCIB to make banking facilities available to companies in the T&amp;C sector without making enquiries to see if they were engaged in MTIC fraud (&#167;441). These were findings based on multiple other findings of fact (between &#167;361 and &#167;441) which the judge was entitled to make (and which are not in themselves challenged). The first ground of appeal does not reach the required threshold of identifying an arguable error of law with a real prospect of success.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_2">
+	  <heading class="ParaLevel1"><span style="font-weight:bold">Lord Justice Butcher</span></heading>
+	  <paragraph eId="para_30">
+	    <num>30.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">I agree.</p>
+	    </content>
+	  </paragraph>
+	</level>
+      </decision>
+    </judgmentBody>
+  </judgment>
+</akomaNtoso>

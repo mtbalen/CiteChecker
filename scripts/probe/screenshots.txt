@@ -1,0 +1,14 @@
+# The README's pictures (docs/), from the sample skeleton and bundle: scripts/screenshots.sh runs it.
+size 1100 700
+drop 550 400 Tests/CiteCheckerTests/Fixtures/Skeleton with Authorities.docx
+expect ready
+snap ready
+click 550 431
+waitfor checked
+click 250 258
+expect selected Triple Point (above)
+snap report
+click 265 26
+drop 550 400 {out}/inputs/Trial Bundle
+expect 4 documents
+snap bundle

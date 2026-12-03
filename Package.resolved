@@ -1,0 +1,15 @@
+{
+  "originHash" : "a43558a70e9793266148777d0c255157e5f4bf7855520a6ce3f34353c6bef65b",
+  "pins" : [
+    {
+      "identity" : "docxkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/mtbalen/DocxKit",
+      "state" : {
+        "revision" : "3a24664c5029cb4add70d56ce80de4457dfd5b2c",
+        "version" : "0.2.1"
+      }
+    }
+  ],
+  "version" : 3
+}
