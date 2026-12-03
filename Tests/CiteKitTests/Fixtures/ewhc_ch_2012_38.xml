@@ -1,0 +1,303 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:uk="https://caselaw.nationalarchives.gov.uk/akn">
+  <judgment name="judgment">
+    <meta>
+      <identification source="#tna">
+	<FRBRWork>
+	  <FRBRthis value="https://caselaw.nationalarchives.gov.uk/id/ewhc/ch/2012/38"/>
+	  <FRBRuri value="https://caselaw.nationalarchives.gov.uk/id/ewhc/ch/2012/38"/>
+	  <FRBRdate date="2012-01-18" name="judgment"/>
+	  <FRBRauthor href="#ewhc-chancery"/>
+	  <FRBRcountry value="GB-UKM"/>
+	  <FRBRnumber value="38"/>
+	  <FRBRname value="Electrical Waste Recycling Group Ltd &amp; Anor v Philips Electronics UK Ltd &amp; Ors (Rev 1)"/>
+	</FRBRWork>
+	<FRBRExpression>
+	  <FRBRthis value="https://caselaw.nationalarchives.gov.uk/ewhc/ch/2012/38"/>
+	  <FRBRuri value="https://caselaw.nationalarchives.gov.uk/ewhc/ch/2012/38"/>
+	  <FRBRdate date="2012-01-18" name="judgment"/>
+	  <FRBRauthor href="#ewhc-chancery"/>
+	  <FRBRlanguage language="eng"/>
+	</FRBRExpression>
+	<FRBRManifestation>
+	  <FRBRthis value="https://caselaw.nationalarchives.gov.uk/ewhc/ch/2012/38/data.xml"/>
+	  <FRBRuri value="https://caselaw.nationalarchives.gov.uk/ewhc/ch/2012/38/data.xml"/>
+	  <FRBRdate date="2024-11-02T22:00:54" name="transform"/>
+	  <FRBRdate date="2024-11-18T18:02:04" name="tna-enriched"/>
+	  <FRBRauthor href="#tna"/>
+	  <FRBRformat value="application/xml"/>
+	</FRBRManifestation>
+      </identification>
+      <lifecycle source="#">
+	<eventRef date="2012-01-18" refersTo="#judgment" source="#"/>
+      </lifecycle>
+      <references source="#tna">
+	<TLCOrganization eId="ewhc-chancery" href="https://www.gov.uk/courts-tribunals/chancery-division-of-the-high-court" shortForm="The Chancery Division" showAs="The Chancery Division of the High Court"/>
+	<TLCOrganization eId="tna" href="https://www.nationalarchives.gov.uk/" showAs="The National Archives"/>
+	<TLCEvent eId="judgment" href="#" showAs="judgment"/>
+	<TLCPerson eId="electrical-waste-recycling-group-limited" href="" showAs="ELECTRICAL WASTE RECYCLING GROUP LIMITED"/>
+	<TLCPerson eId="city-electrical-factors-limited" href="" showAs="CITY ELECTRICAL FACTORS LIMITED"/>
+	<TLCPerson eId="philips-electronics-uk-limited" href="" showAs="PHILIPS ELECTRONICS UK LIMITED"/>
+	<TLCPerson eId="ge-lighting-limited" href="" showAs="GE LIGHTING LIMITED"/>
+	<TLCPerson eId="osram-limited" href="" showAs="OSRAM LIMITED"/>
+	<TLCPerson eId="havells-sylvania-limited" href="" showAs="HAVELLS SYLVANIA LIMITED"/>
+	<TLCPerson eId="recolight-limited" href="" showAs="RECOLIGHT LIMITED"/>
+	<TLCRole eId="claimant" href="" showAs="Claimant"/>
+	<TLCRole eId="defendant" href="" showAs="Defendant"/>
+	<TLCPerson eId="judge-the-honourable-mr-justice-hildyard" href="/judge-the-honourable-mr-justice-hildyard" showAs="THE HONOURABLE MR. JUSTICE HILDYARD"/>
+      </references>
+      <proprietary source="#">
+	<uk:court>EWHC-Chancery</uk:court>
+	<uk:year>2012</uk:year>
+	<uk:number>38</uk:number>
+	<uk:cite>[2012] EWHC 38 (Ch)</uk:cite>
+	<uk:parser>0.26.9</uk:parser>
+	<uk:hash>a675bd88211568ebe8cf343284f0d408b66d34d38060be95fd5954db52415058</uk:hash>
+	<uk:tna-enrichment-engine>6.0.2</uk:tna-enrichment-engine>
+      </proprietary>
+      <presentation source="#">
+	<html:style>
+#judgment { font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .Normal { font-size: 12pt; }
+#judgment .Heading1 { font-weight: bold; font-family: Arial; font-size: 16pt; }
+#judgment .Heading3 { font-weight: bold; font-family: Arial; font-size: 13pt; }
+#judgment .CoverDesc { text-align: center; font-weight: bold; font-size: 18pt; }
+#judgment .CoverMain { font-weight: bold; text-decoration-line: underline; text-decoration-style: solid; font-size: 12pt; }
+#judgment .CoverText { text-align: right; text-decoration-line: underline; text-decoration-style: solid; font-size: 12pt; }
+#judgment .ParaHeading { font-size: 12pt; }
+#judgment .ParaLevel1 { text-align: justify; margin-left: 0.5in; font-size: 12pt; }
+#judgment .ParaLevel2 { text-align: justify; margin-left: 0.98in; font-size: 12pt; }
+#judgment .ParaLevel3 { text-align: justify; margin-left: 1.48in; font-size: 12pt; }
+#judgment .ParaLevel4 { text-align: justify; margin-left: 1.97in; font-size: 12pt; }
+#judgment .ParaLevel5 { text-align: justify; margin-left: 2.46in; font-size: 12pt; }
+#judgment .ParaLevel6 { text-align: justify; margin-left: 2.95in; font-size: 12pt; }
+#judgment .ParaLevel7 { text-align: justify; margin-left: 3.45in; font-size: 12pt; }
+#judgment .ParaLevel8 { text-align: justify; margin-left: 3.94in; font-size: 12pt; }
+#judgment .ParaLevel9 { text-align: justify; margin-left: 4.43in; font-size: 12pt; }
+#judgment .ParaNoNumber { text-align: justify; font-size: 12pt; }
+#judgment .Quote { text-align: justify; margin-left: 1in; margin-right: 1in; font-size: 12pt; }
+#judgment .Header { font-family: Univers; font-size: 12pt; }
+#judgment .Footer { font-family: Univers; font-size: 12pt; }
+#judgment .Heading { font-size: 12pt; }
+#judgment .Title { text-align: center; font-weight: bold; font-size: 10pt; }
+#judgment .BalloonText { font-family: Tahoma; font-size: 8pt; }
+#judgment .eMailBlock { text-align: center; font-weight: bold; font-size: 13pt; }
+#judgment .Heading1Char { font-weight: bold; font-size: 16pt; }
+#judgment .Heading3Char { font-weight: bold; font-size: 13pt; }
+#judgment .QuoteChar { font-style: italic; font-size: 12pt; color: #404040; }
+#judgment .HeaderChar { font-size: 12pt; }
+#judgment .FooterChar { font-size: 12pt; }
+#judgment .TitleChar { font-weight: bold; font-size: 16pt; }
+#judgment .BalloonTextChar { font-family: 'Segoe UI'; font-size: 9pt; }
+</html:style>
+      </presentation>
+    </meta>
+    <header>
+      <p class="CoverText" style="text-align:left">Neutral Citation Number: <neutralCitation>[2012] EWHC 38 (Ch)</neutralCitation></p>
+      <p class="CoverText">Case No: <docketNumber>HC09C04852</docketNumber></p>
+      <p class="CoverMain"><courtType refersTo="#ewhc-chancery">IN THE HIGH COURT OF JUSTICE</courtType></p>
+      <p><courtType refersTo="#ewhc-chancery" style="font-weight:bold;text-decoration-line:underline;text-decoration-style:solid">CHANCERY DIVISION</courtType></p>
+      <p style="text-align:right">7 Rolls Building</p>
+      <p style="text-align:right">Fetter Lane</p>
+      <p style="text-align:right">London</p>
+      <p style="text-align:right">EC4A 1NL</p>
+      <p class="CoverText">Date: <docDate date="2012-01-18" refersTo="#judgment">18/01/2012</docDate></p>
+      <p style="text-align:center"><span style="font-weight:bold">Before</span> :</p>
+      <p class="CoverMain" style="text-align:center"><judge refersTo="#judge-the-honourable-mr-justice-hildyard">THE HONOURABLE MR. JUSTICE HILDYARD</judge></p>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p style="text-align:center"><span style="font-weight:bold">Between :</span></p>
+      <table uk:widths="1.23in 3.87in 1.24in">
+	<tr>
+	  <td>
+	    <p/>
+	  </td>
+	  <td>
+	    <blockContainer>
+	      <num style="font-weight:bold;margin-left:0.5in;text-indent:-0.25in">(1)</num>
+	      <p style="text-align:center;margin-left:0.5in;text-indent:0.12in"><party as="#claimant" refersTo="#electrical-waste-recycling-group-limited" style="font-weight:bold">ELECTRICAL WASTE RECYCLING GROUP LIMITED</party></p>
+	    </blockContainer>
+	    <blockContainer>
+	      <num style="font-weight:bold;margin-left:0.5in;text-indent:-0.25in">(2)</num>
+	      <p style="text-align:center;margin-left:0.5in;text-indent:0.12in"><party as="#claimant" refersTo="#city-electrical-factors-limited" style="font-weight:bold">CITY ELECTRICAL FACTORS LIMITED</party></p>
+	    </blockContainer>
+	  </td>
+	  <td>
+	    <p class="CoverMain" style="text-align:right"/>
+	    <p class="CoverMain" style="text-align:right"/>
+	    <p class="CoverMain" style="text-align:right"><role refersTo="#claimant">Claimants</role></p>
+	  </td>
+	</tr>
+	<tr>
+	  <td>
+	    <p/>
+	  </td>
+	  <td>
+	    <p style="text-align:center"><span style="font-weight:bold">- and -</span></p>
+	  </td>
+	  <td>
+	    <p class="CoverMain" style="text-align:right"/>
+	  </td>
+	</tr>
+	<tr>
+	  <td>
+	    <p/>
+	  </td>
+	  <td>
+	    <p style="text-align:center"><party as="#defendant" refersTo="#philips-electronics-uk-limited" style="font-weight:bold"> (1) PHILIPS ELECTRONICS UK LIMITED</party></p>
+	    <p style="text-align:center;margin-left:0.25in"><party as="#defendant" refersTo="#ge-lighting-limited" style="font-weight:bold">(2) GE LIGHTING LIMITED</party></p>
+	    <blockContainer>
+	      <num style="font-weight:bold;margin-left:0.5in;text-indent:-0.25in">(3)</num>
+	      <p style="text-align:center;margin-left:0.5in;text-indent:0.12in"><party as="#defendant" refersTo="#osram-limited" style="font-weight:bold">OSRAM LIMITED</party></p>
+	    </blockContainer>
+	    <blockContainer>
+	      <num style="font-weight:bold;margin-left:0.5in;text-indent:-0.25in">(4)</num>
+	      <p style="text-align:center;margin-left:0.5in;text-indent:0.12in"><party as="#defendant" refersTo="#havells-sylvania-limited" style="font-weight:bold">HAVELLS SYLVANIA LIMITED</party></p>
+	    </blockContainer>
+	    <blockContainer>
+	      <num style="font-weight:bold;margin-left:0.5in;text-indent:-0.25in">(5)</num>
+	      <p style="text-align:center;margin-left:0.5in;text-indent:0.12in"><party as="#defendant" refersTo="#recolight-limited" style="font-weight:bold">RECOLIGHT LIMITED</party></p>
+	    </blockContainer>
+	  </td>
+	  <td>
+	    <p class="CoverMain" style="text-align:right"/>
+	    <p class="CoverMain" style="text-align:right"/>
+	    <p class="CoverMain" style="text-align:right"/>
+	    <p class="CoverMain" style="text-align:right"/>
+	    <p class="CoverMain" style="text-align:right"><role refersTo="#defendant">Defendants</role></p>
+	  </td>
+	</tr>
+      </table>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p><span style="font-weight:bold">JON TURNER QC, CHARLES MORGAN and ROBERT O&#8217;DONOGHUE</span> (Instructed by <span style="font-weight:bold">Messrs Paul Dodds Solicitors</span>) appeared on behalf of the Claimants</p>
+      <p><span style="font-weight:bold">MARK HOSKINS QC and SARA COCKERILL QC</span> (Instructed by <span style="font-weight:bold">Messrs Eversheds LLP</span>) appeared on behalf of the Defendants</p>
+      <p style="text-align:center">Hearing dates: 13,14 &amp; 16 December 2011</p>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p class="CoverDesc">Judgment</p>
+    </header>
+    <judgmentBody>
+      <decision>
+	<level class="author">
+	  <content>
+	    <p><span style="font-weight:bold">Mr Justice Hildyard:</span></p>
+	  </content>
+	</level>
+	<paragraph eId="para_1">
+	  <num>1.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">On 16 December 2011 I gave an <span style="font-style:italic">ex tempore</span> Judgment in this matter dealing with the Claimants&#8217; application to amend again their Re-Amended Particulars of Claim and Reply, which I granted, and explaining my reasons for postponing the trial (which had been fixed to commence in May 2012) until January 2013.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_2">
+	  <num>2.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">It remains for me to rule on the second part of the Claimants&#8217; amended application notice issued 30 November 2011, their application for a split trial, or more precisely (and I quote the terms of the amended application notice) that the issue of the Claimants&#8217; quantum of damage resulting from the alleged infringements of competition law be determined separately from the trial of the other issues.  I deferred my decision on this aspect, in light of the lateness of the hour at the end of the hearing last term and in order to enable me to reflect more on the competing arguments of each side.  It has also given me the opportunity to consider more closely a useful tabulation of the quantum issues arising which at my request the Claimants provided to me, and the Defendants then commented upon.  This, therefore, is my judgment on this second part of the Claimants&#8217; amended application notice.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_3">
+	  <num>3.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">The power to direct a separate trial of any issue is particularly identified and expressed in paragraph 2(i) of Rule 3.1 of the Civil Procedure rules 1998, which deals with the Court&#8217;s powers of case management.  The discretion conferred by that Rule must be exercised in accordance with the overriding objective set out in CPR Rule 1.1; and the Court&#8217;s duty to further the overriding objective includes the duty to actively manage cases before it. </p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_4">
+	  <num>4.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">CPR Rule 1.4 para 2 elaborates that active case management includes &#8211;</p>
+	    <block name="embeddedStructure"><embeddedStructure>
+		<paragraph>
+		  <num>&#8220;(h)</num>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.79in;text-indent:0.21in">considering whether the likely benefits of taking a particular step justify the costs of taking it; and</p>
+		  </content>
+		</paragraph>
+		<paragraph>
+		  <num>(i)</num>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.79in;text-indent:0.21in">dealing with as many aspects of the case as it can on the same occasion.&#8221;</p>
+		  </content>
+		</paragraph>
+	      </embeddedStructure></block>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_5">
+	  <num>5.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Where the issue of case management that arises is whether to split trials the approach called for is an essentially pragmatic one, and there are various (some competing) considerations.  These considerations seem to me to include whether the prospective advantage of saving the costs of an investigation of quantum if liability is not established outweighs the likelihood of increased aggregate costs if liability is established and a further trial is necessary; what are likely to be the advantages and disadvantages in terms of trial preparation and management; whether a split trial will impose unnecessary inconvenience and strain on witnesses who may be required in both trials; whether a single trial to deal with both liability and quantum will lead to excessive complexity and diffusion of issues, or place an undue burden on the Judge hearing the case; whether a split may cause particular prejudice to one or other of the parties (for example by delaying any ultimate award of compensation or damages); whether there are difficulties of defining an appropriate split or whether a clean split is possible; what weight is to be given to the risk of duplication, delay and the disadvantage of bifurcated appellate process;  generally, what is perceived to offer the best course to ensure that the whole matter is adjudicated as fairly, quickly and efficiently as possible.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_6">
+	  <num>6.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Other factors to be derived from the guidance given by CPR Rule 1.4, which reflect a common sense and a pragmatic approach, may include whether a split would assist or discourage mediation and/or settlement; and whether an order for a split late in the day after the expenditure of time and costs might actually increase costs.  </p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_7">
+	  <num>7.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">All these sorts of factors seem to me to be potentially relevant and need to be taken into account in what is essentially a pragmatic balancing exercise in assessing how the case is likely to unfold according to whether there is or is not a split.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_8">
+	  <num>8.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">It follows that each case falls to be assessed by reference to its own facts, features and peculiarities.  Further, the assessment has to be made before the Court can responsibly take any reliable view as to the prospects of success, and thus as to whether quantum will be a live issue or not.  </p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_9">
+	  <num>9.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Given the variety of circumstances, and the nature of the approach required, little definitive guidance can sensibly be culled from the cases beyond generalities such as I have expressed, except that experience has confirmed the importance of ensuring that there be careful demarcation, in the event of an order for a split trial, of the boundary between the two in terms of the issues to be deal with at each stage (and see <span style="font-style:italic">per </span>Morgan J in <span style="font-style:italic">Bookmakers&#8217; Afternoon Greyhound Services Ltd and Others v Amalgamated Racing Ltd and Others  </span><ref href="https://caselaw.nationalarchives.gov.uk/ewhc/ch/2008/2688" uk:canonical="[2008] EWHC 2688 (Ch)" uk:isNeutral="true" uk:origin="TNA" uk:type="case" uk:year="2008">[2008] EWHC 2688 (Ch)</ref>, approved by the Chancellor, Sir Andrew Morritt CVO, in <span style="font-style:italic">The Leaflet Company Ltd v Royal Mail Group Ltd </span>[2009] UKCLR 323) .</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_10">
+	  <num>10.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">However, such cases do assist to prompt consideration of particular issues and to build up by experience a check list of matters that may be relevant.  Thus, for example, the determining factors in favour of a split trial in <span style="font-style:italic">The Leaflet Company </span>case were that (a) the boundaries between liability, causation and quantum were tolerably clear (b) there were no significant issues of causation that could not safely be left to be dealt with at a second stage or trial (c) the trial slot and date would be likely to be lost if no split was made (d) a split would ease the burden on the Judge at trial, given that the infringement liability issues were &#8220;heavy enough&#8221; and, perhaps most important of all (e) there were 16 allegations of infringement, leading to what the Chancellor described as &#8220;an over-large number of possible permutations&#8221;, such as both to complicate the expert evidence and increase the likelihood of the experts and the Court having to address a number of permutations that never in fact would arise according to whatever might be the determination on liability.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_11">
+	  <num>11.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Some of these considerations obviously arise in the present case. For example, as in that case, so in this, the liability issues are complex; to add quantum will increase the burden on the trial judge as well as Counsel and the parties. Proliferation of issues can indeed lead to a lack of focus, as well as wasted expense. As always, if the Claimants fail, then time and money spent on quantum will be lost.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_12">
+	  <num>12.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Other considerations relevant in <span style="font-style:italic">The Leaflet Company </span>case do not arise.  For example, now that the trial date in May 2012 has been lost already, there is no reason why the decision should affect the new trial date.  Further, I am not persuaded, despite a most useful analysis in the Claimants&#8217; schedule, that the exercise of demarcating the boundaries will be as neat as is appropriate.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_13">
+	  <num>13.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">In particular, I am not persuaded that the separation of causation from liability is realistic in a case (such as this) where, at least arguably, the evidence required to consider quantum is likely to overlap with the factual evidence in relation to liability, and where (as I understand from the Defendants may be true in this case) some of the same witnesses in the first part may have to be involved in the second part. </p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_14">
+	  <num>14.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">To illustrate this, I append to this Judgment the Schedule prepared in this case, showing the competing views of the parties in this context as to the likely overlap. I do not think I need to decide in respect of each separate category which of the parties is right. In some categories (category 1 is an example) there may well be less overlap that the Defendants maintain; in others (category 4 is an example) it seems to me that overlap on the issue of causation is likely.  Suffice it to say, that a split seems to me to be unlikely to be neat, and may well lead to argument which in turn is expensive in time and money.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_15">
+	  <num>15.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Taking all the above considerations into account (and with the sort of factors I have adumbrated in paragraphs 4 and 5 well in mind), I have eventually concluded that, as matters stand, there is not sufficient reason to split this trial to outweigh the sense and prescribed objective of dealing with as many aspects of the case as possible on the same occasion.  </p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_16">
+	  <num>16.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Of particular influence on my thinking have been the following: (a) my sense that the boundaries will become difficult to draw and abide by, especially on issues of causation; (b) the likely overlap of evidence accordingly; (c) the likelihood that quite a lot of expert work has already been done (given what was a fairly imminent trial on the original time-table); (d) the fact that under the new time-table there is presently no reason to suppose that quantum cannot be accommodated; (e) the comparatively narrow range of issues (though I accept they are individually complex); (f) my assessment that the permutations will be limited, and the quantum of the separate claims will not be dependent on other claims and can be individually addressed; (g) my concern about further delay before final resolution and also a bifurcated appeal process; and (h) my impression that mediation may be assisted by the parties having to bring more certainty to the money at stake; (h) generally, my feeling that the overriding objective is likely to be furthered by a single trial.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_17">
+	  <num>17.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Accordingly, I dismiss the application for a split trial.</p>
+	  </content>
+	</paragraph>
+      </decision>
+    </judgmentBody>
+  </judgment>
+</akomaNtoso>

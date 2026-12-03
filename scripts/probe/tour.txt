@@ -1,0 +1,63 @@
+# A tour of both jobs, driven as a person would: files dropped, buttons clicked, the report read.
+size 1100 720
+snap 01-empty
+hover 550 400 Tests/CiteCheckerTests/Fixtures/Skeleton with Authorities.docx
+snap 02-hovering
+drop 550 400 Tests/CiteCheckerTests/Fixtures/Skeleton with Authorities.docx
+expect ready
+expect no 11 citations
+snap 03-ready
+# Clear puts it away; dropped again, Check Authorities starts it.
+click 612 484
+expect Drop a Skeleton Argument
+drop 550 400 Tests/CiteCheckerTests/Fixtures/Skeleton with Authorities.docx
+click 550 441
+waitfor checked
+expect 11 citations, 8 authorities
+snap 04-report
+click 250 258
+expect selected Triple Point (above)
+expect the judgment lacks “hardware”
+snap 05-detail
+state 05-detail
+# The footer's actions save into the run's folder (the panels can't be driven).
+click 1027 702
+expect file saved/Authorities check – Skeleton with Authorities.docx
+click 918 702
+expect The report is on the clipboard.
+click 950 407
+expect file saved/Triple Point Technology, Inc v PTT Public Company Ltd [2021] UKSC 29.pdf
+click 808 702
+expect Downloaded
+snap 06-downloaded
+click 728 26
+expect Problems First on
+expect first: Smith v Jones
+snap 07-problems-first
+click 1040 26
+waitfor checked
+snap 08-checked-again
+click 597 26
+expect Drop a Skeleton Argument
+# Make Bundle: a folder of folders, then one more PDF dropped on it.
+click 265 26
+expect mode bundle
+snap 09-bundle-empty
+drop 550 400 {out}/inputs/Trial Bundle
+expect Pleadings
+expect Letter to Oakridge
+expect 4 documents
+drop 550 400 {out}/inputs/2024-06-01 Witness Statement of Jo Bloggs.pdf
+expect Witness Statement of Jo Bloggs
+expect 5 documents
+snap 10-bundle
+click 1029 697
+expect file saved/Bundle.pdf
+expect Made “Bundle.pdf”.
+expect Drop PDFs or Folders
+snap 11-made
+# A Word file dropped while bundling goes to the check.
+drop 550 400 Tests/CiteCheckerTests/Fixtures/Skeleton with Authorities.docx
+expect mode check
+expect ready
+snap 12-back-to-check
