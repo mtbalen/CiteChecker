@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/icon.png" alt="CiteChecker's icon: a tuxedo cat" width="160"></p>
+<p align="center"><img src="docs/icon.png" alt="CiteChecker's icon: the scales of justice" width="160"></p>
 
 <h1 align="center">CiteChecker</h1>
 
@@ -11,8 +11,8 @@
 For any Mac from the last few years (macOS 14 Sonoma or later; Apple silicon or Intel).
 
 1. Click **Download CiteChecker for Mac** above. A file called `CiteChecker.dmg` arrives in your Downloads folder.
-2. Open it (double-click it in Downloads). A window opens with the CiteChecker cat and an Applications folder.
-3. Drag the cat onto the Applications folder.
+2. Open it (double-click it in Downloads). A window opens with CiteChecker's scales and an Applications folder.
+3. Drag the scales onto the Applications folder.
 4. Open CiteChecker from your Applications folder (or press ⌘Space, type *CiteChecker*, and press Return).
 
 The first time, your Mac asks whether you want to open an app downloaded from the internet: click **Open**. (It's

@@ -1,5 +1,5 @@
-// Draws CiteChecker's icon (Resources/AppIcon.icns): a tuxedo cat's head, as on a seal (black, with a white blaze
-// and shirt front, amber eyes, a pink nose), in a thin gold ring on a deep navy tile.
+// Draws CiteChecker's icon (Resources/AppIcon.icns): the scales of justice, cream with gold pans, in a thin gold ring
+// on a deep navy tile.
 // Run: swift scripts/make-icon.swift (needs iconutil, which comes with macOS).
 import AppKit
 
@@ -21,7 +21,6 @@ func draw(_ size: CGFloat) -> NSBitmapImageRep {
         path.close()
         return path
     }
-    let black = NSColor(srgbRed: 0.05, green: 0.06, blue: 0.08, alpha: 1)
     let white = NSColor(srgbRed: 0.95, green: 0.94, blue: 0.91, alpha: 1)
     let gold = NSColor(srgbRed: 0.80, green: 0.66, blue: 0.38, alpha: 1)
 
@@ -39,70 +38,33 @@ func draw(_ size: CGFloat) -> NSBitmapImageRep {
     ring.lineWidth = 10 * s
     ring.stroke()
 
-    // The cat's head, a silhouette: ears, a broad crown narrowing to the chin.
-    NSGraphicsContext.saveGraphicsState()
-    oval(512, 512, 620, 620).addClip()
-    black.setFill()
-    let head = NSBezierPath()
-    head.move(to: p(512, 318))
-    head.curve(to: p(296, 430), controlPoint1: p(410, 318), controlPoint2: p(300, 352))   // the left cheek
-    head.curve(to: p(338, 600), controlPoint1: p(292, 500), controlPoint2: p(312, 560))
-    head.line(to: p(352, 752))                                                           // the left ear
-    head.line(to: p(462, 664))
-    head.curve(to: p(562, 664), controlPoint1: p(495, 676), controlPoint2: p(529, 676))   // the crown
-    head.line(to: p(672, 752))                                                           // the right ear
-    head.line(to: p(686, 600))
-    head.curve(to: p(728, 430), controlPoint1: p(712, 560), controlPoint2: p(732, 500))
-    head.curve(to: p(512, 318), controlPoint1: p(724, 352), controlPoint2: p(614, 318))   // the right cheek
-    head.close()
-    head.fill()
-    // A faint rim, so the black head stands off the navy.
-    NSColor(white: 1, alpha: 0.10).setStroke()
-    head.lineWidth = 5 * s
-    head.stroke()
-    // Shoulders, and the white shirt front below the chin.
-    oval(512, 150, 560, 330).fill()
+    // The scales: a pillar on a foot, a finial, a beam, and a gold pan hung from each end by two cords.
     white.setFill()
-    let bib = NSBezierPath()
-    bib.move(to: p(462, 300))
-    bib.curve(to: p(512, 175), controlPoint1: p(470, 245), controlPoint2: p(492, 200))
-    bib.curve(to: p(562, 300), controlPoint1: p(532, 200), controlPoint2: p(554, 245))
-    bib.close()
-    bib.fill()
-    // The blaze: a narrow white stripe down the face, widening over the muzzle.
-    let blaze = NSBezierPath()
-    blaze.move(to: p(512, 640))
-    blaze.curve(to: p(476, 440), controlPoint1: p(498, 560), controlPoint2: p(480, 480))
-    blaze.curve(to: p(442, 378), controlPoint1: p(456, 420), controlPoint2: p(442, 400))
-    blaze.curve(to: p(512, 326), controlPoint1: p(442, 345), controlPoint2: p(476, 326))
-    blaze.curve(to: p(582, 378), controlPoint1: p(548, 326), controlPoint2: p(582, 345))
-    blaze.curve(to: p(548, 440), controlPoint1: p(582, 400), controlPoint2: p(568, 420))
-    blaze.curve(to: p(512, 640), controlPoint1: p(544, 480), controlPoint2: p(526, 560))
-    blaze.close()
-    blaze.fill()
-    NSGraphicsContext.restoreGraphicsState()
-
-    // A small pink nose at the top of the muzzle: a rounded triangle, point down.
-    let nose = NSBezierPath()
-    nose.move(to: p(470, 440))
-    nose.curve(to: p(554, 440), controlPoint1: p(492, 456), controlPoint2: p(532, 456))
-    nose.curve(to: p(512, 388), controlPoint1: p(552, 420), controlPoint2: p(528, 394))
-    nose.curve(to: p(470, 440), controlPoint1: p(496, 394), controlPoint2: p(472, 420))
-    nose.close()
-    NSColor(srgbRed: 0.86, green: 0.56, blue: 0.60, alpha: 1).setFill()
-    nose.fill()
-
-    // Eyes: almond shapes in amber, with narrow pupils.
-    for (x, lean) in [(420.0, 1.0), (604.0, -1.0)] as [(CGFloat, CGFloat)] {
-        let eye = NSBezierPath()
-        eye.move(to: p(x - 46, 492 + 6 * lean))
-        eye.curve(to: p(x + 46, 492 - 6 * lean), controlPoint1: p(x - 22, 532), controlPoint2: p(x + 24, 532))
-        eye.curve(to: p(x - 46, 492 + 6 * lean), controlPoint1: p(x + 24, 456), controlPoint2: p(x - 22, 456))
-        eye.close()
-        NSColor(srgbRed: 0.93, green: 0.72, blue: 0.27, alpha: 1).setFill()
-        eye.fill()
-        black.setFill()
-        oval(x, 492, 12, 58).fill()
+    white.setStroke()
+    NSBezierPath(rect: NSRect(x: 500 * s, y: 300 * s, width: 24 * s, height: 390 * s)).fill()
+    NSBezierPath(roundedRect: NSRect(x: 410 * s, y: 280 * s, width: 204 * s, height: 30 * s), xRadius: 10 * s,
+                 yRadius: 10 * s).fill()
+    oval(512, 702, 44, 44).fill()
+    let beam = NSBezierPath()
+    beam.move(to: p(330, 650))
+    beam.line(to: p(694, 650))
+    beam.lineWidth = 20 * s
+    beam.lineCapStyle = .round
+    beam.stroke()
+    for x in [345, 679] as [CGFloat] {
+        let cords = NSBezierPath()
+        cords.move(to: p(x, 650))
+        cords.line(to: p(x - 75, 470))
+        cords.move(to: p(x, 650))
+        cords.line(to: p(x + 75, 470))
+        cords.lineWidth = 6 * s
+        cords.stroke()
+        let pan = NSBezierPath()
+        pan.move(to: p(x - 95, 470))
+        pan.curve(to: p(x + 95, 470), controlPoint1: p(x - 80, 400), controlPoint2: p(x + 80, 400))
+        pan.close()
+        gold.setFill()
+        pan.fill()
     }
     NSGraphicsContext.restoreGraphicsState()
     NSGraphicsContext.restoreGraphicsState()
