@@ -135,6 +135,27 @@ import Testing
         #expect(numbers == Array(1...(numbers.last ?? 0)))
     }
 
+    @Test func paragraphsInsideAndOutsideHeadingsAreAllRead() throws {
+        // Sealion: paragraphs 1-93 sit inside headings' levels and 94-143 after them, at another depth.
+        let sealion = try JudgmentXML.parse(Self.fixture("ewhc_comm_2012_50"), slug: "ewhc/comm/2012/50")
+        #expect(sealion.lastNumber == 143)
+        #expect(sealion.paragraphs(numbered: 141).first?.text.contains("Ferdinand Retzlaff") == true)
+        let jerram = try JudgmentXML.parse(Self.fixture("ewhc_tcc_2011_1935"), slug: "ewhc/tcc/2011/1935")
+        #expect(jerram.lastNumber == 91)
+        #expect(!jerram.restarts)
+    }
+
+    @Test func numbersWrittenInTheTextAreRead() throws {
+        // Try v Eton: most numbers marked up as "53)", some only in the text.
+        let j = try JudgmentXML.parse(Self.fixture("ewhc_tcc_2003_60"), slug: "ewhc/tcc/2003/60")
+        #expect(j.paragraphs(numbered: 53).first?.text.hasPrefix("Balfour Beatty considered") == true)
+        // Paragraphs Find Case Law left inside the one before, numbered only in the text ("65)These are …").
+        #expect(j.paragraphs(numbered: 65).first?.text.hasPrefix("These are clear instances") == true)
+        let numbers = j.paragraphs.map(\.number)
+        for n in [4, 5, 6, 7, 8, 9, 65, 66] { #expect(numbers.contains(n)) }
+        #expect(numbers.filter { $0 > 6 } == Array(7...67))
+    }
+
     @Test func atomIdentifiers() throws {
         let ids = AtomFeed.identifiers(try Self.fixture("atom_ewca_civ_2026_1375"))
         #expect(ids.contains { $0.citation == "[2026] EWCA Civ 1375" && $0.slug == "ewca/civ/2026/1375" })

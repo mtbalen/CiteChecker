@@ -43,8 +43,11 @@ public struct Judgment: Sendable, Equatable {
 /// Reads Find Case Law's XML (LegalDocML): `FRBRname` and `uk:cite` for the name and citation, and each `paragraph`
 /// whose `num` is a whole number for the numbered paragraphs, as legalfrog's parser does. The sub-paragraphs ("(a)")
 /// and quotations after a numbered paragraph are its siblings in the XML, not its children, so the text is read as
-/// one stream and cut where each number is. Numbers in a quoted contract or statute inside the judgment are at
-/// another depth: only the depth with most numbers counts.
+/// one stream and cut where each number is. Numbers in a quoted contract, statute or judgment sit inside one of the
+/// judgment's own paragraphs, at another depth: the depth with most numbers is the judgment's own. But its paragraphs
+/// can be at two depths (some inside a heading's `level`, some after it), and some older judgments leave paragraphs
+/// inside the one before with the number in the text ("65)These are …"): numbers from either that fill a gap in the
+/// judgment's own, in order, are added.
 public enum JudgmentXML {
     public enum Failure: Error, Equatable { case notXML }
 
@@ -57,10 +60,11 @@ public enum JudgmentXML {
         return reader.judgment(slug: slug)
     }
 
-    /// The number a `num` gives a paragraph: "12.", "12", "[12]"; nil for "(a)", "4.1" and the like.
+    /// The number a `num` gives a paragraph: "12.", "12", "[12]", "12)"; nil for "(a)", "4.1" and the like.
     static func number(_ text: String) -> Int? {
-        let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
-            .trimmingCharacters(in: CharacterSet(charactersIn: "[]."))
+        var trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        if trimmed.hasSuffix(")"), !trimmed.hasPrefix("(") { trimmed.removeLast() }
+        trimmed = trimmed.trimmingCharacters(in: CharacterSet(charactersIn: "[]."))
         guard !trimmed.isEmpty, trimmed.count <= 4, trimmed.allSatisfy(\.isNumber) else { return nil }
         return Int(trimmed)
     }
@@ -72,7 +76,7 @@ public enum JudgmentXML {
         var date = ""
         /// The body's text as one stream, and where each numbered paragraph starts in it, at what depth.
         var stream = ""
-        var marks: [(number: Int, depth: Int, at: String.Index, bracketed: Bool)] = []
+        var marks: [(number: Int, depth: Int, at: String.Index, bracketed: Bool, nested: Bool)] = []
 
         private var stack: [String] = []
         /// How many `header` and `judgmentBody` elements it's in: the text read is theirs only, not the metadata's.
@@ -122,7 +126,7 @@ public enum JudgmentXML {
                 reading = nil
                 if let number = JudgmentXML.number(collected), let depth = paragraphDepths.last {
                     if !stream.hasSuffix("\n") { stream += "\n" }
-                    marks.append((number, depth, stream.endIndex, collected.contains("[")))
+                    marks.append((number, depth, stream.endIndex, collected.contains("["), paragraphDepths.count > 1))
                 } else {
                     stream += collected + " "
                 }
@@ -148,11 +152,16 @@ public enum JudgmentXML {
             // another judgment's paragraphs ("[23]" in a judgment numbered "23.").
             let atDepth = marks.filter { $0.depth == depth }
             let bracketed = atDepth.filter(\.bracketed).count * 2 > atDepth.count
-            let own = atDepth.filter { $0.bracketed == bracketed }
+            let own = atDepth.filter { $0.bracketed == bracketed }.map { (number: $0.number, at: $0.at) }
+            // Then the numbers that fill its gaps in order: paragraphs at another depth (after a heading's `level`)
+            // that aren't inside another paragraph, and numbers written at the start of a line.
+            let others = marks.filter { $0.depth != depth && !$0.nested && $0.bracketed == bracketed }
+                .map { (number: $0.number, at: $0.at) }
+            let all = Self.fillGaps(own, with: others + writtenNumbers())
             var paragraphs: [Judgment.Paragraph] = []
             var seen = Set<String>()
-            for (index, mark) in own.enumerated() {
-                let end = index + 1 < own.count ? own[index + 1].at : stream.endIndex
+            for (index, mark) in all.enumerated() {
+                let end = index + 1 < all.count ? all[index + 1].at : stream.endIndex
                 let text = Self.tidy(String(stream[mark.at..<end]))
                 // Some of Find Case Law's XML holds the judgment twice over: the second copy's paragraphs go.
                 guard seen.insert("\(mark.number)|\(text)").inserted else { continue }
@@ -165,13 +174,43 @@ public enum JudgmentXML {
                 given[paragraph.number, default: 0] > 1
                     && paragraph.text.split(whereSeparator: \.isWhitespace).count <= 8 && !paragraph.text.contains(".")
             }
-            let preamble = Self.tidy(String(stream[..<(own.first?.at ?? stream.endIndex)]))
+            let preamble = Self.tidy(String(stream[..<(all.first?.at ?? stream.endIndex)]))
             var restarts = false
             for index in paragraphs.indices.dropFirst() where paragraphs[index].number <= paragraphs[index - 1].number {
                 restarts = true
             }
             return Judgment(name: name, citation: cite, date: date, slug: slug, paragraphs: paragraphs,
                             preamble: preamble, restarts: restarts)
+        }
+
+        /// Numbers at the start of a line ("65)These are …", "4. The …"), where they are: for judgments whose XML
+        /// leaves some paragraphs inside the one before, with the number in the text.
+        func writtenNumbers() -> [(number: Int, at: String.Index)] {
+            guard let pattern = try? NSRegularExpression(pattern: #"^[ \t]*(\d{1,4})[.)][ \t]*(?=\S)"#,
+                                                         options: .anchorsMatchLines) else { return [] }
+            let whole = NSRange(stream.startIndex..., in: stream)
+            return pattern.matches(in: stream, range: whole).compactMap { match in
+                guard let digits = Range(match.range(at: 1), in: stream), let number = Int(stream[digits]),
+                      let end = Range(match.range, in: stream)?.upperBound else { return nil }
+                return (number, end)
+            }
+        }
+
+        /// The judgment's numbers with others added where they fill a gap, in the text and in the count: after [64]
+        /// and before [67], a 65 and then a 66 are taken. A list quoted or set out in the judgment ("1) … 6)" after
+        /// [18]) doesn't fit a gap, so it's passed over.
+        static func fillGaps(_ own: [(number: Int, at: String.Index)],
+                             with candidates: [(number: Int, at: String.Index)]) -> [(number: Int, at: String.Index)] {
+            guard !own.isEmpty else { return own }
+            var result = own
+            for candidate in candidates.sorted(by: { $0.at < $1.at }) {
+                let before = result.last { $0.at < candidate.at }?.number ?? 0
+                let after = result.first { $0.at > candidate.at }?.number ?? Int.max
+                guard candidate.number == before + 1, candidate.number < after else { continue }
+                result.append(candidate)
+                result.sort { $0.at < $1.at }
+            }
+            return result
         }
 
         /// Lines kept, the spaces in each made one.

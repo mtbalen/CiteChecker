@@ -1,0 +1,1521 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:uk="https://caselaw.nationalarchives.gov.uk/akn">
+  <judgment name="judgment">
+    <meta>
+      <identification source="#tna">
+	<FRBRWork>
+	  <FRBRthis value="https://caselaw.nationalarchives.gov.uk/id/ewhc/comm/2012/50"/>
+	  <FRBRuri value="https://caselaw.nationalarchives.gov.uk/id/ewhc/comm/2012/50"/>
+	  <FRBRdate date="2012-01-20" name="judgment"/>
+	  <FRBRauthor href="#ewhc-qbd-commercial"/>
+	  <FRBRcountry value="GB-UKM"/>
+	  <FRBRnumber value="50"/>
+	  <FRBRname value="Sealion Shipping Ltd &amp; Anor v Valiant Insurance Company"/>
+	</FRBRWork>
+	<FRBRExpression>
+	  <FRBRthis value="https://caselaw.nationalarchives.gov.uk/ewhc/comm/2012/50"/>
+	  <FRBRuri value="https://caselaw.nationalarchives.gov.uk/ewhc/comm/2012/50"/>
+	  <FRBRdate date="2012-01-20" name="judgment"/>
+	  <FRBRauthor href="#ewhc-qbd-commercial"/>
+	  <FRBRlanguage language="eng"/>
+	</FRBRExpression>
+	<FRBRManifestation>
+	  <FRBRthis value="https://caselaw.nationalarchives.gov.uk/ewhc/comm/2012/50/data.xml"/>
+	  <FRBRuri value="https://caselaw.nationalarchives.gov.uk/ewhc/comm/2012/50/data.xml"/>
+	  <FRBRdate date="2024-09-19T02:31:09" name="transform"/>
+	  <FRBRdate date="2024-12-01T05:45:14" name="tna-enriched"/>
+	  <FRBRauthor href="#tna"/>
+	  <FRBRformat value="application/xml"/>
+	</FRBRManifestation>
+      </identification>
+      <lifecycle source="#">
+	<eventRef date="2012-01-20" refersTo="#judgment" source="#"/>
+      </lifecycle>
+      <references source="#tna">
+	<TLCOrganization eId="ewhc-qbd-commercial" href="https://www.gov.uk/courts-tribunals/commercial-court" shortForm="The Commercial Court" showAs="The Business and Property Courts (Commercial Court)"/>
+	<TLCOrganization eId="tna" href="https://www.nationalarchives.gov.uk/" showAs="The National Archives"/>
+	<TLCEvent eId="judgment" href="#" showAs="judgment"/>
+	<TLCPerson eId="sealion-shipping-limited" href="" showAs="SEALION SHIPPING LIMITED"/>
+	<TLCPerson eId="toisa-horizon-inc" href="" showAs="TOISA HORIZON INC."/>
+	<TLCPerson eId="valiant-insurance-company" href="" showAs="VALIANT INSURANCE COMPANY"/>
+	<TLCRole eId="claimant" href="" showAs="Claimant"/>
+	<TLCRole eId="defendant" href="" showAs="Defendant"/>
+	<TLCPerson eId="judge-mr-justice-blair" href="/judge-mr-justice-blair" showAs="MR JUSTICE BLAIR"/>
+      </references>
+      <proprietary source="#">
+	<uk:court>EWHC-QBD-Commercial</uk:court>
+	<uk:year>2012</uk:year>
+	<uk:number>50</uk:number>
+	<uk:cite>[2012] EWHC 50 (Comm)</uk:cite>
+	<uk:parser>0.26.2</uk:parser>
+	<uk:hash>1481433d78fe93695fe8bca89a3c6967c2bf82fc58bc3991bbed86dd16ef4b35</uk:hash>
+	<uk:tna-enrichment-engine>6.0.2</uk:tna-enrichment-engine>
+      </proprietary>
+      <presentation source="#">
+	<html:style>
+#judgment { font-family: 'Times New Roman'; font-size: 12pt; }
+#judgment .Normal { font-size: 12pt; }
+#judgment .Heading1 { font-weight: bold; font-family: Arial; font-size: 16pt; }
+#judgment .Heading3 { font-weight: bold; font-family: Arial; font-size: 13pt; }
+#judgment .BalloonText { font-family: Tahoma; font-size: 8pt; }
+#judgment .CoverDesc { text-align: center; font-weight: bold; font-size: 18pt; }
+#judgment .CoverMain { font-weight: bold; text-decoration-line: underline; text-decoration-style: solid; font-size: 12pt; }
+#judgment .CoverText { text-align: right; text-decoration-line: underline; text-decoration-style: solid; font-size: 12pt; }
+#judgment .ParaHeading { font-size: 12pt; }
+#judgment .ParaLevel1 { text-align: justify; margin-left: 0.5in; font-size: 12pt; }
+#judgment .ParaLevel2 { text-align: justify; margin-left: 0.98in; font-size: 12pt; }
+#judgment .ParaLevel3 { text-align: justify; margin-left: 1.48in; font-size: 12pt; }
+#judgment .ParaLevel4 { text-align: justify; margin-left: 1.97in; font-size: 12pt; }
+#judgment .ParaLevel5 { text-align: justify; margin-left: 2.46in; font-size: 12pt; }
+#judgment .ParaLevel6 { text-align: justify; margin-left: 2.95in; font-size: 12pt; }
+#judgment .ParaLevel7 { text-align: justify; margin-left: 3.45in; font-size: 12pt; }
+#judgment .ParaLevel8 { text-align: justify; margin-left: 3.94in; font-size: 12pt; }
+#judgment .ParaLevel9 { text-align: justify; margin-left: 4.43in; font-size: 12pt; }
+#judgment .ParaNoNumber { text-align: justify; font-size: 12pt; }
+#judgment .Quote { text-align: justify; margin-left: 1in; margin-right: 1in; font-size: 12pt; }
+#judgment .Header { font-family: Univers; font-size: 12pt; }
+#judgment .Footer { font-family: Univers; font-size: 12pt; }
+#judgment .Heading { font-size: 12pt; }
+#judgment .Title { text-align: center; font-weight: bold; font-size: 10pt; }
+#judgment .ListParagraph { margin-left: 0.5in; font-family: 'Calibri, sans-serif'; font-size: 11pt; }
+#judgment .eMailBlock { text-align: center; font-weight: bold; font-size: 13pt; }
+#judgment .FootnoteText { font-family: 'Calibri, sans-serif'; font-size: 10pt; }
+#judgment .BodyNCP { text-align: justify; margin-left: 0.5in; font-family: Arial; font-size: 11pt; }
+#judgment .Heading2NCP { text-align: justify; margin-left: 0.5in; font-weight: bold; font-family: Arial; font-size: 10.5pt; }
+#judgment .Heading3NCP { text-align: justify; margin-left: 0.5in; text-decoration-line: underline; text-decoration-style: solid; font-family: Arial; font-size: 10.5pt; }
+#judgment .Heading4NCP { text-align: justify; margin-left: 0.5in; font-style: italic; font-family: Arial; font-size: 10.5pt; }
+#judgment .Heading1NCP { text-align: justify; margin-left: 0.5in; font-weight: bold; font-variant: small-caps; font-family: Arial; font-size: 11pt; }
+#judgment .TranscriptNCP { margin-left: 1in; font-family: 'Courier New'; font-size: 10pt; }
+#judgment .Heading1Char { font-weight: bold; font-size: 16pt; }
+#judgment .Heading3Char { font-weight: bold; font-size: 13pt; }
+#judgment .BalloonTextChar { font-family: 'Segoe UI'; font-size: 9pt; }
+#judgment .QuoteChar { font-style: italic; font-size: 12pt; color: #404040; }
+#judgment .HeaderChar { font-size: 12pt; }
+#judgment .FooterChar { font-size: 12pt; }
+#judgment .TitleChar { font-weight: bold; font-size: 16pt; }
+#judgment .FootnoteTextChar1 { font-family: 'Calibri, sans-serif'; }
+#judgment .BodyNCPChar { font-family: Arial; font-size: 11pt; }
+#judgment .FootnoteTextChar { font-family: Arial; font-size: 12pt; }
+</html:style>
+      </presentation>
+    </meta>
+    <header>
+      <p class="CoverText">Case No: <docketNumber>2010 FOLIO 818</docketNumber></p>
+      <p class="CoverText" style="text-align:left">Neutral Citation Number: <neutralCitation>[2012] EWHC 50 (Comm)</neutralCitation></p>
+      <p class="CoverMain"><courtType refersTo="#ewhc-qbd-commercial">IN THE HIGH COURT OF JUSTICE</courtType></p>
+      <p><courtType refersTo="#ewhc-qbd-commercial" style="font-weight:bold;text-decoration-line:underline;text-decoration-style:solid">QUEEN'S BENCH DIVISION</courtType></p>
+      <p><courtType refersTo="#ewhc-qbd-commercial" style="font-weight:bold;text-decoration-line:underline;text-decoration-style:solid">COMMERCIAL COURT</courtType></p>
+      <p class="CoverText">Royal Courts of Justice</p>
+      <p class="CoverText">Strand, London, WC2A 2LL</p>
+      <p class="CoverText">Date: <docDate date="2012-01-20" refersTo="#judgment">20/01/2012</docDate></p>
+      <p style="text-align:center"><span style="font-weight:bold">Before</span> :</p>
+      <p class="CoverMain" style="text-align:center"><judge refersTo="#judge-mr-justice-blair">MR JUSTICE BLAIR</judge></p>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p style="text-align:center"><span style="font-weight:bold">Between :</span></p>
+      <table uk:widths="1.23in 3.87in 1.24in">
+	<tr>
+	  <td>
+	    <p/>
+	  </td>
+	  <td>
+	    <p style="text-align:center"><party as="#claimant" refersTo="#sealion-shipping-limited" style="font-weight:bold">(1) SEALION SHIPPING LIMITED                               </party><party as="#claimant" refersTo="#toisa-horizon-inc" style="font-weight:bold">(2) TOISA HORIZON INC.</party></p>
+	  </td>
+	  <td>
+	    <p class="CoverMain" style="text-align:right"><role refersTo="#claimant">Claimants</role></p>
+	  </td>
+	</tr>
+	<tr>
+	  <td>
+	    <p/>
+	  </td>
+	  <td>
+	    <p style="text-align:center"><span style="font-weight:bold">- and -</span></p>
+	  </td>
+	  <td>
+	    <p class="CoverMain" style="text-align:right"/>
+	  </td>
+	</tr>
+	<tr>
+	  <td>
+	    <p/>
+	  </td>
+	  <td>
+	    <p style="text-align:center"><party as="#defendant" refersTo="#valiant-insurance-company" style="font-weight:bold">VALIANT INSURANCE COMPANY</party></p>
+	  </td>
+	  <td>
+	    <p class="CoverMain" style="text-align:right"><role refersTo="#defendant">Defendant</role></p>
+	  </td>
+	</tr>
+      </table>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p style="text-align:center"><span style="font-weight:bold">Mr Steven Berry QC and Mr Nathan Pillow </span>(instructed by<span style="font-weight:bold"> Lax &amp; Co LLP</span>) for the <span style="font-weight:bold">Claimants</span></p>
+      <p style="text-align:center"><span style="font-weight:bold">Mr Robert Bright QC and Mr Richard Sarll</span> (instructed by <span style="font-weight:bold">Swinnerton Moore LLP</span>) for the <span style="font-weight:bold">Defendant</span></p>
+      <p style="text-align:center">Hearing dates: 28, 29 and 30 November, 1, 2 and 6 December 2011</p>
+      <p style="text-align:center">- - - - - - - - - - - - - - - - - - - - -</p>
+      <p style="text-align:center">Judgment</p>
+    </header>
+    <judgmentBody>
+      <decision>
+	<level class="author">
+	  <content>
+	    <p><span style="font-weight:bold">Mr Justice Blair:</span></p>
+	  </content>
+	</level>
+	<level eId="lvl_1">
+	  <paragraph eId="para_1">
+	    <num>1.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">This is the trial of a claim for an indemnity under a policy of marine insurance which gave Loss of Hire cover in respect of m.v. &#8220;TOISA PISCES&#8221; for the year commencing 20 May 2008. The policy was issued by the defendant, Valiant Insurance Company, which is an insurance company operating so far as relevant from New York.  The claim is brought by Sealion Shipping Ltd, the vessel&#8217;s operator and manager, and by Toisa Horizon Inc. the vessel&#8217;s registered owner (nothing turns on the distinction between the two claimants).  The claim arises from a propulsion motor breakdown which happened on 25 February 2009, after which the vessel was placed offhire by her charterers, the Mexican oil company, Pemex.  The claim is for US$ 2,100,000, the equivalent of 30 days&#8217; offhire at US$ 70,000 per day (30 days being the limit under the policy).  In summary, the defendant contends that it is entitled to avoid the policy for material non-disclosure and/or misrepresentation, or alternatively to rely upon a number of policy defences, including what it says was a failure on the claimant&#8217;s part to exercise due diligence.  If liable, it maintains an alternative defence to the effect that the full period of 30 days is not payable because there was not just one breakdown, but three breakdowns, and the agreed excess period of 21 days under the policy applies to each.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_2">
+	  <heading class="ParaLevel1"><span style="text-decoration-line:underline;text-decoration-style:solid">The trial</span></heading>
+	  <paragraph eId="para_2">
+	    <num>2.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The issues can broadly be split into insurance issues (misrepresentation and non-disclosure) and engineering issues concerning the vessel&#8217;s motors (e.g. the cause of the breakdown).  Both parties called factual and expert evidence.  As factual witnesses, the claimants called Mr Ged Murray, presently its Senior Superintendent Engineer, Mr Robin Lanigan, presently its Technical Manager together with Mr Graham Findlay, its broker at Price Forbes &amp; Partners Ltd, which was involved in placing the policy.  The defendant called Mr John Moy, a colleague of the underwriter who wrote the policy (and who has since left the defendant&#8217;s employment). Each of these was a good witness, though each was at some distance removed from the events at issue, and their evidence has to be considered in this light.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_3">
+	    <num>3.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">In terms of engineering evidence, the claimants relied upon the evidence of Mr Alex Sinclair.  The defendant relied upon the evidence of two experts, Mr Raymond Luukas, on general engineering issues, and Mr Howard Harper, on vibrations.  Each was helpful, though none had actually inspected the motors or any of their parts, so was dependent on conclusions drawn from the available contemporaneous materials.  I shall say more about the limitations of their evidence later.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_4">
+	    <num>4.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">In terms of underwriting evidence, the claimants relied upon the evidence of Mr Nigel Russell, a broker, and the defendant relied upon the evidence of Mr Bernard Devereese, an underwriter.  Again, each is very experienced in his respective field, and their evidence was of assistance, though as I shall explain, the parties have acknowledged that some issues arise as to the approach that they adopted to the questions on which they were expressing their opinions.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_3">
+	  <heading class="ParaLevel1"><span style="text-decoration-line:underline;text-decoration-style:solid">The facts</span></heading>
+	  <paragraph eId="para_5">
+	    <num>5.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The facts as I find them are as follows.  M.v. &#8220;TOISA PISCES&#8221; was built in 1997, and prior to acquisition by the claimants was owned by France Telecom, which used her in cable laying.  At all material times, she was classed by Det Norske Veritas (&#8220;DNV&#8221;, or &#8220;Class&#8221;) and flew the Liberian flag.  There has been some dispute as to the history of the vessel during her France Telecom period.  It is common ground that she would have endured high loads whilst pulling a cable-laying plough at least in the early years of service with France Telecom.  A pre-acquisition report dated 15 November 2002 by Mr Robin Lanigan (the first claimant&#8217;s technical manager) based on the classification records, describes various mechanical failures of the propulsion units.  The problems related particularly to the gearing systems.  This was raised in the defendant&#8217;s expert underwriting evidence in connection with the claimants&#8217; disclosure duties in 2008 when the policy incepted, but has not been pursued as a separate issue.  In any case, I accept Mr Lanigan&#8217;s evidence to the effect that the claimants believed that the problems had been resolved prior to their acquisition of the vessel in 2003.   </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_6">
+	    <num>6.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">After acquisition by the claimants, the vessel was used for support activities in connection with oil drilling in the Gulf of Mexico under long term charter to Pemex.  She is capable of what is called &#8220;dynamic positioning&#8221; (DP), which allows her automatically to maintain her position above a wellhead.  This is done through the computer-controlled use of bow and stern thrusters.  At stern, there are two main propulsion thrusters at starboard and port, known as Azimuth thrusters or Azimuth pods.  Azimuth thrusters are steerable propellers capable of 360&#176; rotation, making the conventional propeller/rudder configuration unnecessary.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_7">
+	    <num>7.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The port and starboard Azimuth thrusters were driven by large electric motors manufactured by the French company, ABB Industrie (&#8220;ABB&#8221;).  The key components of the motors for the purposes of understanding the issues in this action are as follows.  Each motor is bolted to the floor of the vessel&#8217;s engine room.  A cylindrical stator core (which I shall refer to as the stator) is fixed within a stator housing (variously called housing, frame, casing or tube) which forms part of the motor frame. The stator accommodates insulated coils containing copper wires (themselves insulated) which sit in slots in the stator core.  These slots are capped with strips of insulation called top-sticks.  It was a short circuit within one of these coils that gave rise to the February 2009 breakdown.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_8">
+	    <num>8.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">A cylindrical rotor mounted on a solid shaft fits closely inside the stator, separated from it by a narrow air gap of about 2.5 mm.  The rotor turns at speed within the stator.  The surface of the rotor is interspersed with copper rotor bars.  At each end of the rotor, the bars are connected to a ring, involving brazing, which is a type of welding.  It is the interaction between the induced magnetism of the rotor and the circulating magnetic field produced by the stator that causes the rotor to turn.  This drives the gearbox input shaft, and the gearbox output shaft in turn drives the propeller.  The connection of the rotor bars to the ring (and the adequacy of the connection) has been one of the factual issues in the case.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_9">
+	    <num>9.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Another factual issue concerns the security of the stator within the frame.  It should not of course move at all.  There has been debate between the experts about how the stator&#8212;which has seven short feet&#8212;was or, according to its original design,  should have been secured.  The candidates are one or more of the following, namely by way of an &#8220;interference fit&#8221; which is a very tight fit with the frame, the bolting of the foot (or at least some of the feet) to the frame by way of dowel pins, and/or the welding of the foot (or at least some of the feet) to the frame.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_10">
+	    <num style="font-size:11.5pt">10.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The defendant put in late evidence in this regard by way of a letter to the defendant&#8217;s solicitors dated 22 November 2011 from Preel Hecquet Payet-Godel, which is a firm of French lawyers representing the manufacturers ABB Industrie.  It was adduced under the Civil Evidence Act.  According to the letter, the lawyers have been informed by ABB that dowel pins rather than welding was used by ABB for this purpose. The defendant says that this material shows that the security of the stator relied upon interference fits<span style="font-weight:bold">.</span>  In addition, it says, dowel pins were used, but only to keep the stator feet in place.  This founds an argument that the welding of the feet, or some of them, something which is apparent in the available photographs, was not part of the original design.  So, the defendant contends as part of its case at trial, modifications to the feet of one the motors should have entailed a similar modification of the other.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_11">
+	    <num>11.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">It is common ground between the experts based on photographs and reports from 2004 onwards that at least some of the feet were welded at that point, though the precise number is not agreed.  Based on the letter dated 22 November 2011 from Preel Hecquet Payet-Godel, the defendant maintained in its opening that they were not welded by ABB upon manufacture, and it is unknown who welded them, when, and why.  It would appear, the defendant contended, that there was a problem with the security of the stator prior to the first incident in evidence in these proceedings (which happened in August 2004 and which I describe below).  This, the defendant said, would explain why welding was applied.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_12">
+	    <num>12.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">However as he put it in closing, Mr Robert Bright QC, counsel for the defendant, accepted that he could not press the court too far on this point.  The defendant has not contended that the available material justifies a finding that France Telecom (or indeed the claimants) made some repairs unauthorised by ABB which they never reported to Class.  The defendant relied on it mainly in support of the argument that at least a proper enquiry was called for, but not made.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_13">
+	    <num>13.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Their lawyers&#8217; letter also states that ABB is not aware of any similar case (in other words similar to the breakdowns that occurred on the &#8220;TOISA PISCES&#8221;) involving engines using the same technology.  However I think that the defendant accepted that no substantive argument could be based on such assertion (e.g. that the breakdowns must have been the fault of the claimants or their repairers).  I set it out so as to fairly represent the material before the court. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_14">
+	    <num>14.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The letter came just before trial.  As the claimants say, no documents showing the communication of this information by ABB to its French lawyers have been disclosed, nor the identity of the ABB representative passing it on.  The letter says that the manufacturing documents for the motors have not been found, though ABB still had machine trial reports (which were attached).  The design (the claimants also say) is in any case different from that of the motors on the &#8220;TOISA PISCES&#8221;: reliance is placed on the fact that the holes for the dowel pins appear to be in different positions.  Although the letter says that only dowel pins were used, it seems to acknowledge the possibility that the stators could be secured by welding.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_15">
+	    <num>15.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">I should make it clear that I make no criticism whatever of the letter.  It was provided after it was suggested on behalf of the defendant that the trial might give rise to possible &#8220;damaging criticism of [ABB&#8217;s] product&#8221;.  (In fact, it has not.) The only question I have to decide is what evidential weight I should give to it in the context of the issues which I have to resolve in this trial.  Applying the criteria in <ref href="http://www.legislation.gov.uk/id/ukpga/1995/38/section/4" uk:canonical="" uk:origin="TNA" uk:type="legislation">s. 4</ref> <ref href="http://www.legislation.gov.uk/id/ukpga/1995/38" uk:canonical="1995 c. 38" uk:origin="TNA" uk:type="legislation">Civil Evidence Act 1995</ref>, I consider that I can give it little weight.  So far as the security of the stator was concerned, the important thing was that it remained firmly in place despite the various stresses that would inevitably be experienced during operation. Even if it is the case that welding to the stator feet was added at an unknown time after manufacture, it does not follow that the claimants were at fault in failing to realise this, or failing to deduce that there had been some prior problem, or that the motors had been modified in consequence.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_4">
+	  <heading class="ParaLevel1"><span style="font-style:italic;font-weight:bold">Events of 2004-2005</span></heading>
+	  <paragraph eId="para_16">
+	    <num>16.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The focus of the case has been on a number of incidents involving the motors, the first of which was as follows.  On 13 August 2004 while the vessel was at sea, the starboard motor failed when two fuses blew (and blew again upon replacement and an attempt to re-start).  The motor was thereafter run at low speed, pending further investigations, for which purpose a specialist electric motor contractor from the UK called Electrical Power Engineering Ltd was brought in.  The vessel was off hire for around 5 hours.  The starboard motor ran satisfactorily thereafter at low speed, but high temperatures were noted on 21 September 2004.  On 23 September 2004, the motor was stopped for further investigations, and failed to re-start.  Specialists were again brought on-board, someone from Electrical Power Engineering Ltd, and ABB representatives from the US and an ABB representative from France.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_17">
+	    <num>17.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The motor had to be opened up for this purpose.  It was found that the stator had broken loose from the frame, and twisted some three inches within the housing.  It had come into contact with the rotor, with damage to both.  It is plain that this was a major incident. The representative of ABB France said that the motor would have to be removed and sent to an electrical workshop for repairs in accordance with the original design and specification.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_18">
+	    <num>18.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">He did not however express an opinion as to the cause of the breakdown, saying only in his report of 2 October 2004 that, &#8220;The magnetic circuit stator has rotated inside the main stator (possible twisted) this is the reason why we have so much damage to the motor.  Why?  I have no real answer, probably the vibration (regarding the local report) level to high (unbalancing shaft line) and the magnetic stator fixation not to strong&#8230; as the photos (welding&#8230;)&#8221;.  (I have set this passage out it appears in the report.)  Other contemporary documents including emails of Mr Richard Jones (the first claimant&#8217;s offshore representative) who was on board the vessel at the time, as confirmed by Mr Murray (the first claimants&#8217; Senior Superintendent Engineer) in his oral evidence, show that the security of the stator was regarded as the problem. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_19">
+	    <num>19.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Following a survey on 22 October 2004, a Condition of Class was imposed by DNV as to repair or replacement to DNV&#8217;s satisfaction.  The evidence is that during the time the motor was being investigated, a tug was brought in to assist the vessel to maintain her position (presumably next to an oil rig). That meant that although she was off-hire for some 51 hours between 23 and 25 September 2004, the vessel was thereafter able to operate on-hire with the tug&#8217;s assistance.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_20">
+	    <num>20.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The vessel put into Coatzacoalcos, Mexico, for repairs in November 2004.  Faced with a possibly lengthy repair, the claimants opted to replace the ABB starboard motor with a new motor of a different type manufactured by Louis Allis.  This is an American company based in Alabama and is a division of Alliance Speciality Motors.  The evidence of Mr Luukas for the defendant was to the effect that the claimants should have investigated the root cause of the problem in consultation with ABB and Class.  The evidence of Mr Sinclair for the claimants makes the point that ABB did in fact attend on board to investigate the starboard motor, which was removed and rebuilt in due course, as witnessed by Class, so that both were involved to that extent.  On the totality of the evidence, I prefer his opinion and the claimants&#8217; case on this issue.  Further, I am satisfied that no question arose at the material time as to the competence of Louis Allis.  After the acquisition of the vessel by the claimants and its deployment in the Gulf of Mexico, the problems experienced with the ABB motors were all dealt with by Louis Allis.  It is not in dispute that the company is a specialist in the field of such motors.  I am satisfied that the claimants were entitled to accept the view of those on the spot that Louis Allis was fully competent to investigate the problems and to deal with repairs, and that no further investigation was required.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_21">
+	    <num>21.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">During the time when the new Louis Allis motor was being installed, the vessel was off-hire for 7 days, 13 hours and 8 minutes before resuming service.  It may be noted that because of the position of the cooling system, the ABB motors could be installed either on port or on starboard, but were not interchangeable.  The Louis Allis motor was a simpler design, and could be installed in either location.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_22">
+	    <num>22.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">By 27 November 2004, DNV had completed an onboard survey and deleted the previous Condition of Class.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_23">
+	    <num>23.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The ABB starboard motor, meanwhile, was sent to the Louis Allis workshop in Alabama for dismantling and repairs.  These repairs were undertaken in or about February 2005.  There is not a formal report from Louis Allis stating its view as to the cause of the problem, but there is an email to Mr Murray of the claimants of 22 February 2005 in which the company sets out the repair work that will be required.  As regards the stator, this includes, &#8220;Weld clamp bars and machine to fit the housing&#8221;.  The claimants maintained that this was a reference to the longitudinal bar that held the laminations in place to form the stator core.  However when taken with the report of BMT Salvage Ltd for the Hull &amp; Machinery underwriters dated 10 May 2005, I agree with the defendant that it is likely to be a reference to the stator feet.  The evidence shows that the work done by Louis Allis involved (at least) building up by welding of the stator feet to an interference fit with the frame, and (perhaps) additional welding by way of securing the feet to the frame.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_24">
+	    <num>24.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">It is correct to add, as the claimants emphasise, that the connections between the rotor bars and the rotor end ring were found to be broken, and the work done included doubling the amount of brazing that held them in place.  The claimants contend that the root cause of the 2004 breakdown of the starboard motor was <span style="font-family:Arial">that these connections had fractured during operation due to thermal fatigue, causing the loss of electrical conductivity in those bars and increasing the current flow through others, resulting in vibrations, which eventually caused the failure of the welds holding some of the stator feet in place.  (The word &#8220;some&#8221; reflects the claimants&#8217; contention that the stators in the ABB motors, as designed and built, were secured by a mixture of a tight fit, locating dowels and welds to some but not all of the feet.)  The defendants say that the cause was persistent external vibration resulting in &#8220;fretting&#8221;, that is, the erosion of the bottom stator feet over time,</span><span/><span style="font-family:Arial">after which the welds in way of the connections at the upper stator feet suddenly gave way.  In my view, either of these theories is a possible explanation, though I also consider that on the available material, and at this distance in time, it is difficult to reach a conclusion about what caused the 2004 breakdown.  What is certain is that the stator moved some three inches within the frame, with serious results.</span></p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_25">
+	    <num>25.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">It appears that Class attended at the repairs. Once repaired, the motor was tested by Louis Allis in August 2005.  A Class Certificate dated 9 August 2005 was issued showing that the motor had been repaired to DNV&#8217;s specifications and requirements.  It was further tested with satisfactory results by Siemens in Cincinnati, Ohio, in December 2005.  By early 2006, the repairs were complete, and according to an email from Mr Jones of 27 January 2006, DNV was satisfied with the results.  Thereafter, the motor was held in storage by Louis Allis.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_26">
+	    <num>26.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">I am satisfied that there was no cause for any further investigation.  Nor do I accept the defendant&#8217;s contention that any additional welding of feet performed on the ABB starboard motor should also have been performed on the ABB Port Motor.  On these points I prefer the evidence of Mr Sinclair for the claimants to that of Mr Luukas.  The opinion of Mr Sinclair is to the effect that such work should have been considered, but that a decision &#8220;would depend on the people on the spot&#8221;, which appears to me to be a reasonable conclusion.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_27">
+	    <num>27.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">It is not in dispute that a claim was made by the claimants under the H&amp;M (Hull and Machinery) policy in the amount of US$ 556,381.47. </p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_5">
+	  <heading class="ParaLevel1"><span style="font-style:italic;font-weight:bold">Events of 2005-2006 </span></heading>
+	  <paragraph eId="para_28">
+	    <num>28.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The incident I have just described involved the starboard ABB motor. The vessel, as I have explained, continued in service with the new Louis Allis motor on the starboard side.  There then occurred what is broadly the second of the incidents which are the subject of these proceedings.  Unusual vibrations in the port ABB motor were noticed in December 2005.  With the agreement of Louis Allis, who had of course just repaired the starboard motor, the port motor was operated at reduced power, which I am satisfied confined vibrations to acceptable levels.  This was pending testing with sophisticated vibration monitoring equipment (not normally kept on board the vessel).  I am also satisfied that neither at this time nor otherwise was there a failure on the part of the claimants properly to analyse or deal with the vibrations experienced by the motors.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_29">
+	    <num>29.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">When the vibration analysis was carried out, the results were considered by Louis Allis to suggest that &#8220;the stator core is loose in the housing&#8221;.  This, it will be recalled, was what was found to have happened to the ABB starboard motor in the 2004 incident, though in that instance a total breakdown had occurred.  Louis Allis suggested that the engine be run at light loads until June 2006, when a dry-docking was scheduled.  This proposal was followed, and the vessel continued to operate at reduced load until 10 June 2006, when she arrived in Freeport, Bahamas, for her special class survey and routine dry-docking.  Because the vessel kept operating, this incident did not give rise to a loss of time or period of off-hire at all.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_30">
+	    <num>30.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Upon inspection in Freeport, and the disassembly of the motor, it appeared that the initial diagnosis was wrong, and that the stator was secure, and that the source of the vibration was not (as had been thought) a loose stator core.  Attention shifted to the rotor, in other words the spinning part of the motor, which was taken out of the motor.  According to the report of BMT Salvage Ltd for the Hull &amp; Machinery underwriters dated 14 August 2006, &#8220;Damage to the rotor was noted in way of cracked rotor bars at the end ring brazed connections.  Also, twenty-seven (27) stator winding securing top strips found variously dislodged/loose/missing and spotty scuffed areas of insulation varnish on stator core&#8221;.  The cause of the damage, the report said, could reasonably be attributed to cracked rotor bars at the brazed end ring attachment welds, causing excessive vibrations in operation.  I will come back to this issue below, including the question whether (contrary to the defendant&#8217;s case) the inspection of the stator that led to this conclusion was adequate.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_31">
+	    <num>31.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Witnessed by DNV, the port rotor was replaced with the repaired rotor that had been taken from the starboard motor in 2005.  The stator having been found to be sound was not removed.  Repairs were conducted <span style="font-style:italic">in situ</span> before it was subjected to megger testing (which is a form of electrical testing) and high-potential/dielectric testing.  Meanwhile, the port rotor was taken ashore and repaired by Louis Allis in the same way as the starboard rotor had been repaired in the previous year.  As regards the end ring connections, I find that the rotor bars were re-brazed with additional brazing to withstand severe duty.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_32">
+	    <num>32.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">It is not in dispute that a claim was made by the claimants under the H&amp;M policy in the amount of US$ 138,757.28.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_6">
+	  <heading class="ParaLevel1" style="margin-left:0.5in;text-indent:-0.5in"><span style="font-style:italic;font-weight:bold">Events of 2009 </span></heading>
+	  <paragraph eId="para_33">
+	    <num>33.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">To recap, as at the beginning of 2009, the ABB port motor was in place with the repaired rotor which had originally been in the ABB starboard motor.  The starboard side was served by the new Louis Allis motor.  On 25 February 2009, the ABB port motor was stopped for normal operational reasons, but it could not be started again.  Mr Murray said (and I accept) that the claimants tried to get hold of a tug to keep the vessel in position as had happened in 2004, but were unable to do so.  There then commenced a continuous period of offhire which lasted until 19 May 2009, and which has given rise to the present claim under the Loss of Hire policy.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_34">
+	    <num>34.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The electrical engine specialists Wartsila North America Inc (which had by this stage taken over Electrical Power Engineering Ltd) and Louis Allis were called in again, but after several days they had still not identified the problem.  Megger testing failed to show any problems with the stator coils.  A further test was carried out on 3 March 2009 with specialist equipment called a &#8220;Baker Surge Comparison Tester&#8221;, which is a kind of oscilloscope capable of detecting discrepancies in the turn-to-turn insulation within the stator windings inside the coils.  What this testing was showing was a turn-to-turn short (a form of electrical short circuit) in one of the stator coil circuits.  It is not in dispute that a short circuit was indeed stopping the motor from working, though the cause is in dispute.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_35">
+	    <num>35.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">On 6 March 2009, Pemex (the charterer) released the vessel to sail to Coatzacoalcos for repairs, where she arrived on 8 March 2009.  According to Wartsila&#8217;s report of 11 March 2009, the conclusion was that &#8220;the motor exhibits readings indicating Phase-to-Phase stator winding short, at this point the motor is condemned and must be replaced&#8221;.  The claimants say the reference to a phase-to-phase short is &#8220;loose language&#8221;, and the rest of the evidence shows that the short was a turn-to-turn short and not a phase-to-phase short.  The defendant says that the Wartsila report is accurate, but I am not convinced that much turns on this possible factual issue.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_36">
+	    <num>36.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">There is some lack of clarity in the evidence as to the precise sequence of events afterwards, but broadly I find that it is as follows. The claimants arranged for the shipment to Mexico of the repaired starboard ABB motor which Louis Allis had been keeping in storage.  By 10 March (if not before), the motor had arrived at Coatzacoalcos.  Over the next few days, the motor was re-installed on the starboard side of the vessel, with the Louis Allis motor (which as I have explained could be located on either port or starboard) being moved to the port side. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_37">
+	    <num>37.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Unfortunately, during testing there occurred a failure of the starboard azimuth hydraulic system and the consequential failure of the starboard azimuth thruster.  I accept the description of the incident in the evidence of Mr Murray as follows: &#8220;With both motors out of the way (the port motor removed for repair and Louis Allis motor on deck waiting for the starboard ABB motor to be installed), maintenance work could be done on an unused cooler which had a small oil leak but which could not be easily accessed with the motors in place.  Taking the opportunity to gain access to the cooler, the crew blanked it off in order to stop the leak.  But unknown to the crew, the configuration of the valves was incorrect.  (This was an issue that pre-dated our acquisition of the vessel but did not become apparent until after the cooler had been blanked off because the cooler had not been in use.) The incorrect seating of one of the valves meant that when the starboard hydraulic propeller pitch control pump was re-started after blanking off, the system became over-pressurised and a hydraulic pipe ruptured.&#8221;  He adds, &#8220;Without the port motor breakdown, the motor would never have been removed and the maintenance work to the cooler would never have been done.&#8221;</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_38">
+	    <num>38.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The hydraulics incident happened some time between 11 and 14 March 2009.  The latter date is the claimants&#8217; pleaded case, but they have contended at trial that the incident in fact occurred on 10 March 2009.  They sought at closing to put in entries from the log book in support of 10 March 2009 date, but these should have been disclosed earlier, and I refused to allow this evidence in at such a late stage.  (I did however allow in an email that shows as a matter of fact that Rolls-Royce in England had been consulted about the hydraulics incident by 13 March 2009.)  The clearest evidence of the date is an incident report which states that it happened on 11 March 2009 at 22.00 hours, and despite criticism from the defendant based on the fact that this report seems to have been compiled a few weeks later, I find that this was the date of the incident.  The date is relevant because the defendants say that there was not one breakdown event, but three&#8211;the failure of the port ABB motor on 25 February 2009 being the first, and the hydraulic failure on 11 March 2009 being the second&#8212;and that each attracts the 21 day excess period.  (What the defendant describes as the third breakdown event happened on 25 April 2009.)</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_39">
+	    <num>39.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Rolls-Royce advised that the vessel would have to be repaired in dry-dock.  She sailed from Coatzacoalcos on 20 March 2009 and arrived in Mobile, Alabama shortly afterwards.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_40">
+	    <num>40.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Meanwhile, the broken down port motor was taken to the Louis Allis workshop.  Mr Bruce Bailey, a senior figure at Louis Allis who handled this matter throughout for the claimants reported to them by email of 23 March 2009 as follows: &#8220;We have disassembled the ABB motor and found a few more issues.  The stator has 1 shorted coil as we discovered with the surge tester ... .  In addition the stator had broken loose from the frame just like the first motor failure.  We caught it in the early stages so in essence the stator was making light contact with the rotor iron.  There are only 2 dowel pins that hold the whole core in place and they sheared off.  As I explained to you this whole core is held in place by a few pads on a very narrow fit.  If you look at pictures &#8230; you will see not a metal to metal fit but a huge gap.  Had the coil not shorted and the motor continued to run you would have had a catastrophic failure.&#8221;  The pictures that Mr Bailey was referring to show a piece of what looks like sandpaper pushed between the frame and feet demonstrating the gap where there should have been a tight fit.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_41">
+	    <num>41.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Mr Bailey was the author of a further email sent on 26 March 2009 to one of the claimants&#8217; technical officers.  It appears to have been intended to allay the latter&#8217;s concerns as to the quality of construction of the ABB motors, explaining what the problems had been and what work was to be done.  He said:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">&#8220;&#8230; Both motors basically had 2 design problems:</p>
+		    </content>
+		  </level>
+		  <paragraph>
+		    <num>1.</num>
+		    <content>
+		      <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in;text-indent:0.38in">The brazing used on the rotor bar joint to the end ring did not have sufficient build up.  This allowed the end ring to develop cracks and fractures after numerous starts.  Both rotors have now been repaired by Louis Allis and the proper amount of brazing has been achieved.</p>
+		    </content>
+		  </paragraph>
+		  <paragraph>
+		    <num>2.</num>
+		    <content>
+		      <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in;text-indent:0.38in">The second problem was a poor design of the stator core fit to the motor housing.  You have a narrow machine surface and (4) dowel pins that were holding the entire core in place.  Both cores eventually worked loose due to vibration and normal use.  We have already repaired the starboard motor correctly by tightening the interference fit between core and frame and then welding the core in place.  The same repair will take place on the port side motor next week.  </p>
+		    </content>
+		  </paragraph>
+		  <level>
+		    <content>
+		      <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">Once the port motor is rewound and the above wall performed, you will have two very reliable motors that should give you years of excellent service. &#8230;&#8221;</p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_42">
+	    <num>42.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">By the time the vessel arrived in Mobile, Alabama, she had gone about 2 years and 9 months since her last dry-docking.  There has been some dispute about dates, but I am satisfied that work started on 28 March 2009, and that the claimants used the occasion concurrently for repairs and also to carry out an Intermediate General Survey and other owners&#8217; work which had previously been scheduled for June or July of 2009.  It had been predicted that the scheduled dry-docking would have taken 14 days.  This is relevant to a submission of the defendant to the effect that time in drydock does not go to erode the excess period under the Policy, given that the vessel was due to go into drydock anyway.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_43">
+	    <num>43.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Meanwhile, as the claimants put it, they decided to adopt a &#8216;belt and braces&#8217; approach, and had put in train the repair of the port ABB motor in parallel with the replacement/swap-over plan.  Arrangements were made for the despatch of the port ABB motor to Louis Allis&#8217; facility for repair, and by 23 March 2009 (the date of Mr Bailey&#8217;s email), Louis Allis had received it and commenced its disassembly. There is a dispute about how expeditiously that happened, though the defendant does not pursue a pleaded case based on alleged failure to effect, or cause to be effected, repairs with due diligence and dispatch.  In oral closing, the defendant&#8217;s case was that repairs were placed on the backburner for a two week period between about 12 March and 25 March 2009, when it is recorded in a report of 30 March 2009 by Alpha Marine Surveyors (hull underwriters&#8217; surveyors) that the claimants wanted the motor repaired in an expedited manner.  This point was deployed in support of a reduction contended for in the period that counted towards offhire, but it was something of a makeweight.  In any case, I accept the claimants&#8217; case on the facts that (whatever the precise timings) the repairs did not in fact go on the backburner.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_44">
+	    <num>44.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">On 21 April 2009, the vessel left Mobile destined for the oil field.  A few days later she underwent the annual survey of her Dynamic Positioning System nearby her station and under the supervision of DNV.  Then another incident happened.  On 25 April 2009, the starboard ABB motor&#8212;in other words the motor which had been repaired by Louis Allis after the 2004 breakdown and re-installed in the vessel on about 11 March 2009&#8212;failed due to a turn-to-turn short circuit in the stator windings.  This is what the defendant describes as the third breakdown event (an event, it says, which was unrelated to the other two).</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_45">
+	    <num>45.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Whether that analysis is right or wrong, the result was that the whole process had to be gone through again.  The vessel arrived at Brownsville, Texas, on 2 May 2009.  The newly repaired port ABB motor arrived on 4 May 2009.  The Louis Allis motor was moved back to the starboard side, and the port ABB motor was re-installed on the port side.  After the work was done, she left Brownsville on 11 May 2009, underwent further sea trials, and was finally accepted back into service by Pemex on 19 May 2009.  I was told that the motors have performed satisfactorily since then.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_7">
+	  <heading class="ParaLevel1"><span style="text-decoration-line:underline;text-decoration-style:solid">The Loss of Hire policy</span></heading>
+	  <paragraph eId="para_46">
+	    <num>46.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The claimants&#8217; Hull &amp; Machinery (&#8220;H&amp;M&#8221;) cover was broked by Price Forbes, who did not however handle claims, which were handled directly between the claimants and their insurers. The claimants had Loss of Hire (&#8220;LOH&#8221;) cover, which was also broked by Price Forbes, but only for part of the period after they acquired the vessel.  Transmarine insured the vessel for three policy years between 2003/2006, cover being limited to 60 days with a 34 days excess period.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_47">
+	    <num>47.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The defendant places some reliance on the disclosures which were made to Transmarine in support of its non-disclosure case saying that similar disclosures should also have been made to the defendant insurance company.  Factually, the position is as follows.  When the insurance was placed in 2004, this was on the basis of information that there had been no hull claims reported on the vessel since its purchase by the assured.  When in 2005 Price Forbes realised that a period of about 7&#189; days offhire had been incurred in November 2004, Mr Findlay (the broker who handled the claimants&#8217; account) informed the underwriters, who were also told that offhire was limited because the hire of a tug had kept the vessel operating.  (In fact, this figure was wrong because it did not take account of the 56 hours offhire experienced in September.)</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_48">
+	    <num>48.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">There was no LOH insurance in place between 2006 and 2008.  In early 2008, the claimants wanted it in place again, and this was again handled by Price Forbes.  The evidence is that in 2007-8 the defendant insurance company (operating from New York) was trying to develop a marine underwriting book.  Mr Joe O&#8217;Connor and Mr John Moy were the underwriters concerned with this case.  Neither had been at the company long, though they both had prior experience in marine insurance.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_49">
+	    <num>49.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The risk was presented by Price Forbes to Mr O&#8217;Connor, who was at the time a Senior Vice President of the insurers.  He has since left the defendant company, and its oral evidence as to the events concerning the presentation of the risk were related by Mr Moy, who was his junior.  He was a good witness, but though he shared a desk with Mr O&#8217;Connor, he plainly was at some disadvantage in giving a first hand view of events. He says that he recalls Mr O&#8217;Connor having a telephone conversation with Price Forbes around the time when the cover was placed.  Mr O&#8217;Connor finished the call, and said that he considered that this was a good risk because he had been told that the TOISA PISCES had a clean history with one little prior event which had not given rise to a claim<span style="font-style:italic">.</span></p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_50">
+	    <num>50.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">That evidence is consistent with the handwritten notes of Mr O&#8217;Connor which appear in a &#8220;Marine Underwriting File Guide&#8221; as follows:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p style="margin-left:0.69in;margin-right:0.16in">&#8220;Excellent Hull record&#8221;</p>
+		    </content>
+		  </level>
+		  <level>
+		    <content>
+		      <p style="margin-left:0.69in;margin-right:0.16in">&#8220;No major B/I prior&#8221;</p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p class="ParaLevel1" style="margin-left:0.5in">&#8220;B/I&#8221; means &#8220;business interruption&#8221;, which is what loss of hire is in the case of a ship owner. The claimants suggested that this information may have come from some other source, but on balance I find that something to this effect was said at the time by the brokers, and noted down by Mr O&#8217;Connor.  The claimants also say, I should note, that if the brokers did say something to this effect, it was only a statement of their opinion.</p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_51">
+	    <num>51.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The information section of the policy states that:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p style="text-align:justify;margin-left:0.69in;margin-right:0.16in">&#8220;There has been one hull claim on the vessel for a failed thruster motor however the off hire time that resulted for its repair was combined with the vessels scheduled dry docking since its purchase by the Assured. Apart from scheduled dockings and a few hours off hire now and again, the vessel has not experienced any significant off hire period&#8221;.</p>
+		    </content>
+		  </level>
+		</embeddedStructure></block>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_52">
+	    <num>52.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">That statement was factually inaccurate.  As set out above, there had been two hull claims, not one.  As I shall explain, the defendant says it was inaccurate in other respects also.  At all events, Mr O&#8217;Connor accepted the risk on or about 19 May 2008 after the final version of the slip was received from Price Forbes.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_53">
+	    <num>53.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The LOH insurance is contained in a Slip Policy prepared by Price Forbes.  It was underwritten as to 100% by the defendant.  The Policy (which was subject to English law) incorporated the Loss of Charter Hire (ABS 1/10/83) wording (&#8220;the Wording&#8221;).  Under the Wording, the Policy responds to a &#8220;loss, damage or occurrence covered by Institute Time Clauses-Hulls (1/10/83)&#8221; (i.e. by the vessel&#8217;s H&amp;M policy). </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_54">
+	    <num>54.</num>
+	    <intro>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The relevant provisions are as follows:</p>
+	      <block name="embeddedStructure"><embeddedStructure>
+		  <level>
+		    <content>
+		      <p style="text-align:justify;margin-left:0.69in;margin-right:0.16in">&#8220;DAILY</p>
+		    </content>
+		  </level>
+		  <level>
+		    <content>
+		      <p style="text-align:justify;margin-left:0.69in;margin-right:0.16in">INSURED SUM:<marker name="tab"/>USD 70,000</p>
+		    </content>
+		  </level>
+		  <level>
+		    <content>
+		      <p style="text-align:justify;margin-left:0.69in;margin-right:0.16in"><span style="font-style:italic">...</span></p>
+		    </content>
+		  </level>
+		  <level>
+		    <content>
+		      <p style="text-align:justify;margin-left:2in;margin-right:0.16in;text-indent:-1.31in">LIMITS:<marker name="tab"/>Limited to 30 days each accident or occurrence or series of accidents or occurrences arising out of one event and in all.</p>
+		    </content>
+		  </level>
+		  <level>
+		    <content>
+		      <p style="text-align:justify;margin-left:2in;margin-right:0.16in;text-indent:-1.31in"><span style="font-style:italic">...</span></p>
+		    </content>
+		  </level>
+		  <level>
+		    <content>
+		      <p style="text-align:justify;margin-left:2in;margin-right:0.16in;text-indent:-1.31in">EXCESS:<marker name="tab"/>14 days any one occurrence, 21 days in respect of Machinery claims</p>
+		    </content>
+		  </level>
+		  <paragraph>
+		    <intro>
+		      <p style="text-align:justify;margin-left:2in;margin-right:0.16in;text-indent:-1.31in">INFORMATION<marker name="tab"/>... There has been one hull claim on the vessel for a failed thruster motor however the off hire time that resulted for its repair was combined with the vessels scheduled dry docking since its purchase by the Assured.  </p>
+		    </intro>
+		    <subparagraph>
+		      <content>
+			<p style="text-align:justify;margin-left:2in;margin-right:0.16in">Apart from scheduled dockings and a few hours off hire now and again, the vessel has not experienced any significant off hire period. </p>
+		      </content>
+		    </subparagraph>
+		    <subparagraph>
+		      <content>
+			<p style="text-align:center;margin-left:1.38in;margin-right:0.16in"><span style="font-style:italic;text-decoration-line:underline;text-decoration-style:solid">Loss of Charter Hire Insurance &#8211;</span></p>
+		      </content>
+		    </subparagraph>
+		    <subparagraph>
+		      <content>
+			<p style="text-align:center;margin-left:1.38in;margin-right:0.16in"><span style="font-style:italic;text-decoration-line:underline;text-decoration-style:solid">Including War</span></p>
+		      </content>
+		    </subparagraph>
+		    <subparagraph>
+		      <intro>
+			<p style="text-align:center;margin-left:1.38in;margin-right:0.16in"><span style="font-style:italic;text-decoration-line:underline;text-decoration-style:solid">(ABS 1/10/83 Wording)</span></p>
+		      </intro>
+		      <subparagraph>
+			<content>
+			  <p style="text-align:justify;margin-left:2in;margin-right:0.16in"><span style="font-style:italic">...</span></p>
+			</content>
+		      </subparagraph>
+		    </subparagraph>
+		  </paragraph>
+		</embeddedStructure></block>
+	    </intro>
+	    <subparagraph>
+	      <num>1.</num>
+	      <content>
+		<p style="text-align:justify;margin-right:0.16in;text-indent:0.5in">If in consequence of any of the following events:</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num>(a)</num>
+	      <content>
+		<p style="text-align:justify;margin-left:1.5in;margin-right:0.16in">loss, damage or occurrence covered by Institute Time Clauses-Hulls (1/10/83) ... </p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num>(b)</num>
+	      <intro>
+		<p style="text-align:justify;margin-left:1.5in;margin-right:0.16in">breakdown of machinery, including electrical machinery or boilers, provided that such breakdown has not resulted from wear and tear or want of due diligence by the Assured,</p>
+	      </intro>
+	      <subparagraph>
+		<intro>
+		  <p style="text-align:justify;margin-left:0.79in;margin-right:0.16in">occurring during the period of this insurance the Vessel is prevented from earning hire for a period in excess of [ ] days in respect of any accident, then this insurance shall pay of the sum hereby insured for each 24 hours after the expiration of the said days during which the Vessel is so prevented from earning hire for not exceeding a further [ ] days in respect of any one accident or occurrence (and not exceeding [ ] days in all during the currency of this Insurance ...) ... .&#8221;</p>
+		</intro>
+		<subparagraph>
+		  <content>
+		    <p style="text-align:justify;margin-left:0.79in;margin-right:0.16in"><marker name="tab"/>...</p>
+		  </content>
+		</subparagraph>
+	      </subparagraph>
+	      <subparagraph>
+		<num>12.</num>
+		<content>
+		  <p style="text-align:justify;margin-left:0.79in;margin-right:0.16in;text-indent:0.21in">The Assured shall effect, or cause to be effected, all repairs (temporary or permanent) with due diligence and dispatch.  Underwriters to have the right to require the Assured to incur any expense which would reduce Underwriters&#8217; liability under this insurance provided such expense is for Underwriters&#8217; account.  </p>
+		</content>
+	      </subparagraph>
+	    </subparagraph>
+	  </paragraph>
+	  <paragraph eId="para_55">
+	    <num>55.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">In addition, the claimants rely on cl. 6.2.2 of the Institute Time Clauses (Hulls) which provides: <span style="font-style:italic">&#8220;</span>This insurance covers loss of or damage to the subject-matter insured caused by ... any latent defect in the machinery or hull&#8221;.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_8">
+	  <heading><span style="text-decoration-line:underline;text-decoration-style:solid">The claim under the policy</span></heading>
+	  <paragraph eId="para_56">
+	    <num>56.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">An unsatisfactory feature of this case is how the claim came to be made under the policy.  The first thing that happened was on 5 May 2009, when Price Forbes contacted the defendant to request a renewal quote, advising that &#8220;there are no claims outstanding&#8221;.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_57">
+	    <num>57.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Mr O&#8217;Connor then asked a number of routine questions, including whether any repairs or maintenance had been done to the vessel during the last term.  On 7 May 2009, Price Forbes forwarded an email from the claimants which stated that, &#8220;Vessel carried out scheduled dry-docking in April 2009 when some additional thruster repair work was carried out. General repairs and maintenance are of course carried out on the vessel on an ongoing basis throughout the year&#8221;.  As I have explained in the chronological account above, by this time the vessel was well into its third month offhire having suffered a chapter of accidents to do with the motors.  As a description of what had happened, this email can only be described as false.  It is right to say that the senior employee of the claimants who drafted it was in the course of leaving the company at the time, but though various explanations have given, including pressure of work, and the claimants&#8217; usual focus in insurance matters on Hull and Machinery risks, none of them satisfactorily explain how this email came to be sent.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_58">
+	    <num>58.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">In fact, despite the positive information he had been given, Mr O&#8217;Connor responded the same day to the effect that the defendant would not be offering renewal because it had not been able to build much of a book of loss of hire business, and was no longer going to write it.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_59">
+	    <num>59.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Then on 19 May 2009, the defendant received another email, this time a loss of hire claim from the claimants.  The email said that though the claimants anticipated the vessel going back on-hire during the course of the week, she had remained offhire continuously since 25 February 2009.  Mr O&#8217;Connor emailed back, entirely understandably in my view, saying that in the light of the information he had recently been sent, this claim was &#8220;very suspicious actually&#8221;<span style="font-style:italic">.</span> That apart, as the claimants now concede, the notification of the claim was late, though no case was advanced at trial that late notification in itself gave rise to legal consequences.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_60">
+	    <num>60.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Mr Findlay accepted in evidence that he was shocked when he realised that his firm had passed on such inaccurate information.  I consider that he was right to be shocked.  In due course, the defendant declined liability under the policy, and these proceedings were begun.  The claimants are, I think, correct in submitting that the falsity of the email of 7 May 2009 does not in itself affect the legal analysis, because it is post-contractual.  However Mr Steven Berry QC, counsel for the claimants, acknowledged that the way the claim was handled by the claimants at this time explains why this matter has ended in a trial.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_9">
+	  <heading class="ParaLevel1"><span style="text-decoration-line:underline;text-decoration-style:solid">The issues</span></heading>
+	  <paragraph eId="para_61">
+	    <num>61.</num>
+	    <intro>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The parties&#8217; positions on the technical issues and otherwise have changed from time to time during the litigation, but by closing submissions had narrowed somewhat.  The issues for decision are as follows.  The defendant submits that it is entitled to avoid the policy on the basis of material non-disclosure and/or misrepresentation.  It argues that:</p>
+	    </intro>
+	    <subparagraph>
+	      <num style="margin-left:0.75in;text-indent:-0.25in">(1)</num>
+	      <content>
+		<p class="ParaLevel1" style="margin-left:0.75in;text-indent:0.12in">Whereas the information section of the policy stated that there had been &#8220;one hull claim on the vessel&#8221; there had in fact been two;</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.75in;text-indent:-0.25in">(2)</num>
+	      <content>
+		<p class="ParaLevel1" style="margin-left:0.75in;text-indent:0.12in">Whereas the information section stated that &#8220;apart from scheduled dry dockings and a few hours off hire now and again, the vessel has not experienced any significant off hire period&#8221;<span style="font-style:italic">, </span>the vessel had in fact experienced approximately 10 days offhire in 2004: over 2 days at the time of the breakdown in September 2004, and a further period of over 7 days when repairs were carried out in November 2004.</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.75in;text-indent:-0.25in">(3)</num>
+	      <content>
+		<p class="ParaLevel1" style="margin-left:0.75in;text-indent:0.12in">Whereas Mr O&#8217;Connor was informed that the vessel had an excellent hull record and that there had been no major business interruption, this was incorrect for the above reasons.</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="ParaLevel1" style="margin-left:0.5in">Allied to each of those misrepresentations, the defendant submits, is a corresponding non-disclosure.</p>
+	      </content>
+	    </subparagraph>
+	  </paragraph>
+	  <paragraph eId="para_62">
+	    <num>62.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">In addition, the defendant submits that the claimants failed to disclose that there was a &#8220;consensus from the 2004 failing&#8221; that the starboard ABB motor suffered from two design problems, namely insufficient brazing and poor fit of the stator core, yet to the claimants&#8217; knowledge, no modifications had been conducted upon the stator feet on the port ABB motor.  This point is largely based on the evidence of Mr Murray in his cross-examination on behalf of the defendant.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_63">
+	    <num>63.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">If, notwithstanding the above, the defendant is not entitled to avoid the policy, it relies upon the provisos to clause 1(b) of the Wording (or else of clause 6.2 of the Institute Time Clauses &#8211; Hulls as incorporated through clause 1(a) of the Wording), namely that the 25 February 2009 breakdown resulted from (i) want of due diligence by the assured; or alternatively (ii) wear and tear.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_64">
+	    <num>64.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">As to (i) (that is, want of due diligence), it submits that after the 2004 incident which involved the starboard ABB motor, a prudent owner would have thoroughly inspected the port ABB motor, and made the same modifications which it says were made to the starboard motor by way of securing the stator feet. Had that happened, the defendant says that what was a known design problem with the motors would have been resolved, and the 2009 breakdown avoided.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_65">
+	    <num>65.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">If it does not succeed on either avoidance or policy defences, the defendant says that there was not one breakdown/event but three: (i) the failure of the port ABB motor on 25 February 2009, (ii) the failure of the starboard azimuth hydraulic system and the consequential failure of the starboard azimuth thrusters itself which (as I have held) happened on 11 March 2009 and (iii) the failure of the starboard ABB motor on 25 April 2009.  The policy excess applies to "any one occurrence", and in respect of machinery claims (as here) it is 21 days.  Hence, the defendant submits, either nothing, or much less than the maximum 30 days claimed is recoverable.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_66">
+	    <num>66.</num>
+	    <intro>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Each of these points is disputed by the claimants.  It is common ground, the claimants point out, that there was a breakdown of machinery in February 2009, prima facie covered by the policy, subject to the provisos to cover and the question of avoidance.  The burden of proof therefore lies on defendant to establish:</p>
+	    </intro>
+	    <subparagraph>
+	      <num style="margin-left:0.75in;text-indent:-0.25in">(1)</num>
+	      <content>
+		<p class="ParaLevel1" style="margin-left:0.75in;text-indent:0.12in">want of due diligence (which they say must be shown on the part of the claimants themselves, not their employees or contractors);</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.75in;text-indent:-0.25in">(2)</num>
+	      <content>
+		<p class="ParaLevel1" style="margin-left:0.75in;text-indent:0.12in">causation (i.e. that any want of due diligence led to the loss);</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.75in;text-indent:-0.25in">(3)</num>
+	      <content>
+		<p class="ParaLevel1" style="margin-left:0.75in;text-indent:0.12in">the fact of misrepresentation or non-disclosure;</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.75in;text-indent:-0.25in">(4)</num>
+	      <content>
+		<p class="ParaLevel1" style="margin-left:0.75in;text-indent:0.12in">the materiality of any misrepresentation or non-disclosure; and</p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <num style="margin-left:0.75in;text-indent:-0.25in">(5)</num>
+	      <content>
+		<p class="ParaLevel1" style="margin-left:0.75in;text-indent:0.12in">the actual inducement of the underwriter by any misrepresentation or non-disclosure.</p>
+	      </content>
+	    </subparagraph>
+	  </paragraph>
+	  <paragraph eId="para_67">
+	    <num>67.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">I do not think that it is in dispute that the defendant must show these matters, or that the burden of proof lies on it in that respect.  The claimants&#8217; case is the 25 February 2009 breakdown was caused by a turn-to-turn short due to failure of the insulation in the stator coil windings, and that the defendant has failed to show any want of due diligence on the part of claimants themselves, still less any causative want of due diligence.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_68">
+	    <num>68.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">In closing, the claimants made it clear that they were content to say that there were three occurrences in 2009, but submitted that it did not affect the matter because the breakdown to the port ABB motor in February caused 82 days delay.  The failed attempt to mitigate by juggling the engines did not, they submitted, affect the "critical path" of loss of time due to the February 2009 breakdown.  In any event the starboard ABB motor hydraulic breakdown of 11 March 2009 itself caused substantial loss of hire and produces a concomitant claim on the loss of hire insurance. </p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_10">
+	  <heading class="ParaLevel1" style="margin-left:0.5in;text-indent:-0.5in"><span style="text-decoration-line:underline;text-decoration-style:solid">Material </span><span style="text-decoration-line:underline;text-decoration-style:solid;font-size:11.5pt">non-disclosure and misrepresentation</span></heading>
+	  <paragraph eId="para_69">
+	    <num>69.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">There is no dispute as to the principles. By <ref href="http://www.legislation.gov.uk/id/ukpga/Edw7/6/41/section/18/1" uk:canonical="" uk:origin="TNA" uk:type="legislation">s. 18(1)</ref> <ref href="http://www.legislation.gov.uk/id/ukpga/Edw7/6/41" uk:canonical="1906 (6 Edw. 7) c. 41" uk:origin="TNA" uk:type="legislation">Marine Insurance Act 1906</ref>, &#8220;&#8230; the assured must disclose to the insurer, before the contract is concluded, every material circumstance which is known to the assured, and the assured is deemed to know every circumstance which, in the ordinary course of business, ought to be known by him. If the assured fails to make such disclosure, the insurer may avoid the contract&#8221;.  By s. 20(1), &#8220;Every material representation made by the assured or his agent to the insurer during the negotiations for the contract, and before the contract is concluded, must be true.  If it be untrue the insurer may avoid the contract&#8221;.  By s. 20(4), &#8220;A representation as to a matter of fact is true, if it be substantially correct, that is to say, if the difference between what is represented and what is actually correct would not be considered material by a prudent insurer&#8221;.  The defendant relies on both misrepresentation and non-disclosure to avoid the policy.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_70">
+	    <num>70.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">In terms of expert evidence, evidence of materiality was given for the claimants by Mr Nigel Russell, a broker, and for the defendant by Mr Bernard Devereese, an underwriter.  As I said at the outset, each is very experienced in his respective field, having broked (Mr Russell) and written (Mr Devereese) more than fifty stand-alone loss of hire risks over the last 30-40 years.  (As Mr Bright QC pointed out, more commonly loss of hire cover is written in conjunction with the hull cover, but not in the present case.)  Before considering their evidence against the particular defences, there are some general points to mention.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_71">
+	    <num>71.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Mr Bright suggested that Mr Russell&#8217;s evidence was unsatisfactory because he saw things through the eyes of a broker rather than an underwriter.  In my view, it is correct to say that he saw things as a broker, and that is a factor to keep in mind when weighing his evidence.  On the other hand, it is not in dispute that evidence on materiality may properly be received from brokers as well as insurers (see Colinvaux&#8217;s <span style="font-style:italic">Law of Insurance </span>9<span style="vertical-align:super;font-size:smaller">th</span> edn, 2010, para. 6-031, p. 223).  Mr Bright also submitted that Mr Russell approached the matter incorrectly seeming to take the view that to be material, the circumstance must be decisive.  I do not however think that this submission fairly reflects the approach which Mr Russell took.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_72">
+	    <num>72.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Mr Berry QC submitted that Mr Devereese&#8217;s evidence was unsatisfactory because he used the term &#8220;material&#8221; in the sense of &#8220;relating to the risk&#8221; in any way, even if the facts would not influence the judgment of the prudent underwriter.   He appeared, Mr Berry submitted, to be of the view that facts were material and had to be disclosed even if they were &#8220;plus&#8221; factors.  This submission appears to me to be well founded, and indeed for the defendant Mr Bright QC accepted that the relevant test for materiality had not been adopted by Mr Devereese.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_73">
+	    <num>73.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">In that regard, the position in law can be stated as follows.  By <ref href="http://www.legislation.gov.uk/id/ukpga/Edw7/6/41/section/18/2" uk:canonical="" uk:origin="TNA" uk:type="legislation">s. 18(2)</ref> <ref href="http://www.legislation.gov.uk/id/ukpga/Edw7/6/41" uk:canonical="1906 (6 Edw. 7) c. 41" uk:origin="TNA" uk:type="legislation">Marine Insurance Act 1906</ref>, &#8220;Every circumstance is material which would influence the judgment of a prudent insurer in fixing the premium, or determining whether he will take the risk&#8221;.  By s. 20(2), the same test is prescribed to determine whether a representation is material.  The term &#8220;would influence&#8221; is not confined to the case of decisive influence, i.e. where proper disclosure of the non-disclosed or misrepresented fact would result in an actual change of decision (though the position is different where the issue is as to inducement).  It is, however, necessary that it <span style="font-style:italic">would</span> influence the thought processes of the underwriter in assessing the risk.  Facts are therefore not in law material even if in some wider sense they relate to the risk, unless they would have such influence.  By <ref href="http://www.legislation.gov.uk/id/ukpga/Edw7/6/41/section/18/3" uk:canonical="" uk:origin="TNA" uk:type="legislation">s. 18(3)</ref>, &#8220;In the absence of inquiry the following circumstances need not be disclosed: (a) Any circumstance which diminishes the risk&#8221;.  When this provision is read with <ref href="http://www.legislation.gov.uk/id/ukpga/Edw7/6/41/section/18/2" uk:canonical="" uk:origin="TNA" uk:type="legislation">section 18(2)</ref>, it follows that discloseable material facts are those which would influence the thought processes of the prudent insurer negatively, that is to say, &#8220;minus&#8221; factors making the risk worse, not &#8220;plus&#8221; factors diminishing the risk.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_74">
+	    <num>74.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The submissions of Mr Berry QC to this effect were not in dispute, and I have had to bear them in mind in assessing the weight to be given to the evidence of Mr Devereese.  In the light of that discussion, I come to the material non-disclosures/misrepresentations asserted by the defendant which were as follows.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="lvl_10_1">
+	    <num style="font-style:italic">(1)</num>
+	    <content>
+	      <p class="ParaLevel1" style="text-indent:0.5in"><span style="font-style:italic">&#8220;one hull claim on the vessel&#8221;</span></p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_75">
+	    <num>75.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">As I have explained, the information section of the Policy stated that there had been one hull claim on the vessel.  This was inaccurate because by May 2008 there had been two hull claims on the vessel.  (I have set these out above.)  The sentence in question reads in full, &#8220;There has been one hull claim on the vessel for a failed thruster motor however the off hire time that resulted for its repair was combined with the vessels scheduled dry docking since its purchase by the Assured&#8221;.  It is common ground that at least this is an accurate statement of what happened in 2006, when the breakdown did not result in any loss of hire.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_76">
+	    <num>76.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The defendant&#8217;s main point is based on the evidence from the claimants&#8217; own witnesses to the effect that if one hull claim is disclosed to insurers, then the other should also be disclosed.  This is clearly right, but on balance, and on the facts of the case, I prefer the claimants&#8217; case on the point, which is that though (as they put it) such disclosure is good broking practice, it does not make a hull claim material, if not otherwise material.  If the hull claims were immaterial they remained immaterial even if one was mentioned, and not the other.  The hull record, Mr Berry QC says, is not normally disclosed.  In the particular circumstances of this case, I agree with him that the materiality of the hull incidents is linked to the extent to which they caused loss of hire, which was the effect of the claimants&#8217; expert evidence.  Thus this issue has to be appraised in the light of the conclusion on the case as to undisclosed periods of offhire.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="lvl_10_2">
+	    <num style="font-style:italic">(2)</num>
+	    <content>
+	      <p class="ParaLevel1" style="text-indent:0.5in"><span style="font-style:italic">Undisclosed periods of offhire </span></p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_77">
+	    <num>77.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The information section of the policy continued, &#8220;Apart from scheduled dockings and a few hours offhire now and again, the vessel has not experienced any significant offhire period&#8221;.  To recap, at various times in September and November 2004, the vessel experienced approximately 10 days offhire.  A greater period was avoided by using a tug to keep the vessel in position.  There was no offhire attributable to the 2005-6 incident, since the affected motor continued to operate on reduced power until the scheduled drydocking in Freeport.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_78">
+	    <num>78.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The defendant submits that if it was not material to an underwriter whether the vessel had experienced more than &#8220;a few hours offhire now and again&#8221;, it is difficult to see why the broker gave these details at all.  It also relies on the giving of information by the brokers to underwriters in 2005 that I have described above. In summary, when loss of hire cover was placed in 2004, it was on the basis of information that there had been no previous hull claims.  When it was ascertained in 2005 that a period of 7 days 13 hours 8 minutes downtime (as it was then reported) had been incurred, Mr Findlay thought it &#8220;prudent to keep the underwriter informed&#8221;.  If this period was considered sufficiently significant to warrant such steps in the context of a policy with a 34 days excess, the defendant says, this must apply <span style="font-style:italic">a fortiori </span>in the circumstances of a period of over 10 days and a policy with only a 21 day excess. In his evidence, Mr Findlay accepted that he would have wished to correct the information given if he had known that there had in fact been a period of 10 days offhire rather than 7&#189; days .</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_79">
+	    <num>79.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The claimants respond that brokers will always err on the side of caution, and say that this disclosure shows only cautious broking.  They say, with some force, that Mr Devereese seemed to suggest that the fact that the use of a tug in 2004 avoided a claim was material to be disclosed because it showed prudence, and thereby minimised the risk&#8212;for reasons I have set out, this is not the correct test.  It is right to say however that Mr Devereese added that if the cause of the problem was not corrected, that could be a negative factor.  The claimants accept that disclosure could be required if, to their knowledge, there was an underlying problem which was not corrected (though in oral submissions that was qualified by reference to a resulting loss of hire claim).  In that respect, they say that in 2006, before the 2008 insurance was placed, the claimants did diagnose and correct the problem that caused the 2004 breakdown and the 2006 incident, alternatively believed they had done so.  I consider this factual issue in some detail below, but broadly I have accepted their case on the facts as to the 2006 incident.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_80">
+	    <num>80.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">My conclusions are as follows.  The fundamental issue in this respect is whether the period of offhire in 2004 not disclosed in 2008 was material, as Mr Devereese maintained, or not material, as Mr Russell maintained.  Mr Russell&#8217;s view was that what was material for these purposes was an offhire period which resulted in a claim under insurance or (as it was put) a &#8220;near miss&#8221; substantially close to the excess.  Having been asked for a figure, he defined material in general terms as 70% of the excess.  I do not think however that he intended to pronounce a benchmark, and if he did, I do not accept it in the light of the evidence of Mr Devereese.  However I do accept Mr Russell&#8217;s evidence that in general insurers are interested primarily in the potential for claims and that in the circumstances, 10 days loss of hire experienced in 2004 compared to a 21 day excess under the 2008 policy was not material.  I accept that evidence because I felt that Mr Russell&#8217;s evidence was the more convincing on this subject and because, overall, it is consistent with a reasonable commercial approach.  The fact is that this was not a particularly long period of offhire, it was nearly four years previous to the placing of the policy with the defendant, it did not result in a claim, and it did not come close to the excess period.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="lvl_10_3">
+	    <num>(3)</num>
+	    <content>
+	      <p class="ParaLevel1" style="text-indent:0.5in"><span style="font-style:italic">&#8220;Excellent hull record&#8221;, and &#8220;no major business interruption&#8221;</span></p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_81">
+	    <num>81.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">I have found as a fact that something to this effect was said at the time by the brokers, and noted down by Mr O&#8217;Connor of the defendant.  As to &#8220;no major business interruption&#8221;, in my view this was true for reasons which I have just given in relation to offhire.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_82">
+	    <num>82.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The claimants submitted that the reference to &#8220;Excellent hull record&#8221; was a statement of the brokers&#8217; opinion, or a statement of belief made in good faith&#8212;see <ref href="http://www.legislation.gov.uk/id/ukpga/Edw7/6/41/section/20/5" uk:canonical="" uk:origin="TNA" uk:type="legislation">s. 20(5)</ref> <ref href="http://www.legislation.gov.uk/id/ukpga/Edw7/6/41" uk:canonical="1906 (6 Edw. 7) c. 41" uk:origin="TNA" uk:type="legislation">Marine Insurance Act 1906</ref>: &#8220;A representation as to a matter of expectation or belief is true if it be made in good faith.&#8221;.  I did not understand this submission to be in dispute in principle.  I am satisfied that this was both a statement of opinion by the brokers, and was made in good faith.  On that basis, I reject the defendant&#8217;s case based on the fact that two previous hull claims had been made, rather than the one disclosed.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_83">
+	    <num>83.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">I need not deal therefore with a suggestion made by the claimants (primarily based on the cross-examination of Mr Devereese) that if these matters had been material to a prudent insurer, Mr O&#8217;Connor would have made further inquiries, absent which he must be taken to have waived disclosure of the material facts and matters which such an inquiry would have revealed (<ref href="http://www.legislation.gov.uk/id/ukpga/Edw7/6/41/section/18/3" uk:canonical="" uk:origin="TNA" uk:type="legislation">s. 18(3)</ref> <ref href="http://www.legislation.gov.uk/id/ukpga/Edw7/6/41" uk:canonical="1906 (6 Edw. 7) c. 41" uk:origin="TNA" uk:type="legislation">Marine Insurance Act 1906</ref>).</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="lvl_10_4">
+	    <num style="font-style:italic">(4)</num>
+	    <content>
+	      <p class="ParaLevel1" style="text-indent:0.5in"><span style="font-style:italic">Appreciation of two design defects but only one modification to the port motor </span></p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_84">
+	    <num>84.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The defendant&#8217;s last point under this heading was not included the defendant&#8217;s opening, and is largely based on the evidence of Mr Murray in his cross-examination.  Particular reliance is also placed on the Louis Allis email sent on 26 March 2009 which I have set out above.  It is essentially a submission that the claimants knew that there was a design fault with the stator feet, had rectified it so far as the starboard motor was concerned in 2005, but did not do so to the port motor, either at the same time, or when problems emerged with it in 2005-6.  This should have been disclosed, it is said, when the policy was entered into in 2008.  It is, therefore, a submission that depends on particular findings of fact.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_85">
+	    <num>85.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The defendant&#8217;s written closing submissions (expanded orally) were comparatively brief, and as follows.  In his evidence, Mr Murray agreed that one would be &#8220;more inclined&#8221; to declare an incident to an underwriter if it involved an unresolved matter.   The difficulty he had with the notion that it should necessarily be disclosed was that he could not conceive of an unresolved matter which might give rise to an indeterminate period of offhire, sufficient to threaten the excess.   It is unclear (the defendant submits) why Mr Murray found this so unimaginable.  In any case, an underwriter would surely be interested in knowing whether there was an unresolved issue onboard a ship which might exceed the excess.  This is entirely in tune with modern risk management.  It is consistent with the comment of Mr Devereese that even if there had only been one hour&#8217;s loss of hire due to a generator failure, an underwriter would probably do very little about it, &#8220;but if it is continuous generator problems he may be concerned about it&#8221;.  In a similar vein, Mr Devereese later remarked that every period of offhire is significant &#8220;if there is a continuing connection with the result of the offhire&#8221;. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_86">
+	    <num>86.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">In fact, the defendant submits, there was, to the claimants&#8217; knowledge such a situation onboard the vessel.  This is because there was (according to Mr Murray in cross-examination the defendant says) a &#8220;consensus from the 2004 failing&#8221; that the starboard ABB motor suffered from two design problems, namely insufficient brazing and poor fit of the stator core, yet to the claimants&#8217; knowledge no modifications had been conducted upon the stator feet on the port ABB motor.  </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_87">
+	    <num>87.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">Since the defendant&#8217;s point largely depends on Mr Murray&#8217;s evidence, I should state that he was a good witness, who gave his evidence in a straightforward manner without embroidery.  He did not however have first hand experience of the problems on the vessel, and did not attend on board in 2004 or 2006.  His evidence was that people (including in the claimant companies) thought that the stator rotating in the casing was a cause of the problem in 2004.  He said &#8220;a&#8221;, but contrary to the claimants&#8217; submissions, I do not think that he was drawing distinctions between &#8220;a&#8221; and &#8220;the&#8221; cause.  He said that his understanding was that after the 2004 incident, the feet of the stator on the starboard ABB motor were welded up, and then welded into place, which appears to me to be likely correct.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_88">
+	    <num>88.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">When asked why nothing was done to check and improve the security of the other stator, he said that, &#8220;I do not believe they had any issues with the motor on the port side up until then &#8230; everyone was really confident that was okay.  That is the only thing I can say on that&#8221;.  The defendant submits that this and other answers demonstrate that Mr Murray was apologetic about what he realised was an embarrassing omission.  I do not think that he intended to be apologetic, but even if he did, this does not seem to me to lead anywhere, because, although with the benefit of hindsight it may well have been better if such work had been done, it is necessary to see what in fact happened to the port motor at the end of 2005 through to June 2006 when the stator of that motor was inspected.</p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_89">
+	    <num>89.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">I have set out below in some detail my findings as to what happened in that regard.  It was put to Mr Murray that the inspection would have showed that the port stator was secured in the same way that the starboard stator had been before the 2004 breakdown, with the risk that history would repeat itself.  His answer, which I accept, was that at the time, they, that is the technical people on the ground, must have been happy with it.  In fact, as set out below, the contemporary 2006 documents demonstrate that those who conducted the inspection then were satisfied that the port stator was in fact secure. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_90">
+	    <num>90.</num>
+	    <intro>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The passage in the cross-examination on which the defendant places particular reliance is as follows.  Mr Murray was reminded of the Louis Allis email sent on 26 March 2009, and asked:</p>
+	    </intro>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">Q.  And the first of the two problems was addressed in 2006,</span></p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">when the rotor bars were rebrazed?</span></p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">A.  Yes, that's correct.</span></p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">Q.  But the other problem wasn't addressed in 2006?</span></p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">A.  Correct.</span></p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">Q.  This wasn't news, was it, that there were these two</span></p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">design problems?  This was known already?</span></p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">A.  Well, that was the consensus from the 2004 failing.</span></p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">Q.  Yes?</span></p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">A.  Yes.</span></p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">Q.  It was telling you something that you'd known since</span></p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">2004, that the --</span></p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">A.  Yes.</span></p>
+	      </content>
+	    </subparagraph>
+	    <subparagraph>
+	      <content>
+		<p class="TranscriptNCP" style="text-align:justify;margin-left:0.75in"><span style="font-family:'Times New Roman';font-size:12pt">Q.  -- second problem was a design problem, yes.</span></p>
+	      </content>
+	    </subparagraph>
+	  </paragraph>
+	  <paragraph eId="para_91">
+	    <num>91.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">The &#8220;other problem&#8221; mentioned in the email was &#8220;poor design of the stator core fit to the motor housing&#8221;.  The defendant&#8217;s submission is that, despite the outcome of the inspection in 2006, Mr Murray&#8217;s evidence was to the effect that there had been no change in the claimants&#8217; understanding that this had indeed been the problem, and that it was not addressed in 2006 as regards the port motor, and that this was a material circumstance to be disclosed to the defendant insurer in 2008. </p>
+	    </content>
+	  </paragraph>
+	  <paragraph eId="para_92">
+	    <num>92.</num>
+	    <intro>
+	      <p class="ParaLevel1" style="margin-left:0.5in">I do not consider that this is an accurate appraisal of Mr Murray&#8217;s evidence taken as a whole.  If one is to analyse it minutely, I accept the claimants&#8217; submission that it is reasonable to conclude that Mr Murray&#8217;s answer in the passage I have quoted was in fact a reference back to his earlier answers in which he said that it was thought at the time of the 2004 starboard breakdown that a (or the) cause had been the rotation of the stator.  It &#8220;wasn&#8217;t news&#8221; in 2006 or 2009 that at the time of the 2004 incident there was a stator problem.  In any case, my view is that the likelihood is that the claimants accepted what they were told in 2006 by those on the ground as to the cause of the problem, and I reject this submission on the facts.  The detailed facts in this respect are set out below.</p>
+	    </intro>
+	    <subparagraph>
+	      <content>
+		<p class="ParaLevel1" style="margin-left:0.11in;text-indent:0.39in"><span style="font-style:italic">Inducement</span></p>
+	      </content>
+	    </subparagraph>
+	  </paragraph>
+	  <paragraph eId="para_93">
+	    <num>93.</num>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in">In the light of these conclusions, the question of inducement, that is whether Mr O&#8217;Connor would or would not have written the risk at all or done so on the same terms had there been complete and accurate disclosure, does not arise.  (See as to the question, <span style="font-style:italic">Drake Insurance plc v Provident Insurance plc</span> <ref href="#" uk:canonical="[2004] 1 Lloyd's Rep 268" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="2004">[2004] 1 Lloyd&#8217;s Rep 268</ref>, [75] Rix LJ; [132] &#8211; 137] Clarke LJ; [162 &#8211; 164]; [181-182] Pill, LJ.)  I need only say that I regarded Mr Moy as an appropriate witness to give such evidence, since Mr O&#8217;Connor was shown on reasonable grounds to be unavailable.  Notwithstanding, the defendant has not satisfied me that Mr O&#8217;Connor would have proceeded in any way differently had he been told that there had been two hull claims on the vessel, or had he been told of the 10 days offhire in 2004.</p>
+	    </content>
+	  </paragraph>
+	</level>
+	<level eId="lvl_11">
+	  <content>
+	    <p class="ParaLevel1"><span style="text-decoration-line:underline;text-decoration-style:solid;font-size:11.5pt">Policy defences: want of due diligence by the assured/wear and tear</span></p>
+	    <p class="ParaLevel1"><span style="font-style:italic;font-weight:bold;font-size:11.5pt">Want of due diligence: the law</span></p>
+	  </content>
+	</level>
+	<paragraph eId="para_94">
+	  <num>94.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">I have set out the policy provisions above.  Clause 1 of the Loss of Charter Hire (ABS 1/10/83) wording provides:</p>
+	    <block name="embeddedStructure"><embeddedStructure>
+		<level>
+		  <content>
+		    <p class="ListParagraph" style="text-align:justify;margin-left:0.75in;margin-right:0.27in"><span style="font-family:'Times New Roman';font-size:12pt">&#8220;If in consequence of any of the following events:</span></p>
+		  </content>
+		</level>
+		<paragraph>
+		  <num>(a)</num>
+		  <content>
+		    <p class="ListParagraph" style="text-align:justify;margin-left:0.75in;margin-right:0.27in;text-indent:0.25in"><span style="font-family:'Times New Roman';font-size:12pt">loss, damage or occurrence covered by Institute Time Clauses &#8211; Hulls (1/10/83) ....</span></p>
+		  </content>
+		</paragraph>
+		<paragraph>
+		  <num>(b)</num>
+		  <content>
+		    <p class="ListParagraph" style="text-align:justify;margin-left:0.75in;margin-right:0.27in;text-indent:0.25in"><span style="font-family:'Times New Roman';font-size:12pt">breakdown of machinery, including electrical machinery or boilers, provided that such breakdown has not resulted from wear and tear or want of due diligence by the Assured,</span></p>
+		  </content>
+		</paragraph>
+		<level>
+		  <content>
+		    <p class="ListParagraph" style="text-align:justify;margin-left:0.75in;margin-right:0.27in"><span style="font-family:'Times New Roman';font-size:12pt">... then this insurance shall pay of the sum hereby insured&#8221;</span></p>
+		  </content>
+		</level>
+	      </embeddedStructure></block>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_95">
+	  <num style="font-size:11.5pt">95.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">As Mr Robert Bright QC explained in his submissions on this issue to which I am indebted, notwithstanding that it is only expressly mentioned once, the due diligence proviso in fact occurs twice.  This is because it also applies to clause 6.2 of Institute Time Clauses &#8211; Hulls, the so-called &#8220;Inchmaree&#8221; or &#8220;additional perils&#8221; clause.  <span style="font-size:11.5pt">Clause 6.2 of the ITC provides:</span></p>
+	    <block name="embeddedStructure"><embeddedStructure>
+		<paragraph>
+		  <num>&#8220;6.2</num>
+		  <content>
+		    <p class="ListParagraph" style="text-align:justify;margin-left:0.75in;margin-right:0.27in;text-indent:0.25in"><span style="font-family:'Times New Roman';font-size:12pt">This insurance covers loss of or damage to the subject-matter insured caused by </span></p>
+		  </content>
+		</paragraph>
+		<paragraph>
+		  <num>6.2.1</num>
+		  <content>
+		    <p class="ListParagraph" style="text-align:justify;margin-left:0.75in;margin-right:0.27in;text-indent:0.25in"><span style="font-family:'Times New Roman';font-size:12pt">accidents in loading discharging or shifting cargo or fuel</span></p>
+		  </content>
+		</paragraph>
+		<paragraph>
+		  <num>6.2.2</num>
+		  <content>
+		    <p class="ListParagraph" style="text-align:justify;margin-left:0.75in;margin-right:0.27in;text-indent:0.25in"><span style="font-family:'Times New Roman';font-size:12pt">bursting of boilers breakage of shafts or any latent defect in the machinery or hull</span></p>
+		  </content>
+		</paragraph>
+		<paragraph>
+		  <num>6.2.3</num>
+		  <content>
+		    <p class="ListParagraph" style="text-align:justify;margin-left:0.75in;margin-right:0.27in;text-indent:0.25in"><span style="font-family:'Times New Roman';font-size:12pt">negligence of Master Officers Crew or Pilots</span></p>
+		  </content>
+		</paragraph>
+		<paragraph>
+		  <num>6.2.4</num>
+		  <content>
+		    <p class="ListParagraph" style="text-align:justify;margin-left:0.75in;margin-right:0.27in;text-indent:0.25in"><span style="font-family:'Times New Roman';font-size:12pt">negligence of repairers or charterers provided such repairers or charterers are not an Assured hereunder</span></p>
+		  </content>
+		</paragraph>
+		<paragraph>
+		  <num>6.2.5</num>
+		  <content>
+		    <p class="ListParagraph" style="text-align:justify;margin-left:0.75in;margin-right:0.27in;text-indent:0.25in"><span style="font-family:'Times New Roman';font-size:12pt">barratry of Master Officers or Crew,</span></p>
+		  </content>
+		</paragraph>
+		<level>
+		  <content>
+		    <p class="ListParagraph" style="text-align:justify;margin-left:0.75in;margin-right:0.27in"><span style="font-family:'Times New Roman';font-size:12pt">Provided such loss or damage has not resulted from want of due diligence by the Assured, Owners or Managers.&#8221;</span></p>
+		  </content>
+		</level>
+	      </embeddedStructure></block>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_96">
+	  <num>96.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Similar &#8220;Inchmaree clauses&#8221; may be found in the other major standard forms. Those referred to by counsel were clause 2.2 of the International Hull Clauses (01/11/03), clause 6.2 of the Institute Time Clauses Hulls (1/8/89 and 1/11/95), clause 4.2 of the Institute Voyage Clauses Hulls (1/10/83 and 1/11/95), and clause 5.2 of the Institute Time Clauses Freight (1/8/89 and 1/11/95).  Whilst the terms of the clauses differ, each seeks to circumvent the decision in <span style="font-style:italic">The Inchmaree</span> (1877) <ref href="#" uk:canonical="12 App Cas 484" uk:isNeutral="false" uk:origin="TNA" uk:type="case">12 App Cas 484</ref> in which the House of Lords held that the breakage of a piece of machinery on a ship was recoverable neither as a peril of the sea nor under the <span style="font-style:italic">eiusdem generis </span>clause because the accident lacked the necessary maritime connection (negligence not being a peril of the sea).  By the Inchmaree clause, underwriters expressly agree to undertake such risks&#8212;provided that such loss or damage has not resulted from want of due diligence by the Assured, Owners or Managers (or in the case of the ITC &#8211; Hulls 1.11.95 wording, &#8220;the assured, owners, managers or superintendents or any of their onshore management&#8221;).</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_97">
+	  <num>97.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">I was told that there is an unresolved issue under English law as to the true meaning of the &#8220;due diligence proviso&#8221; in the Inchmaree Clause and, by extension, in clause. 1(b) of the Wording.  The questions are: (1) what standard of care is required of the assured?  Is it (a) recklessness (as the claimants submit); or (b) negligence (as the defendant submits); and (2) who must have failed to exercise the duty?  As to the latter, the point fell away, because it is common ground that whatever the standard, the failure must be on the part of the assured itself.  The parties were in agreement that for the purposes of this case, the person whose acts or omissions count as those of the claimants was the company&#8217;s onshore technical manager.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_98">
+	  <num>98.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">As regards the standard of care required of the assured, the claimants submit that property insurance is usually, and is here, intended in part to protect an insured even in the event of its own carelessness.  In this context, as between insurer and assured, the proviso concerning &#8220;want of due diligence by the assured&#8221; can only sensibly refer to something <span style="font-style:italic">more</span> than a simple failure to take reasonable care<span style="font-style:italic"/>(i.e. negligence).  If it were otherwise, it is said, the policy would be &#8220;granting an indemnity with one hand and taking it away with the other&#8221; (<span style="font-style:italic">Woolfall and Rimmer Limited v Moyle</span> <ref href="#" uk:canonical="[1942] 1 KB 66" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="1942">[1942] 1 KB 66</ref>, Goddard LJ at p. 77).  &#8220;Due diligence&#8221; in this insurance policy is the equivalent of, and cannot have any different meaning from, the assured&#8217;s duty of &#8220;reasonable precautions&#8221; to avoid loss in insurance policies generally, and property insurance in particular, of which loss of hire is a type.  There is want of reasonable precautions and want of due diligence only where there is recklessness.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_99">
+	  <num>99.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Reliance is placed on <span style="font-style:italic">Board of Trustees of the Tate Gallery v Duffy</span> [2008] Lloyd&#8217;s IRLR 159, a decision of Jackson J.  That case involved the recoverability of damage to the Tate Gallery resulting from the failure of a water pipe.  The clause in the insurance policy provided that, &#8220;The assured shall take reasonable precautions to prevent accidents &#8230;&#8221;.  It was in that context that it was held that the clause was not breached by mere negligence, but required recklessness by the assured itself.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_100">
+	  <num>100.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">The defendant&#8217;s submission is that, in the different context of marine insurance, the standard is one of negligence, and that &#8220;want of due diligence&#8221; is a lack of reasonable care.  Cited in support of this proposition is Rose, <span style="font-style:italic">Marine Insurance Law and Practice</span>, 2004, paragraphs 13.11 et seq, Bennett, <span style="font-style:italic">The Law of Marine Insurance</span>, 2<span style="vertical-align:super;font-size:smaller">nd</span> edn, 2006, paragraph 11.68, <span style="font-style:italic">Arnould&#8217;s Law of Marine Insurance and Average</span>, 2008, paragraph 23.62.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_101">
+	  <num>101.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">These passages appear to me amply to support the defendant&#8217;s submission.  Authority aside, I would not accept the claimants&#8217; contention that unless the proviso concerning &#8220;want of due diligence by the assured&#8221; refers to something more than a failure to take reasonable care, the policy is deprived of sensible effect.  It is necessary to read the provision a whole.  Negligence <span style="font-size:11.5pt">constitutes a covered peril in its own right, but it is limited to the negligence</span> of specified persons (the master, officers, crew, pilots, repairers and charterers are identified in c<span style="font-size:11.5pt">lause 6.2 of the</span> Institute Time Clauses).  B<span style="font-size:11.5pt">ut the negligence of the assured itself is not covered.  It is not a case of </span>&#8220;granting an indemnity with one hand and taking it away with the other&#8221;, but rather a case of defining the extent of the indemnity.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_102">
+	  <num>102.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">This conclusion is consistent with the decision of the Nova Scotia Court of Appeal in <span style="font-style:italic">Secunda Marine Services Ltd v Liberty Mutual Insurance Company</span> 2006 NSCA 82, which authority I would follow, holding that the standard is one of negligence, and that &#8220;want of due diligence&#8221; is a lack of reasonable care.  I need however say no more about the defendant&#8217;s detailed argument in support of that conclusion because, although in its favour on the applicable legal test, as explained below my factual conclusion is that the failures alleged by the defendant do not amount to negligence on the claimants&#8217; part, and <span style="font-style:italic">a fortiori</span> do not amount to recklessness.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_103">
+	  <num>103.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">It was not in dispute that the effect of the provision in the Policy in respect of wear and tear is to be construed as set out by Lord Mance in <span style="font-style:italic">Global Process Systems Inc. v. Syarikat Takaful Malaysia Bhd (The &#8220;Cendor Mopu&#8221;)</span> <ref href="#" uk:canonical="[2011] 1 Lloyd's Rep 560" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="2011">[2011] 1 Lloyd&#8217;s Rep. 560</ref> at [81], but on the facts as I have found them below, this issue does not arise.</p>
+	  </content>
+	</paragraph>
+	<level eId="lvl_12">
+	  <content>
+	    <p class="ParaLevel1"><span style="font-style:italic;font-weight:bold">The factual issues as regards the breakdowns</span></p>
+	  </content>
+	</level>
+	<paragraph eId="para_104">
+	  <num>104.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">The factual issues as regards the breakdowns were the subject of the expert evidence of Mr Alex Sinclair for the claimants, and for the defendant, Mr Raymond Luukas, on general engineering issues, and Mr Howard Harper, on vibrations.  As I have said, each was helpful, though none had inspected the motors or any of their parts, and so was dependent on conclusions drawn from the available contemporaneous materials.  In that regard, I felt that there was a considerable element of speculation in their opinions, as well as a tendency to fit the theory to the case of the party for which they were giving evidence.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_105">
+	  <num>105.</num>
+	  <intro>
+	    <p class="ParaLevel1" style="margin-left:0.5in">A complicating factor is that in preparation for trial the claimants asked Louis Allis various questions, including (as regards the failure of 25 February 2009) whether any work was done on the end-ring connections.  In an email of 8 July 2011, Louis Allis said, &#8220;No work carried out on end-ring connections&#8221;.  As the experts point out in their joint memorandum, if correct, this would mean that the 2005 modification of the starboard rotor end-rings by which the brazing was doubled was successful.  (This rotor was installed in the port ABB motor in June 2006.)  This sentence in the Louis Allis email resulted in a considerable degree of re-interpretation, with the experts&#8217; final opinion at trial adopted by the respective parties in their closings.  In the result, I have not accepted the evidence of any of the three experts unreservedly, preferring one or the other on particular points, and seeking to pay regard to what the contemporaneous material said, as well as how the experts interpreted it.</p>
+	  </intro>
+	  <subparagraph>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.11in;text-indent:0.39in"><span style="font-style:italic">The cause of the 25 February 2009 breakdown</span></p>
+	    </content>
+	  </subparagraph>
+	</paragraph>
+	<paragraph eId="para_106">
+	  <num>106.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">I shall adopt the approach taken by the defendant in its closing submissions, and concentrate at this point on the cause of the 25 February 2009 breakdown.  The claimants&#8217; case in its closing submissions is based on the opinion of Mr Sinclair in his second supplementary report of 27 November 2011, and is that the cause was a turn-to-turn short due to failure of the insulation in the stator coil windings.  In summary, when the insulation separating two or more turns of wire fails, he says, there will be a flow of current directly between the wires resulting in a short circuit.  Mechanical vibration arising from a shorted stator coil will have much the same effect on the integrity of the stator assembly support feet as will vibration arising from broken rotor conductor bars.  After the fillet welds cracked and fractured, continuing vibration would cause the ends of the stator feet to rub against the casing.  In time this would wear down the bottom feet and allow the stator assembly to lower. Eventually the 2.5mm air gap separating the stator from the rotor would be compromised and contact would occur between the upper part of the stator and the rotor. This process, Mr Sinclair thought, would probably take several months.  He has the support of a notarised letter from Louis Allis dated 24 March 2009 addressed to the claimants, which Mr Murray explained was prepared in order to be given to the charterers.  The defendant says (with some force in my view) that this letter appears to have been drafted to help protect the position of the claimants as owners.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_107">
+	  <num>107.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">A turn-to-turn short involves the fusing of individual strands of copper wire within an electrical winding which ultimately results in it being so compromised as to affect the turning of the rotor.  In cross-examination, Mr Sinclair&#8217;s initial evidence was that this would happen fairly rapidly.  However any explanation of the February 2009 breakdown has to account for the erosion which is visible in the photographs of the stator feet.  He eventually accepted in cross-examination (as is clearly correct) that, &#8220;It is going to take some time&#8221;.  He appeared to qualify his initial oral evidence as to the time involved from the beginning of the turn-to-turn short to the failure of the whole winding, saying that, &#8220;I don&#8217;t see, in principle, why it couldn&#8217;t take several months&#8221;.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_108">
+	  <num>108.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">However, as the defendant points out, though there was a rising trend leading up to February 2009 in the vibration records, there are no signs of a radical increase.  Even when there was a noticeable increase in certain port ABB motor vibration measurements in late 2008 and early 2009, these were accompanied by a similar increase in vibrations in the Louis Allis motor over the same period.  They were not sufficient to require urgent action.  Further, as is said, the case put to Mr Harper in cross-examination appeared to be that the source of the vibrations being recorded must have been something external to both motors rather a source within either motor.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_109">
+	  <num>109.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">All in all, I did not find Mr Sinclair&#8217;s opinion on this particular point convincing.  In summary, I doubt it can account for the erosion of the stator feet that happened.  I consider that the defendant is right to say that on the evidence, it is not very likely that a turn-to-turn short could create such vibration as to erode the stator feet before such time as the winding would itself fail.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_110">
+	  <num>110.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">For the defendant, Mr Luukas&#8217; theory was that, first, the stator feet must have gradually eroded due to persistent low level vibration from an unknown but presumably external source, resulting in the welds of the stator feet failing.  This must have resulted, as Mr Bright QC explained it in closing, in the gradual erosion of the feet eventually bringing the rotor into contact with the stator so as to cause vibration in the insulation, eventually inducing a turn-to-turn, or else a phase-to-phase short circuit.  Although Mr Bright did not try to put a date on its inception, the implication of his submission (and the evidence of Mr Luukas) was that this process must have happened over a substantial period of time, going back to considerably before June 2006 when the feet were inspected when the vessel was in dry-dock.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_111">
+	  <num>111.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">This fact that the 2006 inspection did not reveal any problems with the port motor stator feet is one of the factors that the claimants rely on to oppose this theory.  Another is that the contact would have to be very light to avoid the copper wires inside the coil touching the rotor which would have produced an immediate &#8220;big bang&#8221; and catastrophic failure.  Another is that there is no evidence by way of report or photograph that the stator top sticks were dislodged at this time.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_112">
+	  <num>112.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Despite the force of these objections, on balance I prefer the overall conclusion of Mr Lukaas on this point, which appears to me to be more consistent with the other evidence and the overall probabilities.  I do not however accept his suggestion to the effect that the process goes back to a time before the claimants&#8217; period of ownership, in that there must have been an incident affecting the stator feet dealt with by France Telecom welding over them&#8212;as I have said, this was not espoused by Mr Bright QC on the evidence.  Nor do I think that it is possible on the available material to say how long it took to wear down the stator feet, although I am satisfied that it must have been more than a few months.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_113">
+	  <num>113.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">In particular, the following points seem to me to carry weight.  Contact between the stator and the rotor is consistent with the Louis Allis email from Mr Bailey of 23 March 2009 that I have quoted above.  He said that, &#8220;We caught it in the early stages so in essence the stator was making light contact with the rotor iron&#8221;.  This is contemporaneous evidence from someone who had also been involved in the previous breakdowns that there was contact but that it was light.  It is consistent with the Alpha Marine report of 30 March 2009 which states, &#8220;Stator windings damaged and shorted due to contact with rotor&#8221;.  Finally, Mr Murray agreed in cross-examination that the stator core had come down on the rotor.  The experts seemed to accept that one of the photographs in the Alpha Marine report showed debris which was either possibly the remnants of top-sticks or else the remnants of either top-sticks or end-loop insulation.  If correct, that could also be an indication that contact had occurred. </p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_114">
+	  <num>114.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">The other plausible candidate for the failure of the stator feet in 2009 is vibration caused by cracked rotor bars at the end ring brazed connections, which, as I have said, was noted in 2006 in the port motor, and which was considered at that time to have been the cause of the vibration that was a feature of that incident.  Mr Sinclair and Mr Luukas deal in their joint memorandum with the position if the email of 8 July 2011 from Louis Allis (&#8220;No work carried out on end-ring connections&#8221; in 2009) is in fact not correct.  As they say, &#8220;If loosening of the stator had its root cause in cracked rotor bars, this must have affected the port motor stator before the repair of 2006.  In this case, it would appear that any onset of loosening of the stator security was not detected by Louis Allis when they dismantled the motor in 2006&#8221;.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_115">
+	  <num>115.</num>
+	  <intro>
+	    <p class="ParaLevel1" style="margin-left:0.5in">I should add that the defendant&#8217;s case is that if Mr Sinclair is correct and the insulation failure was internal to the windings and was not caused by vibration due to contact between the rotor and the stator, it is to be explained as &#8220;wear and tear&#8221;.  Since I have rejected this explanation, I need say no more on this subject than that (for the reasons they give) I accept the claimants&#8217; factual submission that the insulation was supposed to last the life of the motor, and a wear and tear argument fails on that ground also.</p>
+	  </intro>
+	  <subparagraph>
+	    <content>
+	      <p class="ParaLevel1" style="margin-left:0.5in"><span style="font-style:italic">Was there a lack of due diligence on the claimant&#8217;s part?</span></p>
+	    </content>
+	  </subparagraph>
+	</paragraph>
+	<paragraph eId="para_116">
+	  <num>116.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Whatever the cause of the 25 February 2009 breakdown, the question is whether the defendant has shown want of due diligence on the part of the claimants, with causative effect.  As explained above, the policy covers the &#8220;negligence of Master Officers Crew or Pilots&#8221; and &#8220;negligence of repairers or charterers&#8221;, but with the proviso that &#8220;such loss or damage has not resulted from want of due diligence by the Assured, Owners or Managers&#8221;.  As also explained above, for the purposes of this case the parties agree that the person whose acts or omissions count as those of the claimants was the company&#8217;s technical manager.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_117">
+	  <num>117.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">As I have said, on 23 September 2004 the starboard ABB motor was stopped for investigations, and failed to re-start.  It was found that the stator had broken loose from the frame, and twisted some three inches within the housing, coming into contact with the rotor, with damage to both.  I am satisfied that it was thought at the time that the problem lay with the security of the stator feet, and that work was done by Louis Allis at least involving the building up by welding of the stator feet to an interference fit with the frame. For reasons I have set out above, and do not repeat, I accept the claimants&#8217; case that they were entitled to accept the view of those on the spot that Louis Allis was fully competent to investigate the problems, and to deal with the repairs, and that no further investigation was required.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_118">
+	  <num>118.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">The point emphasised by the defendant in closing, again in reliance on the expert evidence, was a different one, namely that whatever was done to the starboard ABB motor, a prudent owner would have done the same to the port motor.  It also relies on Mr Murray&#8217;s evidence in cross-examination.  However, as the claimants point out, the owners&#8217; superintendent on the vessel, ABB, Louis Allis and BMT Salvage were all involved at the time, and none of them suggested or recommended that this was necessary.  Class was aware of the breakdown and on balance I consider that the claimants are correct to submit that the evidence shows that Class was satisfied with the claimants&#8217; response to it.  The evidence of Mr Sinclair on this point is to the effect that if additional welding was carried out by way of securing the starboard motor feet to the frame, consideration should have been given to performing the same work on the port motor, but that the decision would depend on the people on the spot.  On balance, I prefer his view to that of Mr Luukas, and the claimants&#8217; case to that of the defendant, on this point.  In any case, the issue has to be seen in the light of the course of events, and in particular what happened in 2006.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_119">
+	  <num>119.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">I have described events in 2006 above, and consider now in a little more detail what happened at that time.  Unusual vibrations were noticed in the port ABB motor in December 2005.  With the agreement of Louis Allis, who had of course just repaired the starboard motor, the port motor was operated at reduced power, which confined vibrations to acceptable levels, pending testing with sophisticated vibration monitoring equipment.  That took place in April.  The claimants&#8217; superintendent, Mr Jones, emailed on 18 April 2006 to the effect that Louis Allis thought that there was &#8220;looseness in the frame&#8221;, which he took to indicate that &#8220;we may have a weld failure of one or more stator supports.&#8221;  This would imply a repeat of the 2004 breakdown, which also involved a failure of the stator feet.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_120">
+	  <num>120.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">By letter of 21 April 2006, Mr Bailey of Louis Allis wrote to the claimants as follows:</p>
+	    <block name="embeddedStructure"><embeddedStructure>
+		<level>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">&#8220;&#8230; Based on the reading supplied the week of April 13 &#8211; 16, there is a definite problem with the motor.  The highest reading was <span style="text-decoration-line:underline;text-decoration-style:solid">1.691 IPS</span>.  This reading is off the severity scale.  It would appear that the stator core is loose in the housing.  My suggestion would be to run at light loads until June.  The highest reading was at 7220 CPM, which is an electrically induced vibration.  This could be cracked rotor bars, unequal air gap, or looseness in the core.  I can not guarantee the motor will make it until June, but it looks like we don&#8217;t have a choice. </p>
+		  </content>
+		</level>
+		<level>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">My recommendation is to do a complete diagnostic review on the motor.  The motor needs to be dismantled to the point we can inspect the fits holding the core in place.  There is a possibility to weld the core in, but again no guarantees until we inspect.&#8221;</p>
+		  </content>
+		</level>
+	      </embeddedStructure></block>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_121">
+	  <num>121.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">In his email of 24 April 2006 reporting to Mr Murray and other officers of the claimants, Mr Jones refers to potential problems with the stator support, saying that the vibration could be &#8220;&#8230; caused by the motor being out of balance electrically.  In our situation the source could be the failure of one or more of the stator supports and hence the stator moving in the stator tube as the rotor rotates caused by the rotating magnetic field in the stator&#8221;.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_122">
+	  <num>122.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">I am satisfied that, doubtless with the 2004 starboard motor experience in mind, the looseness of the stator was considered a likely candidate for the vibration in the port ABB motor.  However, the opportunity for a thorough inspection only arose after 10 June 2006, when the vessel arrived in Freeport, Bahamas, for dry-docking.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_123">
+	  <num>123.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">The first indication that the initial diagnosis was incorrect is in an email sent by Mr Jones on 21 June 2006.  He said:</p>
+	    <block name="embeddedStructure"><embeddedStructure>
+		<level>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">&#8220;Inspection of the Port azimuth motor has revealed that the welds holding the stator in place within the stator tube are good with no signs of failure.</p>
+		  </content>
+		</level>
+		<level>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">In discussions with Louis Allis this would then tend to lead to the source of the vibration being caused by the rotor.  Possibly a cracked rotor.</p>
+		  </content>
+		</level>
+		<level>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">Intention now is to have the rotor removed from the stator to allow a full inspection of the rotor to see if a cracked rotor bar can be found.</p>
+		  </content>
+		</level>
+		<level>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">It will also allow for the inside of the stator to be inspected as well in more detail. There are signs though at some stage the stator has suffered from overheating.&#8221;</p>
+		  </content>
+		</level>
+	      </embeddedStructure></block>
+	    <p class="ParaLevel1" style="margin-left:0.5in;margin-right:0.02in">He also noted that Class were on site at the time, and had had various discussions with him regarding the special survey.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_124">
+	  <num>124.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">On 26 June 2006, Mr Bailey of Louis Allis sent the claimants a report as follows:</p>
+	    <block name="embeddedStructure"><embeddedStructure>
+		<level>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">&#8220;I wanted to send you a report of our findings on the inspection of the Port Azimuth Thruster Motor. We arrived on the island on Monday, June 19th.  We started work on Tuesday, June 20th on the motor. We removed both end brackets on the motor to examine the internal components. By using an endoscope, we were able to inspect the rotor bar connections to the end rings on the opposite coupling ring.  We found several bars that had broken connections at the ring end area. Several of the bars had lost material due to the electrical arcing from high current. The cracks were the definite source of the high 7200 CPM vibration that had been detected on the motor several weeks ago. We had originally thought the source of vibration could be a loose stator core, but this was not the case.</p>
+		  </content>
+		</level>
+	      </embeddedStructure></block>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_125">
+	  <num>125.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">This material makes it clear that following the inspection, Louis Allis concluded that the source of the vibration was not a loose stator core, as had originally been thought, but cracking found in the rotor bars.  In Mr Jones&#8217; words, the welds holding the stator in place within the stator tube were found to be good with no signs of failure.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_126">
+	  <num>126.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">On 14 August 2006, Mr SJ Williams (who was the same surveyor who had reported on the starboard motor in 2005 and had some experience therefore of the motors) reported to the H&amp;M underwriters essentially endorsing this conclusion.  He said:</p>
+	    <block name="embeddedStructure"><embeddedStructure>
+		<level>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">&#8220;The attending manager&#8217;s superintendent advised that the cause of damage was due to cracked rotor bars to the brazed end ring attachment welds, causing excessive vibrations in operation, which caused the stator winding securing top-strips to vibrate loose, break-up and grind-up in the stator bore during operation and which was caught in time and operationally restricted thereafter to prevent more catastrophic damage occurring.</p>
+		  </content>
+		</level>
+		<level>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">The attending manager&#8217;s superintendent further advised that the earlier casualty, as reported upon in our report No. GSS 247460, regarding failure of the similar starboard thruster during October 2004, is now also considered to have been caused by a similar occurrence, vis-&#224;-vis, cracked rotor bars to the brazed end ring attachment welds.</p>
+		  </content>
+		</level>
+		<level>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">It is the undersigned surveyors opinion that the cause of the damage of both the now report upon Port Azimuth Thruster Motor and the earlier reported upon Starboard Azimuth Thruster Motor can both reasonably be attributed as now alleged.&#8221;</p>
+		  </content>
+		</level>
+	      </embeddedStructure></block>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_127">
+	  <num>127.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">The defendant&#8217;s case, supported by the evidence of Mr Luukas, was that the inspection in June 2006 was inadequate, and that had a proper inspection been carried out, it &#8220;would, could and should have been appreciated that the design interference fit was gone, because of the historic fretting/wear on the stator feet which is presumed to explain why some feet had been welded in the past. In short, the checks were not thorough enough.  The blame for that, it is contended, lies with the technical manager&#8230;&#8221;.  On this basis, the asserted lack of due diligence is placed at the door of the claimants&#8217; management.  Mr Sinclair&#8217;s view, on the other hand, is that it was reasonable of the claimants to rely on Louis Allis&#8217;s inspection of the motor and their assurance that the stator was not loose and had not moved within the casing.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_128">
+	  <num>128.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">I prefer the evidence of Mr Sinclair in this respect. My reasons are as follows.  Until the vessel was dry-docked in Freeport, the working assumption was that the stator was loose, as had been the case with the starboard motor in 2004.  Once the vessel was in Freeport, there was a proper opportunity to investigate the problem, and the motor was in due course disassembled. Given the history, the expectation of the cause of the problem, and the fact that Louis Allis had dealt with both incidents, there is no reason (in my view) to doubt that the inspection of the stator&#8217;s security that took place was an adequate one.  On the contrary, I accept Mr Murray&#8217;s evidence that Louis Allis would have given the stator &#8220;a very, very good inspection&#8221;.  In fact, upon inspection, it was found to be secure.  The cause of the vibration was diagnosed as cracked rotor bars instead.  Mr Bright QC accepted that there was good access to the stator at that time, and I infer that remedial work (if thought necessary) could readily have been done.  There was however, I find, no reason to modify or repair the stator feet since no problem was identified.  I reject the suggestion that the facts should have triggered a train of enquiry.  As regards the evidence of Mr Harper, I find that the data in the period following June 2006 would not have alerted a reasonable engineer to any worrying vibration issue.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_129">
+	  <num>129.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Even if, contrary to that finding, the inspection was negligent or inadequate, and a more careful inspection would have revealed fretting, or further investigations should have been made, I am satisfied that it was reasonable for the claimants and their technical manager to rely upon what they were told by apparently competent specialists.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_130">
+	  <num>130.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Some reliance was placed by the defendant on the fact that the claimants did not check insulation resistances and inspect the windings annually as required in the onboard ABB manual.  On the other hand, the most recent ABB manual in evidence at trial (which is a 2010 version) is to the effect that &#8220;it is not recommended that totally enclosed machines are dismantled and inspected internally more than every 3-5 years&#8221;.  I consider that this answers this particular allegation.  In any event, on the facts as I have found them, the lack of an annual check of the stator insulation with a megger test did not have any causative impact as regards the February 2009 breakdown.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_131">
+	  <num>131.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">Since the defendant has failed to show a lack of due diligence, <span style="font-style:italic">a fortiori</span> it cannot show recklessness on the claimants&#8217; part should (contrary to my above conclusion) that be the applicable legal test. It follows that I reject the defendant&#8217;s lack of due diligence defence.</p>
+	  </content>
+	</paragraph>
+	<level eId="lvl_13">
+	  <content>
+	    <p class="ParaLevel1"><span style="text-decoration-line:underline;text-decoration-style:solid">Aggregation: one or more &#8220;occurrences&#8221; in 2009</span></p>
+	  </content>
+	</level>
+	<paragraph eId="para_132">
+	  <num>132.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">According to the deductible under the policy terms, periods of deductible had first to exceed &#8220;14 days any one occurrence, 21 days in respect of machinery claims&#8221; before the respective loss of hire could be recovered.  There is no dispute that these were machinery claims.  The experts agreed that although there was a circumstantial link, there was no technical cause and effect between the three breakdowns occurring on 25 February, 11 March and 25 April 2009 respectively.  The defendant&#8217;s case is that consequently they should be treated as separate occurrences for the purposes of the agreed excess, and on that basis all that is recoverable is 2 days 21 hours 9 minutes.  This is calculated on the period between the third occurrence on 25 April 2009 and 19 May 2009 when the vessel came back on hire, less the 21 day excess.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_133">
+	  <num>133.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">The claimants on the other hand, though content to say that there were three occurrences, submit that the breakdown to the port ABB motor on 25 February 2009 nevertheless caused 82 days delay.  As they put it: &#8220;The vicissitudes attendant on the failed attempt to mitigate by juggling the engines did not affect the &#8220;critical path&#8221; of loss of time due to the &#8230; breakdown&#8221;.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_134">
+	  <num>134.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">The claimants have an alternative submission as follows.  The starboard motor hydraulic breakdown of 11 March 2009 was itself an insured event, and caused, the claimants say, 49 days&#8217; loss of hire and produces a claim on the loss of hire insurance of 28 days.  (It was not clear from the claimants&#8217; submissions how this was calculated in terms of end date&#8212;I think it was after 25 April 2009.  The defendant says that the period ends on 25 April 2009, because the failure of the starboard motor on that date took over as the factor which was holding up the vessel&#8217;s return to service.)   </p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_135">
+	  <num>135.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">The difference between the parties was stated in simple causation terms, and no authority was cited by either party as to the correct approach to the question.  The defendant relies on the lack of technical cause and effect between the three occurrences.  But for the hydraulic breakdown, it says, the vessel would have come back on hire within the excess period.  The claimants say that there is nothing they could reasonably have done (additionally or differently) to have shortened the actual amount of time it took to get the vessel back on-hire after the first breakdown.  The delay caused by the breakdown of the port ABB motor was the time it took the claimants, doing their reasonable best, to get it repaired, reinstalled and sea-tested.  The failed attempts to mitigate by juggling engines did not fail due to the claimants&#8217; fault, and are not relevant to the computation of the time lost by the breakdown.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_136">
+	  <num>136.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">On balance, I think that the claimants&#8217; submission is correct.  A practical approach must be taken to causation issues in this context.  The reality is that after the failure of the port motor on 25 February 2009, one thing led to another.  The claimants reasonably tried to deal with the problem by substituting the starboard motor.  Had this succeeded, there would have been no claim for loss of hire at all.  Unfortunately, the hydraulics failure frustrated that endeavour.  When the starboard motor was eventually installed, it failed after a couple of days at sea.  The process of substitution then had to be gone through all over again.  So in my view, in principle the whole period counts.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_137">
+	  <num>137.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">That being so, the alternative case does not arise on the facts.  I should however deal with an argument raised by the defendant on the premise that the only available claim is that based on the hydraulics failure on 11 March 2009.  The factual submission is as follows.  By March 2009, the vessel had gone 2 years 9 months since her last drydocking.  The claimants had intended her next scheduled drydock and Intermediate General Survey to take place in June- July 2009.  The fact that the vessel was drydocked in March/April meant that she no longer had to go into drydock in June/July but could carry on earning hire without any interruption.  If the claimants had been able to defer the repairs to the starboard azimuth thrusters until June/July and had performed them concurrently with the repairs over that period, there would have been no claim under the policy.  The vessel would not have been earning hire for the period referable to the drydocking, but this would not have been caused by the breakdown.  She would not have been prevented from earning hire by the breakdown, and there would have been no hire lost, because no such hire would have been earned in any event.  The situation on the actual facts (the defendant submits) is effectively the same, not least when it comes to the amount of hire that the claimants have earned.  In so far as the repairs and the scheduled drydocking/Intermediate Survey were performed concurrently, bringing the drydocking forward in time has made the owners no worse off at all.  They have ended up earning the same amount of hire.  No hire has been lost and there is therefore no insured occurrence.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_138">
+	  <num>138.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">The claimants&#8217; case, the defendant submits, amounts to an argument that the Policy should be construed so that they should be paid US$70,000 per day by the defendant for the entire period of the scheduled drydocking and Intermediate Survey, when the vessel was inherently incapable of earning hire, merely because scheduled drydocking was moved to the date of the repairs, rather than the other way around.  But a contract of insurance, the defendant argues, is a contract that falls to be construed on the same basis as any other, including the principle that parties must be taken to have intended results that are consistent with business commonsense.  A case that allows a windfall of this kind, obliging the defendant to pay the claimants in respect of hire that they could never have earned and in circumstances where they are no worse off, must be rejected.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_139">
+	  <num>139.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">The claimants submitted that this argument was wrong, falling foul of the line of authorities from <span style="font-style:italic">The Ruabon Steamship Co. Ltd. v. The London Assurance</span> <ref href="#" uk:canonical="[1900] AC 6" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="1900">[1900] AC 6</ref> to <span style="font-style:italic">The &#8220;Oinoussian Friendship&#8221;</span> <ref href="#" uk:canonical="[1987] 1 Lloyd's Rep 258" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="1987">[1987] 1 Lloyd&#8217;s Rep. 258</ref> (Hirst J)).  These cases concern claims for physical damage to a vessel.  They establish that where owners take advantage of the fact that repairs are being done by having owners&#8217; work done at the same time, and (1) the owners&#8217; work does not extend the cost of or period of repairs, and (2) the owners&#8217; work was not immediately necessary so that the vessel would have been out of commission irrespective of the wrongful damage (in which case the owner cannot recover at all save insofar as the wrongful damage repairs add to the period of detention: see <span style="font-style:italic">The &#8220;Oinoussian Friendship&#8221;</span> at p.265), there is no principle of law that requires apportionment by way of owners&#8217; contribution to the outlay.  So the claimants say, in this case the same reasoning applies, and no deduction is to be made in respect of the time spent undertaking the Intermediate General Survey.  </p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_140">
+	  <num>140.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">The defendant responds that this principle is not relevant to the present case, because until the claimants have first established that there was an insured loss of hire, the defendant is not liable at all.  There is no question of averaging or of the defendant claiming a contribution from the claimants in order to claw back from the claimants a sum that the defendant is prima facie obliged to pay them.  The only question is: did the breakdown cause a loss of hire?  The answer is that it did not, the defendant says, because the claimants have ended up earning just as much hire as they would have if there had been no breakdown.</p>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_141">
+	  <num>141.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">In my view, the claimants were right to submit that the authority closest in point for present purposes is <span style="font-style:italic">The &#8220;Ferdinand Retzlaff&#8221;</span> <ref href="#" uk:canonical="[1972] 2 Lloyd's Rep 120" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="1972">[1972] 2 Lloyd&#8217;s Rep. 120</ref>.  This was a claim by owners in respect of a collision. The owners&#8217; repairs were brought forward and done at the same time as the collision repairs. The plaintiffs contended that this had not increased the cost of or time occupied in repairs.  The defendants contended that credit should be given, since the owners&#8217; repairs had been done at the same time as the collision repairs.  Brandon J held that the defendants were not entitled to credit because, on the evidence, the carrying out of the owners&#8217; repairs had not increased the cost of the collision repairs or the time occupied in them. He stated the principle at p.125;</p>
+	    <block name="embeddedStructure"><embeddedStructure>
+		<level>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">&#8220;Where (i) it is reasonably necessary for a shipowner to repair his ship immediately in order to make good damage done by a wrongdoer, (ii) the shipowner takes advantage of the ship being in dock for repair of that damage to do other repairs the doing of which is advisable but not then immediately necessary, and (iii) the doing of the latter repairs does not increase the costs of or incidental to the doing of the former repairs or the time occupied in them, then the shipowner is not bound to give credit to the wrongdoer against the claims, which he would otherwise have, for the cost of and incidental to the former repairs (including dock dues) or for loss of use of the ship during the time occupied in them. That is, in my view, the effect of <span style="font-style:italic">The Chekiang</span> <ref href="#" uk:canonical="[1926] AC 637" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="1926">[1926] A.C. 637</ref>; as re-stated in <span style="font-style:italic">Carslogie Steamship Co. Ltd. v. Royal Norwegian Government</span> <ref href="#" uk:canonical="[1952] AC 292" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="1952">[1952] A.C. 292</ref>, at pp. 302-303.</p>
+		  </content>
+		</level>
+		<level>
+		  <content>
+		    <p class="ParaLevel1" style="margin-left:0.62in;margin-right:0.15in">This primary principle involves, however, in my view, a secondary principle, which is this. Where, in the situation contemplated above, the act of the shipowner in combining his own repairs with the repair of the damage done by the wrongdoer has the effect of increasing either the cost of repairing the damage done by the wrongdoer, or the time occupied in doing so, then the shipowner cannot claim in respect of such increased cost or increased detention from the wrongdoer, but must limit his claim to the amount which would have been recoverable if the repair of the damage done by the wrongdoer had been carried out separately at reasonable cost and in a reasonable time.  While this secondary principle does not appear to be expressly stated, anywhere, it is, in my view, implicit in the decision in <span style="font-style:italic">The Chekiang</span>, <span style="font-style:italic">sup.</span>, and in <span style="font-style:italic">The Ruabon Steamship Co. Ltd. v. The London Assurance</span> <ref href="#" uk:canonical="[1900] AC 6" uk:isNeutral="false" uk:origin="TNA" uk:type="case" uk:year="1900">[1900] A.C. 6</ref>, on which <span style="font-style:italic">The Chekiang</span> was founded.&#8221;</p>
+		  </content>
+		</level>
+	      </embeddedStructure></block>
+	  </content>
+	</paragraph>
+	<paragraph eId="para_142">
+	  <num>142.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">As a claim under a loss of hire policy, the present case is concerned only with the time element, and not the cost element, of the repairs.  But I agree with the claimants that the principle in <span style="font-style:italic">The</span><span/><span style="font-style:italic">Ferdinand Retzlaff</span> is equally applicable to such a claim.  I reject the defendant&#8217;s case that since the period of drydocking was simultaneously used to carry out the Intermediate General Survey and owner&#8217;s repairs which would have been carried out in the scheduled drydocking in June- July 2009, this period of downtime would have been lost anyway, and there is therefore no reason why the Policy should respond to it.  At most, the defendant is entitled to credit for the extra time taken up.  I do not think that on the facts, this would reduce a claim based on the 11 March 2009 hydraulics incident below the 21 day excess.</p>
+	  </content>
+	</paragraph>
+	<level eId="lvl_14">
+	  <content>
+	    <p class="ParaLevel1"><span style="text-decoration-line:underline;text-decoration-style:solid">Conclusion </span></p>
+	  </content>
+	</level>
+	<paragraph eId="para_143">
+	  <num>143.</num>
+	  <content>
+	    <p class="ParaLevel1" style="margin-left:0.5in">In my view, the claimants are entitled to succeed on the claim.  I am grateful for the assistance given by the parties, and will hear them as to matters consequential to this judgment.</p>
+	  </content>
+	</paragraph>
+      </decision>
+    </judgmentBody>
+  </judgment>
+</akomaNtoso>

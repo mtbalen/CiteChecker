@@ -10,6 +10,11 @@
 
 For any Mac from the last few years (macOS 14 Sonoma or later; Apple silicon or Intel).
 
+The latest version is **0.1.1** ([CiteChecker-0.1.1.dmg](https://github.com/mtbalen/CiteChecker/releases/download/v0.1.1/CiteChecker-0.1.1.dmg),
+6 December 2026). It reads every paragraph of judgments that 0.1.0 cut short, so pinpoints there are no longer marked
+✗ wrongly. Those are judgments whose later paragraphs come after a heading, such as *Sealion v Valiant* [2012] EWHC 50
+(Comm), and older ones that number some paragraphs only in the text, such as *Try v Eton* [2003] EWHC 60 (TCC).
+
 1. Click **Download CiteChecker for Mac** above. A file called `CiteChecker.dmg` arrives in your Downloads folder.
 2. Open it (double-click it in Downloads). A window opens with CiteChecker's scales and an Applications folder.
 3. Drag the scales onto the Applications folder.
